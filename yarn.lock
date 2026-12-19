@@ -741,7 +741,7 @@ __metadata:
     modern-web-guidance: "npm:1.0.0"
     oxfmt: "npm:0.57.0"
     oxlint: "npm:1.72.0"
-    portless: "npm:0.11.1"
+    portless: "npm:0.19.0"
     react: "npm:19.2.7"
     react-dom: "npm:19.2.7"
     smol-toml: "npm:1.9.0"
@@ -1228,9 +1228,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"portless@npm:0.11.1":
-  version: 0.11.1
-  resolution: "portless@npm:0.11.1"
+"portless@npm:0.19.0":
+  version: 0.19.0
+  resolution: "portless@npm:0.19.0"
   bin:
     portless: dist/cli.js
   conditions: (os=darwin | os=linux | os=win32)
