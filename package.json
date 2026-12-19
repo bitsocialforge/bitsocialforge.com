@@ -47,7 +47,7 @@
     "vite": "8.1.7"
   },
   "optionalDependencies": {
-    "portless": "0.11.1"
+    "portless": "0.19.0"
   },
   "resolutions": {
     "nanoid@npm:^3.3.16": "npm:3.3.18",
