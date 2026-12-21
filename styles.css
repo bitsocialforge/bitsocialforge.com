@@ -138,12 +138,11 @@ a:hover { color: var(--ember-hot); }
   letter-spacing: 0.01em;
 }
 @media (prefers-reduced-motion: no-preference) and (update: fast) {
-  .effects .topbar-shell { animation: topbar-enter 0.5s cubic-bezier(0.4, 0, 0.2, 1) both; }
-}
-
-@keyframes topbar-enter {
-  from { transform: translateY(calc(-100% - 12px)); }
-  to { transform: translateY(0); }
+  .effects .topbar-shell { transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1); }
+  /* A late script must not move a header that has already painted. */
+  @starting-style {
+    .effects .topbar-shell { transform: translateY(calc(-100% - 12px)); }
+  }
 }
 
 .topbar-frosted {
