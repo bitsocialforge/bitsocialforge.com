@@ -73,6 +73,9 @@ function Hero() {
         </svg>
       ))}
       <div className="wrap">
+        <a className="follow-pill outbound" href="https://x.com/bitsocialforge">
+          Follow us on X
+        </a>
         <h1 id="intro">
           One-click hosting for social media <span>nobody can shut down</span>
         </h1>
