@@ -1,6 +1,18 @@
 import { inject } from "@vercel/analytics";
 import "./lib/dev-tools";
 
+// Treat limited resources and data saving as hints to skip decorative effects.
+// Keep the static page if scripts are blocked or the browser reports no CPU count.
+const device: Navigator & { deviceMemory?: number; connection?: { saveData?: boolean } } =
+  navigator;
+if (
+  device.hardwareConcurrency > 2 &&
+  (device.deviceMemory === undefined || device.deviceMemory > 2) &&
+  !device.connection?.saveData
+) {
+  document.documentElement.classList.add("effects");
+}
+
 // HTML and CSS handle the page, including the menu. Enhance its fit and dismissal.
 const header = document.querySelector("header");
 const menu = header?.querySelector("details");
