@@ -495,10 +495,9 @@ p + p { margin-top: 1rem; }
   z-index: -1;
   pointer-events: none;
   bottom: 0;
-  width: 50%;
+  width: clamp(19rem, 50%, 60rem);
   height: clamp(15rem, 29vw, 30rem);
-  opacity: 0.8;
-  background: linear-gradient(90deg, var(--ember), transparent 80%);
+  background: linear-gradient(90deg, var(--ember) 2%, transparent min(40vw, 80%));
   mask: url("/assets/ember-wave.svg") center bottom / 100% 100% no-repeat;
 }
 .hero::before { left: 0; }
@@ -742,11 +741,7 @@ legend {
 }
 
 @media (max-width: 44rem) {
-  .hero::before, .hero::after {
-    height: 7.5rem;
-    mask-size: 19rem 100%;
-    mask-position: left;
-  }
+  .hero::before, .hero::after { height: 7.5rem; }
 }
 
 @media (max-width: 760px) {
