@@ -519,12 +519,11 @@ p + p { margin-top: 1rem; }
 .signals {
   display: none;
   fill: none;
-  stroke: var(--white-hot);
-  stroke-width: 3;
-  stroke-linecap: round;
-  stroke-dasharray: 1 7 32 7 1 1100;
+  stroke: var(--ember);
+  stroke-width: 1.75;
+  stroke-dasharray: 3 4 3 4 16 1100;
+  opacity: 0.75;
   mask: linear-gradient(90deg, var(--bg) 18%, transparent var(--mesh-edge));
-  filter: drop-shadow(0 0 5px var(--ember));
 }
 
 /* Each route is 1000 units long. Start and finish with the pulse off the path. */
@@ -806,7 +805,7 @@ legend {
 
 @media (max-width: 44rem) {
   .hero::before, .hero::after, .signals { height: 7.5rem; }
-  .signals { stroke-width: 4.5; }
+  .signals { stroke-width: 3; }
 }
 
 @media (max-width: 760px) {
