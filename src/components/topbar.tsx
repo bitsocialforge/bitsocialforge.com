@@ -1,268 +1,103 @@
-import { useCallback, useEffect, useLayoutEffect, useRef, useState, type MouseEvent } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { ForgeMark } from "./forge-mark";
 import { HamburgerButton } from "./hamburger-button";
 import { MobileMenu } from "./mobile-menu";
 
-const compactNavigationTriggerBufferPx = 160;
-
-type TopbarLink = {
-  label: string;
-  href: string;
-  external?: boolean;
-};
-
-const TOPBAR_LINKS: TopbarLink[] = [
+const links = [
+  { label: "How it works", href: "#forge-rpc" },
   { label: "Services", href: "#services" },
-  { label: "Images", href: "#forge-images" },
-  { label: "RPC", href: "#forge-rpc" },
-  { label: "Role", href: "#forge-role" },
-  { label: "Bitsocial", href: "https://bitsocial.net", external: true },
+  { label: "Company", href: "#forge-role" },
+  { label: "Developer docs", href: "https://docs.bitsocial.net" },
+  { label: "Follow on X", href: "https://x.com/bitsocialforge" },
 ];
 
-function TopbarNavLink({
-  link,
-  onClick,
-  className,
-}: {
-  link: TopbarLink;
-  onClick?: () => void;
-  className?: string;
-}) {
-  const linkClassName = className ? `topbar-link ${className}` : "topbar-link";
-
-  if (link.external) {
-    return (
-      <a
-        href={link.href}
-        className={linkClassName}
-        target="_blank"
-        rel="noopener noreferrer"
-        onClick={onClick}
-      >
-        {link.label}
-      </a>
-    );
-  }
-
-  return (
-    <a href={link.href} className={linkClassName} onClick={onClick}>
-      {link.label}
-    </a>
-  );
-}
-
-function TopbarLinks({ links, onNavClick }: { links: TopbarLink[]; onNavClick: () => void }) {
-  return (
-    <div className="topbar-links">
-      {links.map((link) => (
-        <TopbarNavLink key={link.href} link={link} onClick={onNavClick} />
-      ))}
-    </div>
-  );
-}
-
-function DesktopNavigation({ links, onNavClick }: { links: TopbarLink[]; onNavClick: () => void }) {
-  return (
-    <div className="topbar-desktop-nav">
-      <TopbarLinks links={links} onNavClick={onNavClick} />
-    </div>
-  );
-}
-
-function NoJsMobileMenu({ links }: { links: TopbarLink[] }) {
-  return (
-    <details className="nojs-mobile-menu">
-      <summary className="nojs-mobile-summary">
-        <span className="sr-only">Menu</span>
-        <span className="nojs-mobile-icon" aria-hidden="true">
-          <span />
-          <span />
-          <span />
-        </span>
-      </summary>
-
-      <div className="nojs-mobile-panel">
-        <nav className="mobile-menu-nav" aria-label="Mobile">
-          {links.map((link) => (
-            <TopbarNavLink key={link.href} link={link} className="mobile-menu-link" />
-          ))}
-        </nav>
-      </div>
-    </details>
-  );
-}
-
-export function TopbarSpacer() {
-  return <div className="topbar-spacer" aria-hidden="true" />;
-}
-
 export function Topbar() {
-  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  const [isMenuExpanded, setIsMenuExpanded] = useState(false);
-  const [usesCompactNavigation, setUsesCompactNavigation] = useState(
-    () => typeof window !== "undefined" && window.innerWidth < 768,
-  );
-  const menuContainerRef = useRef<HTMLElement>(null);
-  const topbarContentRef = useRef<HTMLDivElement>(null);
-  const logoRef = useRef<HTMLAnchorElement>(null);
-  const desktopNavMeasureRef = useRef<HTMLDivElement>(null);
-  const closeMobileMenu = useCallback(() => {
-    setIsMobileMenuOpen(false);
-  }, []);
-
-  const updateNavigationMode = useCallback(() => {
-    const availableWidth = topbarContentRef.current?.getBoundingClientRect().width ?? 0;
-    const logoWidth = logoRef.current?.getBoundingClientRect().width ?? 0;
-    const desktopNavWidth = desktopNavMeasureRef.current?.getBoundingClientRect().width ?? 0;
-
-    if (!availableWidth || !logoWidth || !desktopNavWidth) {
-      return;
-    }
-
-    const nextUsesCompactNavigation =
-      logoWidth + desktopNavWidth + compactNavigationTriggerBufferPx > availableWidth;
-    setUsesCompactNavigation((current) =>
-      current === nextUsesCompactNavigation ? current : nextUsesCompactNavigation,
-    );
-  }, []);
+  const [open, setOpen] = useState(false);
+  const [compact, setCompact] = useState(false);
+  const header = useRef<HTMLElement>(null);
+  const content = useRef<HTMLDivElement>(null);
+  const brand = useRef<HTMLAnchorElement>(null);
+  const navigation = useRef<HTMLElement>(null);
+  const toggle = useRef<HTMLButtonElement>(null);
 
   useLayoutEffect(() => {
-    updateNavigationMode();
+    const bar = content.current;
+    const logo = brand.current;
+    const nav = navigation.current;
+    if (!bar || !logo || !nav) return;
 
-    const resizeObserver = new ResizeObserver(() => {
-      updateNavigationMode();
-    });
-
-    if (topbarContentRef.current) {
-      resizeObserver.observe(topbarContentRef.current);
-    }
-
-    if (logoRef.current) {
-      resizeObserver.observe(logoRef.current);
-    }
-
-    if (desktopNavMeasureRef.current) {
-      resizeObserver.observe(desktopNavMeasureRef.current);
-    }
-
-    return () => resizeObserver.disconnect();
-  }, [updateNavigationMode]);
-
-  useEffect(() => {
-    if (!usesCompactNavigation) {
-      setIsMobileMenuOpen(false);
-      setIsMenuExpanded(false);
-    }
-  }, [usesCompactNavigation]);
+    // Keep the desktop links measurable when hidden so font and zoom changes
+    // can switch the navigation without relying on a device breakpoint.
+    const measure = () => {
+      const needsMenu = logo.offsetWidth + nav.offsetWidth + 64 > bar.clientWidth;
+      setCompact(needsMenu);
+      if (!needsMenu) setOpen(false);
+    };
+    measure();
+    const observer = new ResizeObserver(measure);
+    observer.observe(bar);
+    observer.observe(logo);
+    observer.observe(nav);
+    return () => observer.disconnect();
+  }, []);
 
   useEffect(() => {
-    if (!usesCompactNavigation || !isMobileMenuOpen) {
-      return;
-    }
-
+    if (!open) return;
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") {
-        closeMobileMenu();
+        setOpen(false);
+        toggle.current?.focus();
       }
     };
-
-    const onPointerDown = (event: PointerEvent) => {
-      if (menuContainerRef.current?.contains(event.target as Node)) {
-        return;
-      }
-
-      event.preventDefault();
-      closeMobileMenu();
+    const closeOutside = (event: Event) => {
+      if (!header.current?.contains(event.target as Node)) setOpen(false);
     };
-
     window.addEventListener("keydown", onKeyDown);
-    window.addEventListener("pointerdown", onPointerDown, true);
+    window.addEventListener("pointerdown", closeOutside);
+    window.addEventListener("focusin", closeOutside);
     return () => {
       window.removeEventListener("keydown", onKeyDown);
-      window.removeEventListener("pointerdown", onPointerDown, true);
+      window.removeEventListener("pointerdown", closeOutside);
+      window.removeEventListener("focusin", closeOutside);
     };
-  }, [closeMobileMenu, usesCompactNavigation, isMobileMenuOpen]);
+  }, [open]);
 
-  const handleNavClick = () => {
-    closeMobileMenu();
-  };
-
-  const handleMenuToggle = () => {
-    setIsMobileMenuOpen((isOpen) => {
-      const nextIsOpen = !isOpen;
-      if (nextIsOpen) {
-        setIsMenuExpanded(true);
-      }
-      return nextIsOpen;
-    });
-  };
-
-  const handleLogoClick = (event: MouseEvent<HTMLAnchorElement>) => {
-    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) {
-      return;
-    }
-
-    event.preventDefault();
-    handleNavClick();
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  };
+  const items = links.map(({ label, href }) => (
+    <a
+      key={href}
+      href={href}
+      className={href.startsWith("https") ? "outbound" : undefined}
+      onClick={() => setOpen(false)}
+    >
+      {label}
+    </a>
+  ));
 
   return (
-    <nav
-      ref={menuContainerRef}
-      className="topbar-shell"
-      aria-label="Bitsocial Forge site navigation"
-    >
-      <div className={`topbar-frosted${isMenuExpanded ? " is-expanded" : ""}`}>
-        <div className="topbar-inner">
-          <div ref={desktopNavMeasureRef} className="topbar-measure" aria-hidden="true">
-            <DesktopNavigation links={TOPBAR_LINKS} onNavClick={handleNavClick} />
-          </div>
-
-          <div ref={topbarContentRef} className="topbar-content">
-            <a
-              ref={logoRef}
-              href="/"
-              className="topbar-brand"
-              aria-label="Bitsocial Forge home"
-              onClick={handleLogoClick}
-            >
-              <span className="topbar-brand-mark" aria-hidden="true">
-                <ForgeMark />
-              </span>
-              <span className="topbar-brand-name">
-                Bitsocial <em>Forge</em>
-              </span>
-            </a>
-
-            {usesCompactNavigation ? (
-              <div className="topbar-compact-controls">
-                <HamburgerButton isOpen={isMobileMenuOpen} onClick={handleMenuToggle} />
-              </div>
-            ) : (
-              <DesktopNavigation links={TOPBAR_LINKS} onNavClick={handleNavClick} />
-            )}
-
-            <noscript>
-              <NoJsMobileMenu links={TOPBAR_LINKS} />
-            </noscript>
-          </div>
+    <header className="topbar" ref={header}>
+      <div className="wrap">
+        <div className="topbar-content" ref={content}>
+          <a
+            ref={brand}
+            className="brand"
+            href="#"
+            aria-label="Bitsocial Forge home"
+            onClick={() => setOpen(false)}
+          >
+            <ForgeMark />
+            Bitsocial Forge
+          </a>
+          <nav
+            ref={navigation}
+            className={compact ? "desktop-nav compact" : "desktop-nav"}
+            aria-label="Main"
+          >
+            {items}
+          </nav>
+          {compact && <HamburgerButton ref={toggle} isOpen={open} onClick={() => setOpen(!open)} />}
         </div>
-
-        <MobileMenu
-          isOpen={usesCompactNavigation && isMobileMenuOpen}
-          onTransitionEnd={() => setIsMenuExpanded(false)}
-        >
-          {TOPBAR_LINKS.map((link) => (
-            <TopbarNavLink
-              key={link.href}
-              link={link}
-              onClick={handleNavClick}
-              className="mobile-menu-link"
-            />
-          ))}
-        </MobileMenu>
+        {compact && <MobileMenu isOpen={open}>{items}</MobileMenu>}
       </div>
-    </nav>
+    </header>
   );
 }
