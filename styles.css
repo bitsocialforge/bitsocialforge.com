@@ -19,7 +19,7 @@
   --font-display: "Exo", sans-serif;
   --mono-text: "Spline Sans Mono", ui-monospace, monospace;
   --gap: clamp(3rem, 6vw, 5.5rem);
-  --section-space: clamp(4rem, 5.75vw, 5.5rem);
+  --section-space: clamp(3.5rem, 2rem + 3vw + 3vh, 7.5rem);
   --wire: rgba(255, 161, 77, 0.4);
   --frosted-surface-blur: 10px;
   --frosted-surface-border: var(--line);
@@ -37,7 +37,7 @@
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
-html { scroll-behavior: smooth; scroll-padding-top: 100px; color-scheme: dark; }
+html { scroll-padding-top: 100px; color-scheme: dark; }
 
 body {
   background: var(--bg);
@@ -79,8 +79,8 @@ a:hover { color: var(--ember-hot); }
     rgba(255, 140, 60, 0.028) 0 1px,
     transparent 1px 3px
   );
-  mix-blend-mode: screen;
 }
+.effects .scanlines, .og-capture .scanlines { mix-blend-mode: screen; }
 
 .embers {
   position: fixed;
@@ -99,7 +99,6 @@ a:hover { color: var(--ember-hot); }
   background: var(--ember-hot);
   box-shadow: 0 0 6px 1px rgba(255, 120, 20, 0.55);
   opacity: 0;
-  animation: rise var(--dur) linear var(--delay) infinite;
 }
 @keyframes rise {
   0%   { transform: translate(0, 0) scale(1); opacity: 0; }
@@ -109,9 +108,9 @@ a:hover { color: var(--ember-hot); }
   100% { transform: translate(calc(var(--drift) * 1.8), -102vh) scale(0.4); opacity: 0; }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .embers span { animation: none; }
-  html { scroll-behavior: auto; }
+@media (prefers-reduced-motion: no-preference) and (update: fast) {
+  html.effects { scroll-behavior: smooth; }
+  .effects .embers span { animation: rise var(--dur) linear var(--delay) infinite; }
 }
 
 /* ---- layout ------------------------------------------------------- */
@@ -137,12 +136,13 @@ a:hover { color: var(--ember-hot); }
   font-size: 1rem;
   line-height: 1.5;
   letter-spacing: 0.01em;
-  animation: topbar-enter 0.5s cubic-bezier(0.4, 0, 0.2, 1) both;
 }
-
-@keyframes topbar-enter {
-  from { transform: translateY(calc(-100% - 12px)); }
-  to { transform: translateY(0); }
+@media (prefers-reduced-motion: no-preference) and (update: fast) {
+  .effects .topbar-shell { transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1); }
+  /* A late script must not move a header that has already painted. */
+  @starting-style {
+    .effects .topbar-shell { transform: translateY(calc(-100% - 12px)); }
+  }
 }
 
 .topbar-frosted {
@@ -154,24 +154,27 @@ a:hover { color: var(--ember-hot); }
      labels off. `clip` keeps the rounded-corner clipping without scrolling. */
   overflow: hidden;
   overflow: clip;
-  /* Restore the pill only once the menu has finished closing. */
   border-radius: 9999px;
-  transition: border-radius 0s 0.28s;
 }
 
-.topbar-frosted.is-expanded {
+.topbar-frosted:has(.mobile-menu[open]) {
   border-radius: 2rem;
-  transition-delay: 0s;
 }
 
 .topbar-frosted::before {
   content: "";
+  background: var(--bg-raised);
   position: absolute;
   inset: 0;
   border-radius: inherit;
-  -webkit-backdrop-filter: blur(var(--frosted-surface-blur));
-  backdrop-filter: blur(var(--frosted-surface-blur));
   z-index: -2;
+}
+@supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
+  .effects .topbar-frosted::before {
+    background: transparent;
+    -webkit-backdrop-filter: blur(var(--frosted-surface-blur));
+    backdrop-filter: blur(var(--frosted-surface-blur));
+  }
 }
 
 .topbar-frosted::after {
@@ -195,7 +198,7 @@ a:hover { color: var(--ember-hot); }
   }
 }
 
-.topbar-measure {
+.topbar-shell[data-compact="true"] .topbar-desktop-nav {
   position: absolute;
   left: 0;
   top: 0;
@@ -292,6 +295,10 @@ a:hover { color: var(--ember-hot); }
 }
 
 .topbar-hamburger {
+  position: absolute;
+  top: 8px;
+  right: 16px;
+  list-style: none;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -302,6 +309,10 @@ a:hover { color: var(--ember-hot); }
   color: var(--text-dim);
   cursor: pointer;
   transition: color 0.2s ease;
+}
+
+@media (min-width: 768px) {
+  .topbar-hamburger { right: 20px; }
 }
 
 .topbar-hamburger:hover {
@@ -321,9 +332,6 @@ a:hover { color: var(--ember-hot); }
   height: 2px;
   border-radius: 9999px;
   background: currentColor;
-  transition:
-    transform 0.35s cubic-bezier(0.4, 0, 0.2, 1),
-    opacity 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .topbar-hamburger-lines span:nth-child(1) {
@@ -338,39 +346,49 @@ a:hover { color: var(--ember-hot); }
   top: 16px;
 }
 
-.topbar-hamburger.is-open .topbar-hamburger-lines span:nth-child(1) {
+.mobile-menu[open] .topbar-hamburger-lines span:nth-child(1) {
   transform: translateY(7px) rotate(45deg);
 }
 
-.topbar-hamburger.is-open .topbar-hamburger-lines span:nth-child(2) {
+.mobile-menu[open] .topbar-hamburger-lines span:nth-child(2) {
   opacity: 0;
   transform: scale(0);
 }
 
-.topbar-hamburger.is-open .topbar-hamburger-lines span:nth-child(3) {
+.mobile-menu[open] .topbar-hamburger-lines span:nth-child(3) {
   transform: translateY(-7px) rotate(-45deg);
 }
 
-.mobile-menu {
-  display: grid;
-  grid-template-rows: 0fr;
-  visibility: hidden;
-  overflow: hidden;
-  transition:
-    visibility 0.28s,
-    grid-template-rows 0.28s cubic-bezier(0.4, 0, 0.2, 1),
-    opacity 0.28s cubic-bezier(0.4, 0, 0.2, 1);
-  opacity: 0;
+.mobile-menu { display: none; }
+.topbar-shell[data-compact="true"] .mobile-menu { display: block; }
+
+/* Before measurement, or without script, use the native disclosure on small screens.
+   Let it scroll out of view when a link jumps to a section. */
+@media (max-width: 68rem) {
+  .topbar-shell:not([data-compact]) { position: absolute; }
+  .topbar-shell:not([data-compact]) .topbar-desktop-nav { position: absolute; visibility: hidden; }
+  .topbar-shell:not([data-compact]) .mobile-menu { display: block; }
 }
 
-.mobile-menu.is-open {
-  grid-template-rows: 1fr;
-  visibility: visible;
-  opacity: 1;
-}
-
-.mobile-menu-inner {
-  min-height: 0;
+@media (prefers-reduced-motion: no-preference) and (update: fast) {
+  .effects .topbar-hamburger-lines span {
+    transition:
+      transform 0.35s cubic-bezier(0.4, 0, 0.2, 1),
+      opacity 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  @supports (interpolate-size: allow-keywords) and selector(details::details-content) {
+    /* Restore the pill only once the menu has finished closing. */
+    .effects .topbar-frosted { transition: border-radius 0s 0.28s; }
+    .effects .topbar-frosted:has(.mobile-menu[open]) { transition-delay: 0s; }
+    .effects .mobile-menu::details-content {
+      interpolate-size: allow-keywords;
+      block-size: 0;
+      overflow: clip;
+      opacity: 0;
+      transition: block-size 0.28s ease, opacity 0.28s ease, content-visibility 0.28s allow-discrete;
+    }
+    .effects .mobile-menu[open]::details-content { block-size: auto; opacity: 1; }
+  }
 }
 
 .mobile-menu-nav {
@@ -380,6 +398,7 @@ a:hover { color: var(--ember-hot); }
   max-width: 80rem;
   margin: 0 auto;
   padding: 24px 16px;
+  max-height: calc(100vh - 88px);
   max-height: calc(100dvh - 88px);
   overflow-y: auto;
 }
@@ -390,24 +409,17 @@ a:hover { color: var(--ember-hot); }
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .topbar-shell {
-    animation: none;
-  }
-
-  .topbar-frosted,
-  .topbar-hamburger-lines span,
-  .mobile-menu {
-    transition: none;
-  }
-}
-
 /* ---- page layout ---------------------------------------------------- */
 
-main.wrap {
+main {
+  position: relative;
+  z-index: 2;
+  padding-top: 4.75rem;
+}
+main .wrap {
   max-width: 76rem;
   width: 88%;
-  padding: 4.75rem 0 0;
+  padding: 0;
 }
 .columns {
   display: grid;
@@ -443,27 +455,28 @@ h1, h2, h3 {
   line-height: 1.15;
 }
 h1 {
-  font-size: clamp(2.375rem, 3.95vw, 3.4375rem);
-  line-height: 1.1;
-  letter-spacing: -0.01em;
+  font-size: clamp(2.75rem, 5.1vw, 4.625rem);
+  line-height: 1.12;
+  letter-spacing: -0.018em;
+  text-wrap: balance;
   text-shadow: 0 0 32px rgba(255, 106, 0, 0.25);
 }
-h1 span, h2, .label, .live { color: var(--ember); }
+h1 span, h2, .label { color: var(--ember); }
 h2 {
   font-size: clamp(1.75rem, 3vw, 2.25rem);
   text-wrap: balance;
 }
 h3 { font-size: 1.5rem; line-height: 1.3; }
 p { text-wrap: pretty; }
-main p a, details a {
+main p a, main details a {
   text-decoration: underline;
   text-underline-offset: 0.21em;
   text-decoration-color: var(--wire);
 }
-main p a:hover, details a:hover { text-decoration-color: currentColor; }
+main p a:hover, main details a:hover { text-decoration-color: currentColor; }
 h2 + p { margin-top: 1.5rem; }
 p + p { margin-top: 1rem; }
-.label, .caption {
+.label {
   font: 500 0.8125rem/1.35 var(--mono-text);
   text-transform: uppercase;
   letter-spacing: 0.12em;
@@ -476,13 +489,85 @@ p + p { margin-top: 1rem; }
 }
 
 /* Cover */
-.hero { padding-block: clamp(4.25rem, 6.2vw, 6rem); }
+.hero {
+  --mesh-edge: min(40vw, 80%);
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  text-align: center;
+  padding-block: clamp(5rem, 8vw, 8rem) clamp(6rem, 10vw, 10rem);
+}
+.hero::before, .hero::after, .signals {
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  bottom: 0;
+  width: clamp(19rem, 50%, 60rem);
+  height: clamp(15rem, 29vw, 30rem);
+}
+@supports (mask-image: linear-gradient(transparent, currentColor)) {
+  .hero::before, .hero::after {
+    content: "";
+    z-index: -2;
+    background: linear-gradient(90deg, var(--ember) 2%, transparent var(--mesh-edge));
+    mask: url("/assets/ember-wave.svg") center bottom / 100% 100% no-repeat;
+  }
+}
+.hero::before, .signals.left { left: 0; }
+.hero::after, .signals.right { right: 0; transform: scaleX(-1); }
+.signals {
+  display: none;
+  fill: none;
+  stroke: var(--ember);
+  stroke-width: 1.75;
+  stroke-dasharray: 3 4 3 4 16 1100;
+  opacity: 0.75;
+  mask: linear-gradient(90deg, var(--bg) 18%, transparent var(--mesh-edge));
+}
+
+/* Each route is 1000 units long. Start and finish with the pulse off the path. */
+@keyframes relay {
+  from { stroke-dashoffset: 60; }
+  to { stroke-dashoffset: -1010; }
+}
+@keyframes settle {
+  from { scale: 1 1; }
+  to { scale: 1.15 0.7; }
+}
+@media (prefers-reduced-motion: no-preference) and (update: fast) {
+  @supports (mask-image: linear-gradient(transparent, currentColor)) and (animation: relay 1s) {
+    .effects .signals { display: block; }
+  }
+  .signals use { animation: relay 3.6s linear both; }
+  .signals.right .upper, .signals.left .lower { animation-direction: reverse; }
+  .signals .lower { animation-delay: 0.85s; }
+  .signals .middle { animation-duration: 4.5s; }
+
+  @supports (animation-timeline: scroll(root)) and (animation-range: 0 32rem) {
+    .effects main .hero::before, .effects main .hero::after, .effects .signals {
+      transform-origin: center bottom;
+      animation: settle linear both;
+      animation-timeline: scroll(root);
+      animation-range: 0 32rem;
+    }
+    .signals .middle {
+      animation-duration: auto;
+      animation-timeline: scroll(root);
+      animation-range: 0 28rem;
+    }
+  }
+}
+h1 span { display: block; }
 .intro {
-  margin-block: 1.75rem 2.25rem;
-  font-size: 1rem;
+  max-width: 63ch;
+  margin: 2rem auto 2.25rem;
+  font-size: 1.0625rem;
+  text-wrap: balance;
 }
 .actions {
   display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
   align-items: center;
   gap: clamp(1.5rem, 2.6vw, 2.5rem);
   font-family: var(--font-display);
@@ -506,47 +591,6 @@ p + p { margin-top: 1rem; }
   box-shadow: 0 0 28px rgba(255, 106, 0, 0.45);
 }
 .button span { font: 1.2em/1 system-ui, sans-serif; }
-.showcase {
-  list-style: none;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.5rem 1.125rem;
-}
-.showcase a { display: block; color: var(--white-hot); }
-.showcase a:hover { color: var(--ember-hot); }
-.showcase img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 1.42;
-  object-fit: cover;
-  object-position: top center;
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  background: var(--bg-raised);
-}
-.showcase .shot-seedit-archive { object-position: top left; }
-.showcase a:is(:hover, :focus-visible) img { border-color: var(--ember); }
-.caption {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.3rem;
-  margin-top: 0.7rem;
-  font-size: clamp(0.75rem, 1.04vw, 0.875rem);
-  letter-spacing: 0.075em;
-}
-.caption span { font-size: 0.82em; }
-.preview { color: var(--text); }
-.live::before {
-  content: "";
-  display: inline-block;
-  vertical-align: middle;
-  margin: 0 0.45em 0.1em 0;
-  width: 0.46em;
-  height: 0.46em;
-  border-radius: 50%;
-  background: currentColor;
-}
 
 /* Community hosting */
 .label { margin-bottom: 1.25rem; }
@@ -556,8 +600,8 @@ p + p { margin-top: 1rem; }
   padding-left: 1em;
   margin-left: 0.8em;
 }
-details { margin-top: 1rem; font-size: 0.875rem; }
-summary {
+main details { margin-top: 1rem; font-size: 0.875rem; }
+main summary {
   display: flex;
   align-items: center;
   gap: 0.6rem;
@@ -570,13 +614,13 @@ summary {
   font-weight: 600;
 }
 summary::-webkit-details-marker { display: none; }
-summary::before {
+main summary::before {
   content: "+" / "";
   color: var(--ember);
   font: 500 1.4rem/1 var(--mono-text);
 }
-details[open] summary::before { content: "−" / ""; }
-summary:hover { color: var(--ember-hot); }
+main details[open] summary::before { content: "−" / ""; }
+main summary:hover { color: var(--ember-hot); }
 details p { margin-block: 0.8rem; }
 .example { text-align: center; }
 .example svg {
@@ -586,9 +630,17 @@ details p { margin-block: 0.8rem; }
   fill: var(--white-hot);
 }
 .mesh { fill: none; stroke: var(--wire); stroke-width: 1.4; }
-.mesh .active { stroke: var(--ember); }
+.forge-links { stroke: var(--ember); }
+.self-caption { display: none; }
+.example:has([value="self"]:checked) .forge-links { stroke: var(--wire); }
+.example:has([value="self"]:checked) .self-links { stroke: var(--ember); }
+.example:has([value="self"]:checked) .forge-caption { display: none; }
+.example:has([value="self"]:checked) .self-caption { display: inline; }
+@supports not selector(:has(:checked)) {
+  .example fieldset { display: none; }
+}
 .host { fill: var(--ember); transform: translate(188px, 154px); }
-.host.self-hosted { transform: translate(368px, 144px); }
+.example:has([value="self"]:checked) .host { transform: translate(368px, 144px); }
 .host .ring { fill: var(--line-dim); stroke: var(--ember); }
 .host text {
   font: 500 19px var(--mono-text);
@@ -673,7 +725,7 @@ legend {
 /* ---- footer -------------------------------------------------------- */
 
 .site-footer {
-  margin-top: 110px;
+  margin-top: var(--section-space);
   border-top: 1px solid var(--line-dim);
   padding: 44px 0 56px;
   position: relative;
@@ -725,33 +777,34 @@ legend {
 }
 .colophon b { color: var(--ember); font-weight: 400; }
 
-@media (prefers-reduced-motion: no-preference) {
-  .host { transition: transform 480ms cubic-bezier(0.2, 0.75, 0.2, 1); }
-  .mesh path { transition: stroke 320ms ease; }
-  .button { transition: background 0.2s ease, box-shadow 0.2s ease; }
+@media (prefers-reduced-motion: no-preference) and (update: fast) {
+  .effects .host { transition: transform 480ms cubic-bezier(0.2, 0.75, 0.2, 1); }
+  .effects .mesh path { transition: stroke 320ms ease; }
+  .effects .button { transition: background 0.2s ease, box-shadow 0.2s ease; }
 }
 
 @media (max-width: 64rem) {
   :root { --gap: 2.5rem; }
-  main.wrap { width: 90%; }
-  .showcase { gap: 1.25rem 0.85rem; }
-  .caption { letter-spacing: 0.035em; }
+  main .wrap { width: 90%; }
   .service { grid-template-columns: 1fr 2fr auto; gap: 1.75rem; }
   .involvement { padding-left: 0; }
 }
 
 @media (max-width: 54rem) {
-  :root { --section-space: 3.5rem; }
-  main.wrap { width: min(89%, 39rem); }
+  main .wrap { width: min(89%, 39rem); }
   .columns { grid-template-columns: minmax(0, 1fr); }
-  .hero { padding-block: 3.25rem var(--section-space); }
-  h1 { font-size: clamp(2rem, 8.6vw, 3.375rem); }
+  .hero { padding-block: 4rem 6rem; }
+  h1 { font-size: clamp(1.6875rem, 8.5vw, 3.5rem); }
+  .intro { font-size: 1rem; margin-block: 1.5rem 1.875rem; }
   h2 { font-size: clamp(1.75rem, 6.25vw, 2.25rem); }
-  .intro { margin-block: 1.5rem 1.75rem; }
-  .caption { font-size: clamp(0.6875rem, 2.7vw, 0.875rem); }
   .service { grid-template-columns: 1fr; gap: 0.75rem; }
   .service .outbound { justify-self: start; }
   #services h2 { margin-bottom: 1.875rem; }
+}
+
+@media (max-width: 44rem) {
+  .hero::before, .hero::after, .signals { height: 7.5rem; }
+  .signals { stroke-width: 3; }
 }
 
 @media (max-width: 760px) {
@@ -759,16 +812,11 @@ legend {
 }
 
 @media (max-width: 30rem) {
-  :root { --section-space: 3rem; --gap: 2rem; }
-  .hero { padding-top: 2.5rem; }
-  h1 { font-size: 8.6vw; }
-  .intro { font-size: 0.9375rem; margin-block: 1.25rem 1.5rem; }
-  .actions { gap: 1.25rem; font-size: 0.9375rem; flex-wrap: wrap; }
+  :root { --gap: 2rem; }
+  .hero { padding-top: 3.5rem; }
+  .intro { font-size: 0.9375rem; }
+  .actions { gap: 1.25rem; font-size: 0.9375rem; }
   .button { gap: 0.6rem; padding: 0.75rem 1rem; }
-  .showcase { gap: 1.125rem 0.75rem; }
-  .showcase img { border-radius: 6px; }
-  .caption { margin-top: 0.5rem; letter-spacing: 0.01em; }
-  .caption span { font-size: 0.625rem; }
   .label { font-size: 0.75rem; letter-spacing: 0.08em; }
   .host-options label { padding-inline: 0.875rem; }
   .example svg { margin-bottom: 0.75rem; }
@@ -778,11 +826,9 @@ legend {
 .og-capture {
   width: 1200px;
   height: 630px;
-  padding-inline: 72px;
   display: grid;
-  grid-template-columns: 1fr 440px;
-  align-items: center;
-  gap: 64px;
+  place-items: center;
+  padding: 0 50px 32px;
 }
 .og-capture .topbar-brand-name { font-size: 32px; }
-.og-capture h1 { font-size: 54px; margin-top: 40px; }
+.og-capture h1 { font-size: 64px; margin-top: 40px; }

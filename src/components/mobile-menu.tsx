@@ -1,17 +1,18 @@
 import type { ReactNode } from "react";
 
-export function MobileMenu({ isOpen, children }: { isOpen: boolean; children: ReactNode }) {
+export function MobileMenu({ children }: { children: ReactNode }) {
   return (
-    <div
-      id="mobile-menu"
-      className={isOpen ? "mobile-menu is-open" : "mobile-menu"}
-      inert={!isOpen}
-    >
-      <div className="mobile-menu-inner">
-        <nav className="mobile-menu-nav" aria-label="Mobile">
-          {children}
-        </nav>
-      </div>
-    </div>
+    <details className="mobile-menu">
+      <summary className="topbar-hamburger" aria-label="Menu">
+        <span className="topbar-hamburger-lines" aria-hidden="true">
+          <span />
+          <span />
+          <span />
+        </span>
+      </summary>
+      <nav className="mobile-menu-nav" aria-label="Mobile">
+        {children}
+      </nav>
+    </details>
   );
 }

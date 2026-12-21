@@ -1,6 +1,9 @@
 import { randomUUID } from "node:crypto";
 import react from "@vitejs/plugin-react";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
 import { defineConfig } from "vite";
+import { App } from "./src/App";
 import { openInBrowser, selectPreviewUrl } from "./scripts/local-server-utils.mjs";
 
 const proxy = process.env.FORGE_PREVIEW === "1" && process.env.PORTLESS_URL;
@@ -9,6 +12,12 @@ const instance = randomUUID();
 export default defineConfig({
   plugins: [
     react(),
+    {
+      name: "forge-static-page",
+      transformIndexHtml(html) {
+        return html.replace("<!--forge-app-->", () => renderToStaticMarkup(createElement(App)));
+      },
+    },
     {
       name: "forge-preview",
       configureServer(server) {

@@ -1,4 +1,3 @@
-import { Analytics } from "@vercel/analytics/react";
 import type { CSSProperties } from "react";
 import { ForgeMark } from "./components/forge-mark";
 import { HostingExample } from "./components/hosting-example";
@@ -57,24 +56,31 @@ const imagesUrl = "https://images.bitsocialforge.com";
 const boardArchiveUrl = "https://5archive.org";
 const communityArchiveUrl = "https://seeditarchive.org";
 
-const products = [
-  { name: "Forge RPC", image: "forge-rpc", href: "#forge-rpc", preview: true },
-  { name: "Forge Images", image: "forge-images", href: imagesUrl },
-  { name: "5archive", image: "5archive", href: boardArchiveUrl },
-  { name: "Seedit Archive", image: "seedit-archive", href: communityArchiveUrl },
-];
-
 function Hero() {
   return (
-    <section className="hero columns" aria-labelledby="intro">
-      <div>
+    <section className="hero" aria-labelledby="intro">
+      {["left", "right"].map((side) => (
+        <svg
+          key={side}
+          className={`signals ${side}`}
+          aria-hidden="true"
+          viewBox="0 0 900 520"
+          preserveAspectRatio="none"
+        >
+          <use className="upper" href="/assets/ember-wave.svg#upper" />
+          <use className="middle" href="/assets/ember-wave.svg#middle" />
+          <use className="lower" href="/assets/ember-wave.svg#lower" />
+        </svg>
+      ))}
+      <div className="wrap">
         <h1 id="intro">
           One-click hosting for social media <span>nobody can shut down</span>
         </h1>
         <p className="intro">
           We’re building Forge RPC for Bitsocial, an open network where you can change hosts without
           losing your community. Today we host media and archive discussions for{" "}
-          <a href="https://seedit.app">Seedit</a> and <a href="https://5chan.app">5chan</a>.
+          <a href="https://seedit.app">Seedit</a>&nbsp;and&nbsp;
+          <a href="https://5chan.app">5chan</a>.
         </p>
         <div className="actions">
           <a className="button" href="#services">
@@ -83,23 +89,6 @@ function Hero() {
           <a href="#forge-rpc">How it works</a>
         </div>
       </div>
-      <ul className="showcase" aria-label="Forge products" role="list">
-        {products.map(({ name, image, href, preview }) => (
-          <li key={image}>
-            <a href={href}>
-              <img
-                className={`shot-${image}`}
-                src={`/assets/${image}.webp`}
-                alt={preview ? "Sign-up in Seedit" : ""}
-              />
-              <span className="caption">
-                {name}
-                <span className={preview ? "preview" : "live"}>{preview ? "Preview" : "Live"}</span>
-              </span>
-            </a>
-          </li>
-        ))}
-      </ul>
     </section>
   );
 }
@@ -288,14 +277,15 @@ export function App() {
     <>
       <Atmosphere />
       <Topbar />
-      <main className="wrap">
+      <main>
         <Hero />
-        <ForgeRpc />
-        <Services />
-        <Company />
+        <div className="wrap">
+          <ForgeRpc />
+          <Services />
+          <Company />
+        </div>
       </main>
       <SiteFooter />
-      <Analytics />
     </>
   );
 }
