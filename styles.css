@@ -773,3 +773,16 @@ legend {
   .host-options label { padding-inline: 0.875rem; }
   .example svg { margin-bottom: 0.75rem; }
 }
+
+/* Fixed-size social preview for og.html */
+.og-capture {
+  width: 1200px;
+  height: 630px;
+  padding-inline: 72px;
+  display: grid;
+  grid-template-columns: 1fr 440px;
+  align-items: center;
+  gap: 64px;
+}
+.og-capture .topbar-brand-name { font-size: 32px; }
+.og-capture h1 { font-size: 54px; margin-top: 40px; }
