@@ -1,16 +1,37 @@
-import { StrictMode } from "react";
-import { createRoot } from "react-dom/client";
-import { App } from "./App";
+import { inject } from "@vercel/analytics";
 import "./lib/dev-tools";
 
-const root = document.getElementById("root");
+// HTML and CSS handle the page, including the menu. Enhance its fit and dismissal.
+const header = document.querySelector("header");
+const menu = header?.querySelector("details");
+const bar = header?.querySelector<HTMLElement>(".topbar-content");
+const logo = bar?.querySelector("a");
+const nav = bar?.querySelector("nav");
 
-if (!root) {
-  throw new Error("Missing #root element");
+if (header && menu && bar && logo && nav && "ResizeObserver" in window) {
+  const measure = () => {
+    const compact = logo.offsetWidth + nav.offsetWidth + 160 > bar.clientWidth;
+    header.dataset.compact = String(compact);
+    if (!compact) menu.open = false;
+  };
+  const observer = new ResizeObserver(measure);
+  for (const item of [bar, logo, nav]) observer.observe(item);
+  measure();
+
+  const closeOutside = (event: Event) => {
+    if (menu.open && !header.contains(event.target as Node)) menu.open = false;
+  };
+  document.addEventListener("pointerdown", closeOutside);
+  document.addEventListener("focusin", closeOutside);
+  header.addEventListener("click", (event) => {
+    if (event.target instanceof Element && event.target.closest("a")) menu.open = false;
+  });
+  document.addEventListener("keydown", (event) => {
+    if (menu.open && event.key === "Escape") {
+      menu.open = false;
+      menu.querySelector("summary")?.focus();
+    }
+  });
 }
 
-createRoot(root).render(
-  <StrictMode>
-    <App />
-  </StrictMode>,
-);
+inject();

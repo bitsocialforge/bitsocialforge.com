@@ -1,4 +1,3 @@
-import { Analytics } from "@vercel/analytics/react";
 import type { CSSProperties } from "react";
 import { ForgeMark } from "./components/forge-mark";
 import { HostingExample } from "./components/hosting-example";
@@ -287,7 +286,6 @@ export function App() {
         </div>
       </main>
       <SiteFooter />
-      <Analytics />
     </>
   );
 }

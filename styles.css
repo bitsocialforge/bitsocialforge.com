@@ -159,7 +159,7 @@ a:hover { color: var(--ember-hot); }
   transition: border-radius 0s 0.28s;
 }
 
-.topbar-frosted.is-expanded {
+.topbar-frosted:has(.mobile-menu[open]) {
   border-radius: 2rem;
   transition-delay: 0s;
 }
@@ -195,7 +195,7 @@ a:hover { color: var(--ember-hot); }
   }
 }
 
-.topbar-measure {
+.topbar-shell[data-compact="true"] .topbar-desktop-nav {
   position: absolute;
   left: 0;
   top: 0;
@@ -292,6 +292,10 @@ a:hover { color: var(--ember-hot); }
 }
 
 .topbar-hamburger {
+  position: absolute;
+  top: 8px;
+  right: 16px;
+  list-style: none;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -302,6 +306,10 @@ a:hover { color: var(--ember-hot); }
   color: var(--text-dim);
   cursor: pointer;
   transition: color 0.2s ease;
+}
+
+@media (min-width: 768px) {
+  .topbar-hamburger { right: 20px; }
 }
 
 .topbar-hamburger:hover {
@@ -338,39 +346,41 @@ a:hover { color: var(--ember-hot); }
   top: 16px;
 }
 
-.topbar-hamburger.is-open .topbar-hamburger-lines span:nth-child(1) {
+.mobile-menu[open] .topbar-hamburger-lines span:nth-child(1) {
   transform: translateY(7px) rotate(45deg);
 }
 
-.topbar-hamburger.is-open .topbar-hamburger-lines span:nth-child(2) {
+.mobile-menu[open] .topbar-hamburger-lines span:nth-child(2) {
   opacity: 0;
   transform: scale(0);
 }
 
-.topbar-hamburger.is-open .topbar-hamburger-lines span:nth-child(3) {
+.mobile-menu[open] .topbar-hamburger-lines span:nth-child(3) {
   transform: translateY(-7px) rotate(-45deg);
 }
 
-.mobile-menu {
-  display: grid;
-  grid-template-rows: 0fr;
-  visibility: hidden;
-  overflow: hidden;
-  transition:
-    visibility 0.28s,
-    grid-template-rows 0.28s cubic-bezier(0.4, 0, 0.2, 1),
-    opacity 0.28s cubic-bezier(0.4, 0, 0.2, 1);
-  opacity: 0;
+.mobile-menu { display: none; }
+.topbar-shell[data-compact="true"] .mobile-menu { display: block; }
+
+/* Before measurement, or without script, use the native disclosure on small screens.
+   Let it scroll out of view when a link jumps to a section. */
+@media (max-width: 68rem) {
+  .topbar-shell:not([data-compact]) { position: absolute; }
+  .topbar-shell:not([data-compact]) .topbar-desktop-nav { position: absolute; visibility: hidden; }
+  .topbar-shell:not([data-compact]) .mobile-menu { display: block; }
 }
 
-.mobile-menu.is-open {
-  grid-template-rows: 1fr;
-  visibility: visible;
-  opacity: 1;
-}
-
-.mobile-menu-inner {
-  min-height: 0;
+@media (prefers-reduced-motion: no-preference) {
+  @supports (interpolate-size: allow-keywords) and selector(details::details-content) {
+    .mobile-menu::details-content {
+      interpolate-size: allow-keywords;
+      block-size: 0;
+      overflow: clip;
+      opacity: 0;
+      transition: block-size 0.28s ease, opacity 0.28s ease, content-visibility 0.28s allow-discrete;
+    }
+    .mobile-menu[open]::details-content { block-size: auto; opacity: 1; }
+  }
 }
 
 .mobile-menu-nav {
@@ -380,6 +390,7 @@ a:hover { color: var(--ember-hot); }
   max-width: 80rem;
   margin: 0 auto;
   padding: 24px 16px;
+  max-height: calc(100vh - 88px);
   max-height: calc(100dvh - 88px);
   overflow-y: auto;
 }
@@ -396,8 +407,7 @@ a:hover { color: var(--ember-hot); }
   }
 
   .topbar-frosted,
-  .topbar-hamburger-lines span,
-  .mobile-menu {
+  .topbar-hamburger-lines span {
     transition: none;
   }
 }
@@ -461,12 +471,12 @@ h2 {
 }
 h3 { font-size: 1.5rem; line-height: 1.3; }
 p { text-wrap: pretty; }
-main p a, details a {
+main p a, main details a {
   text-decoration: underline;
   text-underline-offset: 0.21em;
   text-decoration-color: var(--wire);
 }
-main p a:hover, details a:hover { text-decoration-color: currentColor; }
+main p a:hover, main details a:hover { text-decoration-color: currentColor; }
 h2 + p { margin-top: 1.5rem; }
 p + p { margin-top: 1rem; }
 .label {
@@ -590,8 +600,8 @@ h1 span { display: block; }
   padding-left: 1em;
   margin-left: 0.8em;
 }
-details { margin-top: 1rem; font-size: 0.875rem; }
-summary {
+main details { margin-top: 1rem; font-size: 0.875rem; }
+main summary {
   display: flex;
   align-items: center;
   gap: 0.6rem;
@@ -604,13 +614,13 @@ summary {
   font-weight: 600;
 }
 summary::-webkit-details-marker { display: none; }
-summary::before {
+main summary::before {
   content: "+" / "";
   color: var(--ember);
   font: 500 1.4rem/1 var(--mono-text);
 }
-details[open] summary::before { content: "−" / ""; }
-summary:hover { color: var(--ember-hot); }
+main details[open] summary::before { content: "−" / ""; }
+main summary:hover { color: var(--ember-hot); }
 details p { margin-block: 0.8rem; }
 .example { text-align: center; }
 .example svg {
@@ -620,9 +630,17 @@ details p { margin-block: 0.8rem; }
   fill: var(--white-hot);
 }
 .mesh { fill: none; stroke: var(--wire); stroke-width: 1.4; }
-.mesh .active { stroke: var(--ember); }
+.forge-links { stroke: var(--ember); }
+.self-caption { display: none; }
+.example:has([value="self"]:checked) .forge-links { stroke: var(--wire); }
+.example:has([value="self"]:checked) .self-links { stroke: var(--ember); }
+.example:has([value="self"]:checked) .forge-caption { display: none; }
+.example:has([value="self"]:checked) .self-caption { display: inline; }
+@supports not selector(:has(:checked)) {
+  .example fieldset { display: none; }
+}
 .host { fill: var(--ember); transform: translate(188px, 154px); }
-.host.self-hosted { transform: translate(368px, 144px); }
+.example:has([value="self"]:checked) .host { transform: translate(368px, 144px); }
 .host .ring { fill: var(--line-dim); stroke: var(--ember); }
 .host text {
   font: 500 19px var(--mono-text);
