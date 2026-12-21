@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Bitsocial Forge — Hosting for Social Media You Control</title>
+  <title>Bitsocial Forge — One-click hosting for social media nobody can shut down</title>
   <link rel="icon" href="/assets/favicon.svg">
   <meta name="robots" content="noindex">
   <!-- Capture /og.html on the dev server at 1200 × 630 to render public/assets/og.png. -->
@@ -11,21 +11,25 @@
     body {
       width: 1200px;
       height: 630px;
-      padding-inline: 80px;
-      display: flex;
+      padding-inline: 72px;
+      display: grid;
+      grid-template-columns: 1fr 440px;
       align-items: center;
-      gap: 80px;
-      background: radial-gradient(900px 600px at 100% 0%, var(--glow), transparent 68%), var(--bg);
+      gap: 64px;
     }
-    .brand { color: var(--title); font-size: 22px; gap: 18px; }
-    h1 { font-size: 88px; margin-top: 48px; }
-    .showcase { width: 440px; }
+    .topbar-brand-name { font-size: 32px; }
+    h1 { font-size: 54px; margin-top: 40px; }
   </style>
 </head>
 <body>
+  <div class="furnace-glow"></div>
+  <div class="scanlines"></div>
   <div>
-    <div class="brand"><img src="/assets/logo.svg" alt="" width="56" height="56">Bitsocial Forge</div>
-    <h1>Hosting for<br>social media<br><span>you control.</span></h1>
+    <div class="topbar-brand">
+      <img src="/assets/logo.svg" alt="" width="56" height="56">
+      <span class="topbar-brand-name">Bitsocial <em>Forge</em></span>
+    </div>
+    <h1>One-click hosting for social media <span>nobody can shut down</span></h1>
   </div>
   <div class="showcase">
     <img src="/assets/forge-rpc.webp" alt="Forge RPC preview">

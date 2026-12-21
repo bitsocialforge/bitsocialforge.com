@@ -26,7 +26,6 @@ upstream portions remain under the licenses above.
 | Material | Upstream project | License | Local license |
 | --- | --- | --- | --- |
 | Exo | [Google Fonts: Exo](https://github.com/google/fonts/tree/main/ofl/exo) | SIL Open Font License 1.1 | [`public/fonts/LICENSE-exo.txt`](public/fonts/LICENSE-exo.txt) |
-| Manrope | [Manrope](https://github.com/sharanda/manrope) | SIL Open Font License 1.1 | [`public/fonts/LICENSE-manrope.txt`](public/fonts/LICENSE-manrope.txt) |
 | Spline Sans Mono | [Google Fonts: Spline Sans Mono](https://github.com/google/fonts/tree/main/ofl/splinesansmono) | SIL Open Font License 1.1 | [`public/fonts/LICENSE-spline-sans-mono.txt`](public/fonts/LICENSE-spline-sans-mono.txt) |
 
 Package dependencies that are installed from `yarn.lock` retain their own

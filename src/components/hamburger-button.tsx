@@ -11,15 +11,17 @@ export function HamburgerButton({ ref, isOpen, onClick }: HamburgerButtonProps) 
     <button
       ref={ref}
       type="button"
-      className="topbar-hamburger"
+      className={isOpen ? "topbar-hamburger is-open" : "topbar-hamburger"}
       onClick={onClick}
       aria-label={isOpen ? "Close menu" : "Open menu"}
       aria-controls="mobile-menu"
       aria-expanded={isOpen}
     >
-      <span aria-hidden="true" />
-      <span aria-hidden="true" />
-      <span aria-hidden="true" />
+      <span className="topbar-hamburger-lines" aria-hidden="true">
+        <span />
+        <span />
+        <span />
+      </span>
     </button>
   );
 }

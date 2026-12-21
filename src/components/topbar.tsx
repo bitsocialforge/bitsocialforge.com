@@ -29,7 +29,7 @@ export function Topbar() {
     // Keep the desktop links measurable when hidden so font and zoom changes
     // can switch the navigation without relying on a device breakpoint.
     const measure = () => {
-      const needsMenu = logo.offsetWidth + nav.offsetWidth + 64 > bar.clientWidth;
+      const needsMenu = logo.offsetWidth + nav.offsetWidth + 160 > bar.clientWidth;
       setCompact(needsMenu);
       if (!needsMenu) setOpen(false);
     };
@@ -63,38 +63,41 @@ export function Topbar() {
   }, [open]);
 
   const items = links.map(({ label, href }) => (
-    <a
-      key={href}
-      href={href}
-      className={href.startsWith("https") ? "outbound" : undefined}
-      onClick={() => setOpen(false)}
-    >
+    <a key={href} href={href} className="topbar-link" onClick={() => setOpen(false)}>
       {label}
     </a>
   ));
 
   return (
-    <header className="topbar" ref={header}>
-      <div className="wrap">
-        <div className="topbar-content" ref={content}>
-          <a
-            ref={brand}
-            className="brand"
-            href="#"
-            aria-label="Bitsocial Forge home"
-            onClick={() => setOpen(false)}
-          >
-            <ForgeMark />
-            Bitsocial Forge
-          </a>
-          <nav
-            ref={navigation}
-            className={compact ? "desktop-nav compact" : "desktop-nav"}
-            aria-label="Main"
-          >
-            {items}
-          </nav>
-          {compact && <HamburgerButton ref={toggle} isOpen={open} onClick={() => setOpen(!open)} />}
+    <header className="topbar-shell" ref={header}>
+      <div className={open ? "topbar-frosted is-expanded" : "topbar-frosted"}>
+        <div className="topbar-inner">
+          <div className="topbar-content" ref={content}>
+            <a
+              ref={brand}
+              className="topbar-brand"
+              href="#"
+              aria-label="Bitsocial Forge home"
+              onClick={() => setOpen(false)}
+            >
+              <span className="topbar-brand-mark">
+                <ForgeMark />
+              </span>
+              <span className="topbar-brand-name">
+                Bitsocial <em>Forge</em>
+              </span>
+            </a>
+            <nav
+              ref={navigation}
+              className={compact ? "topbar-desktop-nav topbar-measure" : "topbar-desktop-nav"}
+              aria-label="Main"
+            >
+              {items}
+            </nav>
+            {compact && (
+              <HamburgerButton ref={toggle} isOpen={open} onClick={() => setOpen(!open)} />
+            )}
+          </div>
         </div>
         {compact && <MobileMenu isOpen={open}>{items}</MobileMenu>}
       </div>
