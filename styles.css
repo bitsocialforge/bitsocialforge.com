@@ -483,25 +483,70 @@ p + p { margin-top: 1rem; }
 
 /* Cover */
 .hero {
+  --mesh-edge: min(40vw, 80%);
   position: relative;
   isolation: isolate;
   overflow: clip;
   text-align: center;
   padding-block: clamp(5rem, 8vw, 8rem) clamp(6rem, 10vw, 10rem);
 }
-.hero::before, .hero::after {
-  content: "";
+.hero::before, .hero::after, .signals {
   position: absolute;
   z-index: -1;
   pointer-events: none;
   bottom: 0;
   width: clamp(19rem, 50%, 60rem);
   height: clamp(15rem, 29vw, 30rem);
-  background: linear-gradient(90deg, var(--ember) 2%, transparent min(40vw, 80%));
+}
+.hero::before, .hero::after {
+  content: "";
+  z-index: -2;
+  background: linear-gradient(90deg, var(--ember) 2%, transparent var(--mesh-edge));
   mask: url("/assets/ember-wave.svg") center bottom / 100% 100% no-repeat;
 }
-.hero::before { left: 0; }
-.hero::after { right: 0; transform: scaleX(-1); }
+.hero::before, .signals.left { left: 0; }
+.hero::after, .signals.right { right: 0; transform: scaleX(-1); }
+.signals {
+  display: none;
+  fill: none;
+  stroke: var(--white-hot);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-dasharray: 1 7 32 7 1 1100;
+  mask: linear-gradient(90deg, var(--bg) 18%, transparent var(--mesh-edge));
+  filter: drop-shadow(0 0 5px var(--ember));
+}
+
+/* Each route is 1000 units long. Start and finish with the pulse off the path. */
+@keyframes relay {
+  from { stroke-dashoffset: 60; }
+  to { stroke-dashoffset: -1010; }
+}
+@keyframes settle {
+  from { scale: 1 1; }
+  to { scale: 1.15 0.7; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .signals { display: block; }
+  .signals use { animation: relay 3.6s linear both; }
+  .signals.right .upper, .signals.left .lower { animation-direction: reverse; }
+  .signals .lower { animation-delay: 0.85s; }
+  .signals .middle { animation-duration: 4.5s; }
+
+  @supports (animation-timeline: scroll(root)) and (animation-range: 0 32rem) {
+    main .hero::before, main .hero::after, .signals {
+      transform-origin: center bottom;
+      animation: settle linear both;
+      animation-timeline: scroll(root);
+      animation-range: 0 32rem;
+    }
+    .signals .middle {
+      animation-duration: auto;
+      animation-timeline: scroll(root);
+      animation-range: 0 28rem;
+    }
+  }
+}
 h1 span { display: block; }
 .intro {
   max-width: 63ch;
@@ -741,7 +786,8 @@ legend {
 }
 
 @media (max-width: 44rem) {
-  .hero::before, .hero::after { height: 7.5rem; }
+  .hero::before, .hero::after, .signals { height: 7.5rem; }
+  .signals { stroke-width: 4.5; }
 }
 
 @media (max-width: 760px) {

@@ -60,6 +60,19 @@ const communityArchiveUrl = "https://seeditarchive.org";
 function Hero() {
   return (
     <section className="hero" aria-labelledby="intro">
+      {["left", "right"].map((side) => (
+        <svg
+          key={side}
+          className={`signals ${side}`}
+          aria-hidden="true"
+          viewBox="0 0 900 520"
+          preserveAspectRatio="none"
+        >
+          <use className="upper" href="/assets/ember-wave.svg#upper" />
+          <use className="middle" href="/assets/ember-wave.svg#middle" />
+          <use className="lower" href="/assets/ember-wave.svg#lower" />
+        </svg>
+      ))}
       <div className="wrap">
         <h1 id="intro">
           One-click hosting for social media <span>nobody can shut down</span>
