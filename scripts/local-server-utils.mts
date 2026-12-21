@@ -141,7 +141,11 @@ export function openInBrowser(url: string) {
         ? { cmd: "cmd", args: ["/c", "start", "\"\"", url] }
         : { cmd: "xdg-open", args: [url] };
 
-  spawn(opener.cmd, opener.args, { stdio: "ignore", detached: true }).unref();
+  const browser = spawn(opener.cmd, opener.args, { stdio: "ignore", detached: true });
+  browser.once("error", (error) => {
+    console.warn(`Could not open ${url} in a browser: ${error.message}`);
+  });
+  browser.unref();
 }
 
 export function forwardChildExit(child: ChildProcess) {

@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { spawnSync } from "node:child_process";
 import { test } from "node:test";
 import { selectPreviewUrl } from "./local-server-utils.mts";
 
@@ -33,3 +34,26 @@ for (const [name, reply] of [
     assert.equal(await selectPreviewUrl(proxy, direct, instance), direct);
   });
 }
+
+test(
+  "a missing browser opener only warns and leaves the server running",
+  { skip: process.platform === "win32" },
+  () => {
+    const utils = new URL("./local-server-utils.mts", import.meta.url);
+    const result = spawnSync(
+      process.execPath,
+      [
+        "--experimental-strip-types",
+        "--input-type=module",
+        "--eval",
+        `import { openInBrowser } from "${utils}"; openInBrowser("${direct}");`,
+      ],
+      {
+        encoding: "utf8",
+        env: { ...process.env, PATH: "/nonexistent-forge-opener" },
+      },
+    );
+    assert.equal(result.status, 0, result.stderr);
+    assert.match(result.stderr, /Could not open .*ENOENT/);
+  },
+);
