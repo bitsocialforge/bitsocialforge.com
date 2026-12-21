@@ -96,6 +96,41 @@ function Hero() {
   );
 }
 
+// 140 squares at 50 communities each: the 7,000 subreddits of the June 2023 blackout.
+const protestSquares = Array.from({ length: 140 }, (_, index) => index);
+
+function Why() {
+  return (
+    <section id="why" className="columns section" aria-labelledby="why-heading">
+      <div>
+        <p className="label">Why Forge exists</p>
+        <h2 id="why-heading">
+          People build communities.
+          <br />
+          Platforms own them.
+        </h2>
+        <p>
+          In June 2023, 7,000 subreddits went dark to protest one pricing decision. Reddit told
+          moderators to reopen or be replaced.
+        </p>
+        <p>
+          On Bitsocial there is no company above the moderators. A community belongs to whoever
+          holds its key.
+        </p>
+      </div>
+      <figure className="blackout">
+        <p className="label">The platform</p>
+        <div className="squares" aria-hidden="true">
+          {protestSquares.map((square) => (
+            <span key={square} />
+          ))}
+        </div>
+        <figcaption>Each square is 50 communities that closed in protest.</figcaption>
+      </figure>
+    </section>
+  );
+}
+
 function ForgeRpc() {
   return (
     <section id="forge-rpc" className="columns section" aria-labelledby="hosting-heading">
@@ -136,12 +171,91 @@ function ForgeRpc() {
   );
 }
 
+function SignUpPreview() {
+  return (
+    <section className="columns section preview" aria-labelledby="preview-heading">
+      <div>
+        <p className="label">
+          Forge RPC <span>Preview build</span>
+        </p>
+        <h2 id="preview-heading">
+          Sign up with an email.
+          <br />
+          Own a community in one step.
+        </h2>
+        <ol className="steps">
+          <li>Forge will run the computer that keeps your community online.</li>
+          <li>No wallet, seed phrase or browser extension.</li>
+          <li>You’ll keep the key and can leave at any time.</li>
+        </ol>
+      </div>
+      <figure>
+        <img
+          className="shot"
+          src="/assets/forge-rpc-sign-up.webp"
+          alt="Sign-up dialog asking for an email, a display name and a password"
+          width="1200"
+          height="877"
+          loading="lazy"
+        />
+        <figcaption>Signing up in Seedit, from the Forge RPC preview build.</figcaption>
+      </figure>
+    </section>
+  );
+}
+
+function Layers() {
+  return (
+    <section id="layers" className="columns section" aria-labelledby="layers-heading">
+      <div>
+        <p className="label">Where Forge fits</p>
+        <h2 id="layers-heading">
+          Three layers.
+          <br />
+          We run one of them.
+        </h2>
+        <p>
+          Apps like Seedit and 5chan are open source. The Bitsocial network underneath them has no
+          owner. Forge is a hosting company on that network: we keep communities online, host media
+          and archive discussions.
+        </p>
+        <p>You can use the apps and the network without us.</p>
+      </div>
+      <ol className="layers">
+        <li>
+          <h3>Apps</h3>
+          <p>Seedit, 5chan and more. Open source.</p>
+        </li>
+        <li>
+          <h3>Bitsocial network</h3>
+          <p>An open protocol. No company owns it.</p>
+        </li>
+        <li className="forge-layer">
+          <h3>Bitsocial Forge</h3>
+          <p>Hosting, media and archives.</p>
+        </li>
+      </ol>
+    </section>
+  );
+}
+
 function Services() {
   return (
     <section id="services" className="section" aria-labelledby="services-heading">
       <h2 id="services-heading">Services you can use today</h2>
       <article className="service" id="forge-images">
-        <h3>Forge Images</h3>
+        <img
+          className="shot"
+          src="/assets/forge-images.webp"
+          alt="Forge Images upload page"
+          width="640"
+          height="400"
+          loading="lazy"
+        />
+        <div>
+          <h3>Forge Images</h3>
+          <p className="status">Live</p>
+        </div>
         <div>
           <p>
             Share an image, GIF or video for free. Upload from 5chan or directly on Forge Images and
@@ -171,7 +285,18 @@ function Services() {
         </a>
       </article>
       <article className="service">
-        <h3>5archive</h3>
+        <img
+          className="shot"
+          src="/assets/5archive.webp"
+          alt="5archive search results for “session” on the /q/ board"
+          width="640"
+          height="400"
+          loading="lazy"
+        />
+        <div>
+          <h3>5archive</h3>
+          <p className="status">Live</p>
+        </div>
         <p>
           Find an old 5chan thread by a single word in a reply. Try searching for{" "}
           <a href={`${boardArchiveUrl}/search?q=session&board=q`}>“session” on /q/</a> to see the
@@ -182,7 +307,18 @@ function Services() {
         </a>
       </article>
       <article className="service">
-        <h3>Seedit Archive</h3>
+        <img
+          className="shot"
+          src="/assets/seedit-archive.webp"
+          alt="Seedit Archive search results for “pancakes”"
+          width="640"
+          height="400"
+          loading="lazy"
+        />
+        <div>
+          <h3>Seedit Archive</h3>
+          <p className="status">Live</p>
+        </div>
         <p>
           Look up posts and comments from public Seedit communities after they leave the live feed.
           Try <a href={`${communityArchiveUrl}/search?q=pancakes`}>“pancakes”</a> to find the
@@ -195,6 +331,59 @@ function Services() {
     </section>
   );
 }
+
+const networks = [
+  { name: "Fediverse", cost: "Instance size", owner: "The instance admin" },
+  { name: "Bluesky", cost: "The whole network", owner: "The AppView" },
+  { name: "Nostr", cost: "Relay traffic", owner: "Popular relays and apps" },
+  { name: "Farcaster", cost: "The whole network", owner: "Validator set and apps" },
+  {
+    name: "Bitsocial",
+    cost: "One small node per owner",
+    owner: "Only the owner, for their own community",
+  },
+];
+
+function Compare() {
+  return (
+    <section id="compare" className="section" aria-labelledby="compare-heading">
+      <p className="label">How Bitsocial differs</p>
+      <h2 id="compare-heading">Whoever pays the bill holds the switch</h2>
+      <p className="lede">
+        On other open networks, someone ends up paying for everyone’s traffic, and that someone can
+        turn a community off. On Bitsocial each owner runs one small computer for their own
+        community, or lets a host like Forge run it.
+      </p>
+      <div className="table-scroll" role="region" aria-labelledby="compare-heading" tabIndex={0}>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Network</th>
+              <th scope="col">Cost grows with</th>
+              <th scope="col">Who holds the switch</th>
+            </tr>
+          </thead>
+          <tbody>
+            {networks.map(({ name, cost, owner }) => (
+              <tr key={name}>
+                <th scope="row">{name}</th>
+                <td>{cost}</td>
+                <td>{owner}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  );
+}
+
+const paths = [
+  { value: "run", label: "Run a community" },
+  { value: "build", label: "Build an app" },
+  { value: "use", label: "Use the apps" },
+  { value: "work", label: "Work with us" },
+];
 
 function Company() {
   return (
@@ -219,20 +408,53 @@ function Company() {
         </div>
       </div>
       <div className="involvement">
-        <h3>Build a social app</h3>
-        <p>
-          Read the <a href="https://docs.bitsocial.net">Bitsocial docs</a>, explore the{" "}
-          <a href="https://github.com/bitsocialnet">source code</a> or add uploads with the{" "}
-          <a href="https://github.com/bitsocialforge/forge-images/tree/master/packages/client">
-            Forge Images client
+        <fieldset>
+          <legend>What brings you here?</legend>
+          <div className="host-options">
+            {paths.map(({ value, label }, index) => (
+              <label key={value}>
+                <input type="radio" name="path" value={value} defaultChecked={index === 0} />
+                {label}
+              </label>
+            ))}
+          </div>
+        </fieldset>
+        <div className="path" data-path="run">
+          <h3>Hosting you can leave</h3>
+          <p>
+            Forge RPC will keep your community online while your own computer is off. You’ll hold
+            the key and can move to another host. It’s still in development.
+          </p>
+          <a className="outbound" href="https://x.com/bitsocialforge">
+            Follow the launch
           </a>
-          .
-        </p>
-        <h3>Work with us</h3>
-        <p>
-          See our projects on <a href="https://github.com/bitsocialforge">GitHub</a> or tell us what
-          you’d like to build at <a href="mailto:tom@bitsocial.net">tom@bitsocial.net</a>.
-        </p>
+        </div>
+        <div className="path" data-path="build">
+          <h3>Build a social app</h3>
+          <p>
+            Read the <a href="https://docs.bitsocial.net">Bitsocial docs</a>, explore the{" "}
+            <a href="https://github.com/bitsocialnet">source code</a> or add uploads with the{" "}
+            <a href="https://github.com/bitsocialforge/forge-images/tree/master/packages/client">
+              Forge Images client
+            </a>
+            .
+          </p>
+        </div>
+        <div className="path" data-path="use">
+          <h3>Join a community today</h3>
+          <p>
+            <a href="https://seedit.app">Seedit</a> and <a href="https://5chan.app">5chan</a> run on
+            Bitsocial. Upload media on <a href={imagesUrl}>Forge Images</a> without an account and
+            search old discussions in the <a href="#services">archives</a>.
+          </p>
+        </div>
+        <div className="path" data-path="work">
+          <h3>Work with us</h3>
+          <p>
+            See our projects on <a href="https://github.com/bitsocialforge">GitHub</a> or tell us
+            what you’d like to build at <a href="mailto:tom@bitsocial.net">tom@bitsocial.net</a>.
+          </p>
+        </div>
         <h3>Follow our progress</h3>
         <p>
           Get product updates and Forge RPC launch news from{" "}
@@ -283,8 +505,12 @@ export function App() {
       <main>
         <Hero />
         <div className="wrap">
+          <Why />
           <ForgeRpc />
+          <SignUpPreview />
+          <Layers />
           <Services />
+          <Compare />
           <Company />
         </div>
       </main>

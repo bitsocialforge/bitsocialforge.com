@@ -2,6 +2,7 @@ import { ForgeMark } from "./forge-mark";
 import { MobileMenu } from "./mobile-menu";
 
 const links = [
+  { label: "Why", href: "#why" },
   { label: "How it works", href: "#forge-rpc" },
   { label: "Services", href: "#services" },
   { label: "Company", href: "#forge-role" },

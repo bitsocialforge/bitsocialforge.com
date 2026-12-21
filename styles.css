@@ -416,7 +416,7 @@ main {
   z-index: 2;
   padding-top: 4.75rem;
 }
-main .wrap {
+main .wrap, .site-footer .wrap {
   max-width: 76rem;
   width: 88%;
   padding: 0;
@@ -659,7 +659,8 @@ details p { margin-block: 0.8rem; }
 .example:has([value="self"]:checked) .forge-caption { display: none; }
 .example:has([value="self"]:checked) .self-caption { display: inline; }
 @supports not selector(:has(:checked)) {
-  .example fieldset { display: none; }
+  .example fieldset, .involvement fieldset { display: none; }
+  .path { display: block; }
 }
 .host { fill: var(--ember); transform: translate(188px, 154px); }
 .example:has([value="self"]:checked) .host { transform: translate(368px, 144px); }
@@ -678,6 +679,8 @@ legend {
 }
 .host-options {
   display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 0.25rem;
   padding: 4px;
   border: 1px solid var(--line);
@@ -712,7 +715,7 @@ legend {
 #services h2 { margin-bottom: 2.75rem; }
 .service {
   display: grid;
-  grid-template-columns: 1fr 2.1fr 0.85fr;
+  grid-template-columns: 14rem 1fr 2fr 9rem;
   align-items: start;
   gap: 2.5rem;
   border-top: 1px solid var(--line-dim);
@@ -743,6 +746,145 @@ legend {
 .involvement { padding-left: 6%; }
 .involvement p { margin-top: 0.45rem; }
 .involvement h3:not(:first-child) { margin-top: 1.65rem; }
+
+.involvement fieldset + .path { margin-top: 1.25rem; }
+.involvement legend {
+  padding-bottom: 1rem;
+  color: var(--white-hot);
+  font: 600 1.375rem/1.3 var(--font-display);
+}
+.involvement .host-options { justify-content: flex-start; }
+.involvement .host-options label { padding-inline: 0.7rem; }
+.path {
+  display: none;
+  padding: 1.4rem 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--bg-raised);
+}
+.involvement:has([value="run"]:checked) [data-path="run"],
+.involvement:has([value="build"]:checked) [data-path="build"],
+.involvement:has([value="use"]:checked) [data-path="use"],
+.involvement:has([value="work"]:checked) [data-path="work"] { display: block; }
+.path .outbound {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 0.5rem;
+  font: 600 1rem var(--font-display);
+}
+
+/* Proof and context: screenshots, the blackout, layers and the comparison */
+.shot {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.status {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+  margin-top: 0.5rem;
+  color: var(--ember);
+  font: 500 0.75rem/1.35 var(--mono-text);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+.status::before {
+  content: "";
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--ember);
+  box-shadow: 0 0 8px 1px var(--wire);
+}
+.blackout figcaption, .preview figcaption { font-size: 0.875rem; }
+.blackout .label {
+  margin: 0;
+  padding: 0.8rem;
+  text-align: center;
+  border: 1px solid var(--ember);
+  border-radius: 8px;
+  background: var(--line-dim);
+}
+.squares {
+  display: grid;
+  grid-template-columns: repeat(20, minmax(0, 1fr));
+  gap: 6px;
+  margin-block: 0.9rem;
+}
+.squares span {
+  aspect-ratio: 1;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: var(--coal);
+}
+.preview figure { order: -1; }
+.preview figcaption { margin-top: 0.75rem; }
+.steps, .layers { list-style: none; }
+.steps { margin-top: 1.5rem; counter-reset: step; }
+.steps li {
+  display: flex;
+  gap: 1.1rem;
+  padding-block: 0.8rem;
+  border-top: 1px solid var(--line-dim);
+  color: var(--white-hot);
+}
+.steps li:last-child { border-bottom: 1px solid var(--line-dim); }
+.steps li::before {
+  counter-increment: step;
+  content: counter(step, decimal-leading-zero) / "";
+  color: var(--ember);
+}
+.layers li {
+  position: relative;
+  padding: 1.1rem 1.4rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--bg-raised);
+}
+.layers li + li { margin-top: 1.4rem; }
+.layers li + li::before {
+  content: "";
+  position: absolute;
+  left: 2.4rem;
+  bottom: 100%;
+  width: 1px;
+  height: 1.4rem;
+  margin-bottom: 1px;
+  background: var(--wire);
+}
+.layers h3 { font-size: 1.375rem; }
+.layers p { font-size: 0.875rem; }
+.layers .forge-layer { border-color: var(--ember); background: var(--coal); }
+.forge-layer h3 { color: var(--ember); }
+.lede { max-width: 62ch; }
+.table-scroll { overflow-x: auto; margin-top: 2.25rem; }
+table {
+  width: 100%;
+  min-width: 34rem;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+}
+th, td {
+  padding: 0.9rem 1rem 0.9rem 0;
+  border-bottom: 1px solid var(--line-dim);
+  text-align: left;
+  vertical-align: top;
+  font-weight: 400;
+}
+thead th {
+  border-bottom-color: var(--line);
+  color: var(--text-dim);
+  font: 500 0.75rem/1.35 var(--mono-text);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+tbody th { color: var(--white-hot); font: 600 1.125rem var(--font-display); }
+tbody tr:last-child th { color: var(--ember); }
+tbody tr:last-child td { color: var(--white-hot); }
 
 /* ---- footer -------------------------------------------------------- */
 
@@ -807,19 +949,22 @@ legend {
 
 @media (max-width: 64rem) {
   :root { --gap: 2.5rem; }
-  main .wrap { width: 90%; }
-  .service { grid-template-columns: 1fr 2fr auto; gap: 1.75rem; }
+  main .wrap, .site-footer .wrap { width: 90%; }
+  .service { grid-template-columns: 10rem 1fr 2fr auto; gap: 1.75rem; }
   .involvement { padding-left: 0; }
 }
 
 @media (max-width: 54rem) {
-  main .wrap { width: min(89%, 39rem); }
+  main .wrap, .site-footer .wrap { width: min(89%, 39rem); }
   .columns { grid-template-columns: minmax(0, 1fr); }
   .hero { padding-block: 2.5rem 6rem; }
   h1 { font-size: clamp(1.6875rem, 8.5vw, 3.5rem); }
   .intro { font-size: 1rem; margin-block: 1.5rem 1.875rem; }
   h2 { font-size: clamp(1.75rem, 6.25vw, 2.25rem); }
   .service { grid-template-columns: 1fr; gap: 0.75rem; }
+  .service .shot { max-width: 20rem; margin-bottom: 0.5rem; }
+  .preview figure { order: 0; }
+  .squares { gap: 4px; }
   .service .outbound { justify-self: start; }
   #services h2 { margin-bottom: 1.875rem; }
 }
