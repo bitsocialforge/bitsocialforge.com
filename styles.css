@@ -19,7 +19,7 @@
   --font-display: "Exo", sans-serif;
   --mono-text: "Spline Sans Mono", ui-monospace, monospace;
   --gap: clamp(3rem, 6vw, 5.5rem);
-  --section-space: clamp(4rem, 5.75vw, 5.5rem);
+  --section-space: clamp(3.5rem, 2rem + 3vw + 3vh, 7.5rem);
   --wire: rgba(255, 161, 77, 0.4);
   --frosted-surface-blur: 10px;
   --frosted-surface-border: var(--line);
@@ -707,7 +707,7 @@ legend {
 /* ---- footer -------------------------------------------------------- */
 
 .site-footer {
-  margin-top: 110px;
+  margin-top: var(--section-space);
   border-top: 1px solid var(--line-dim);
   padding: 44px 0 56px;
   position: relative;
@@ -773,7 +773,6 @@ legend {
 }
 
 @media (max-width: 54rem) {
-  :root { --section-space: 3.5rem; }
   main .wrap { width: min(89%, 39rem); }
   .columns { grid-template-columns: minmax(0, 1fr); }
   .hero { padding-block: 4rem 6rem; }
@@ -795,7 +794,7 @@ legend {
 }
 
 @media (max-width: 30rem) {
-  :root { --section-space: 3rem; --gap: 2rem; }
+  :root { --gap: 2rem; }
   .hero { padding-top: 3.5rem; }
   .intro { font-size: 0.9375rem; }
   .actions { gap: 1.25rem; font-size: 0.9375rem; }
