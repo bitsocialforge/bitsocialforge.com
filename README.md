@@ -18,8 +18,10 @@ Sans Mono fonts are self-hosted, with global styling in `styles.css`.
 ```bash
 corepack enable
 corepack yarn install
-corepack yarn start   # http://localhost:4173
+corepack yarn start
 ```
+
+With Portless, use the printed `Forge preview` URL. If the proxy points at an old server, the launcher opens the current Vite URL directly. Set `BROWSER=none` to skip opening a browser.
 
 Useful checks:
 

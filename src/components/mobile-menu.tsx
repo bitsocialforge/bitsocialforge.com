@@ -1,22 +1,11 @@
 import type { ReactNode } from "react";
 
-type MobileMenuProps = {
-  isOpen: boolean;
-  children: ReactNode;
-  onTransitionEnd?: () => void;
-};
-
-export function MobileMenu({ isOpen, children, onTransitionEnd }: MobileMenuProps) {
+export function MobileMenu({ isOpen, children }: { isOpen: boolean; children: ReactNode }) {
   return (
     <div
-      className={`mobile-menu${isOpen ? " is-open" : ""}`}
-      onTransitionEnd={(event) => {
-        if (event.propertyName !== "grid-template-rows" || isOpen) {
-          return;
-        }
-
-        onTransitionEnd?.();
-      }}
+      id="mobile-menu"
+      className={isOpen ? "mobile-menu is-open" : "mobile-menu"}
+      inert={!isOpen}
     >
       <div className="mobile-menu-inner">
         <nav className="mobile-menu-nav" aria-label="Mobile">

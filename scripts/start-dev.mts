@@ -7,29 +7,18 @@ import {
   forwardChildExit,
   getLocalServerCommand,
   getPortlessAppName,
-  openInBrowser,
   portlessBin,
   portlessEnv,
-  waitForUrlReady,
 } from "./local-server-utils.mts";
 
 const fallbackRequestedPort = Number(process.env.PORT) || 4173;
-const portlessBaseName = "bitsocialforge";
 
 const command = getLocalServerCommand();
 let args: string[];
-let publicUrl: string | null = null;
 
 if (command === portlessBin) {
   ensurePortlessProxy();
-  const appName = getPortlessAppName();
-
-  publicUrl = `https://${appName}.localhost`;
-  args = [appName, "vite"];
-
-  if (appName !== portlessBaseName) {
-    console.log(`Starting Portless dev server at ${publicUrl}`);
-  }
+  args = [getPortlessAppName(), "vite"];
 } else {
   const port = await resolvePort(fallbackRequestedPort);
   const fallbackUrl = `http://${fallbackUrlHost}:${port}`;
@@ -51,19 +40,7 @@ if (command === portlessBin) {
 
 const child = spawn(command, args, {
   stdio: "inherit",
-  env: command === portlessBin ? portlessEnv : process.env,
+  env: command === portlessBin ? { ...portlessEnv, FORGE_PREVIEW: "1" } : process.env,
 });
-
-const readyUrl = publicUrl;
-if (readyUrl && process.env.BROWSER !== "none") {
-  waitForUrlReady(readyUrl, 30_000)
-    .then(() => {
-      console.log(`Opening ${publicUrl} in browser...`);
-      openInBrowser(readyUrl);
-    })
-    .catch((error) => {
-      console.warn(`Could not auto-open ${publicUrl}: ${error.message}`);
-    });
-}
 
 forwardChildExit(child);
