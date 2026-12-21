@@ -1,10 +1,7 @@
 import type { ChildProcess } from 'node:child_process';
-import type { IncomingMessage } from 'node:http';
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { spawn, spawnSync } from "node:child_process";
-import { get as httpGet } from "node:http";
-import { get as httpsGet } from "node:https";
 
 const portlessBaseName = "bitsocialforge";
 
@@ -117,35 +114,23 @@ export function ensurePortlessProxy() {
   }
 }
 
-export async function waitForUrlReady(url: string, timeoutMs: number) {
-  const startedAt = Date.now();
-
-  while (Date.now() - startedAt < timeoutMs) {
-    const ready = await new Promise((resolve) => {
-      const parsedUrl = new URL(url);
-      const getUrl = parsedUrl.protocol === "https:" ? httpsGet : httpGet;
-      const onResponse = (response: IncomingMessage) => {
-        response.resume();
-        const statusCode = response.statusCode ?? 500;
-        resolve(statusCode >= 200 && statusCode < 400);
-      };
-      const request = parsedUrl.protocol === "https:" ? getUrl(parsedUrl, { rejectUnauthorized: false }, onResponse) : getUrl(parsedUrl, onResponse);
-
-      request.on("error", () => resolve(false));
-      request.setTimeout(2_000, () => {
-        request.destroy();
-        resolve(false);
+// A long-lived proxy can still point at the previous port, even when its
+// route list is current. A 200 alone could belong to another worktree.
+export async function selectPreviewUrl(proxy: string, direct: string, instance: string) {
+  for (let attempt = 0; attempt < 3; attempt++) {
+    if (attempt) await new Promise((resolve) => setTimeout(resolve, 250));
+    try {
+      const response = await fetch(proxy, {
+        method: "HEAD",
+        redirect: "manual",
+        signal: AbortSignal.timeout(1200),
       });
-    });
-
-    if (ready) {
-      return;
+      if (response.ok && response.headers.get("X-Forge-Instance") === instance) return proxy;
+    } catch {
+      // Allow the proxy a moment to load a newly registered route.
     }
-
-    await new Promise((resolve) => setTimeout(resolve, 200));
   }
-
-  throw new Error(`Timed out waiting for ${url}`);
+  return direct;
 }
 
 export function openInBrowser(url: string) {
