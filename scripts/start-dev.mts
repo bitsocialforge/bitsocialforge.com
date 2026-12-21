@@ -20,7 +20,7 @@ if (command === portlessBin) {
   ensurePortlessProxy();
   args = [getPortlessAppName(), "vite"];
 } else {
-  const port = await resolvePort(fallbackRequestedPort);
+  const port = await resolvePort(fallbackRequestedPort, fallbackHost);
   const fallbackUrl = `http://${fallbackUrlHost}:${port}`;
 
   args = ["--host", fallbackHost, "--port", String(port), "--strictPort"];

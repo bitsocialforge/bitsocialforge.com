@@ -21,7 +21,9 @@ corepack yarn install
 corepack yarn start
 ```
 
-With Portless, use the printed `Forge preview` URL. If the proxy points at an old server, the launcher opens the current Vite URL directly. Set `BROWSER=none` to skip opening a browser.
+With Portless, use the printed `Forge preview` URL. Feature branches get their own host. If the proxy points at an old server, the launcher opens the current Vite URL directly. Set `BROWSER=none` to skip opening a browser.
+
+`PORTLESS=0 corepack yarn start` runs Vite directly on `http://localhost:4173` or the next free port.
 
 Useful checks:
 

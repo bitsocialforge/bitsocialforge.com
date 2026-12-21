@@ -18,6 +18,13 @@ test("preview uses Portless once the route starts reaching this instance", async
   assert.equal(request.mock.callCount(), 2);
 });
 
+test("preview checks and returns the worktree URL including a custom Portless port", async (t) => {
+  const url = "https://feature.bitsocialforge.localhost:1355";
+  const request = t.mock.method(globalThis, "fetch", async () => response(instance));
+  assert.equal(await selectPreviewUrl(url, direct, instance), url);
+  assert.equal(request.mock.calls[0]?.arguments[0], url);
+});
+
 for (const [name, reply] of [
   ["a stale route", () => new Response(null, { status: 502 })],
   ["a different worktree", () => response("another-worktree")],
