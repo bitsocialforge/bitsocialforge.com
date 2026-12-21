@@ -1,7 +1,7 @@
-import { Analytics } from "@vercel/analytics/react";
-import type { CSSProperties, ReactNode } from "react";
+import type { CSSProperties } from "react";
 import { ForgeMark } from "./components/forge-mark";
-import { Topbar, TopbarSpacer } from "./components/topbar";
+import { HostingExample } from "./components/hosting-example";
+import { Topbar } from "./components/topbar";
 
 type CustomProperties = CSSProperties & Record<`--${string}`, string>;
 
@@ -28,139 +28,6 @@ const embers: Ember[] = [
   { x: "94%", s: "2px", dur: "15s", delay: "-1.5s", drift: "-12px" },
 ];
 
-const terminalLines: Array<{ delay: string; children: ReactNode }> = [
-  {
-    delay: ".3s",
-    children: (
-      <>
-        <span className="p">$</span> forge create community
-      </>
-    ),
-  },
-  {
-    delay: ".9s",
-    children: (
-      <>
-        <span className="c">&gt;</span> generating anchor keypair{" "}
-        <span className="ok">... done</span>
-      </>
-    ),
-  },
-  {
-    delay: "1.5s",
-    children: (
-      <>
-        <span className="c">&gt;</span> anchor key returned to owner{" "}
-        <span className="c">(never stored by forge)</span>
-      </>
-    ),
-  },
-  {
-    delay: "2.1s",
-    children: (
-      <>
-        <span className="c">&gt;</span> community online:{" "}
-        <span className="ok">unstoppable · p2p · yours</span>
-      </>
-    ),
-  },
-  {
-    delay: "2.7s",
-    children: (
-      <>
-        <span className="p">$</span> <span className="term-caret" />
-      </>
-    ),
-  },
-];
-
-type CustodyStep = {
-  holder: string;
-  title: string;
-  body: string;
-};
-
-const custodySteps: CustodyStep[] = [
-  {
-    holder: "held by you · offline",
-    title: "Anchor key",
-    body: "Your community's identity. Handed to you once at creation and never stored by Forge.",
-  },
-  {
-    holder: "held by Forge · online",
-    title: "Minter key",
-    body: "Signs routine updates on your behalf. It only counts while your anchor points to it.",
-  },
-  {
-    holder: "served peer-to-peer",
-    title: "Your community",
-    body: "Its address derives from your anchor key, so it outlives any single host.",
-  },
-];
-
-type SheetRow = {
-  key: string;
-  lead: string;
-  body: string;
-};
-
-const imagesSheet: SheetRow[] = [
-  {
-    key: "price",
-    lead: "Free.",
-    body: "No paid tiers, subscriptions, or per-upload fees. Voluntary support never changes access, limits, retention, moderation, or availability.",
-  },
-  {
-    key: "access",
-    lead: "Anonymous uploads.",
-    body: "Abuse controls, not a pricing ladder, and free credentials for client integrations. Paying for Forge RPC unlocks nothing here.",
-  },
-  {
-    key: "links",
-    lead: "Content-addressed, no expiry.",
-    body: "Stable URLs that do not lapse from age or inactivity. Legal and abuse removals still apply.",
-  },
-  {
-    key: "privacy",
-    lead: "Metadata handling.",
-    body: "Metadata is removed from supported images and videos where possible. GIFs, SWFs, and files that cannot be processed safely stay unchanged. Remove sensitive metadata before uploading.",
-  },
-  {
-    key: "review",
-    lead: "Moderated before serving.",
-    body: "New uploads stay private until review clears. Automated checks and human review are backed by reports, takedowns, and hash blocking.",
-  },
-  {
-    key: "scope",
-    lead: "One provider, not a filter.",
-    body: "Forge Images moderates what it hosts. Clients keep their own list of upload providers, so no single host decides what the network can see.",
-  },
-];
-
-const services = [
-  {
-    id: "images",
-    name: "Forge Images",
-    domain: "images.bitsocialforge.com",
-    description:
-      "Free image and video hosting. Upload anonymously and get a link to share anywhere, with no expiry.",
-  },
-  {
-    id: "5archive",
-    name: "5archive",
-    domain: "5archive.org",
-    description:
-      "Search and browse archived 5chan threads. A read-only home for discussions after they leave the live boards.",
-  },
-  {
-    id: "seeditarchive",
-    name: "Seedit Archive",
-    domain: "seeditarchive.org",
-    description:
-      "Search and revisit posts from public Seedit communities, preserved beyond the live community pages.",
-  },
-];
-
 function emberStyle(ember: Ember): CustomProperties {
   return {
     "--x": ember.x,
@@ -168,12 +35,6 @@ function emberStyle(ember: Ember): CustomProperties {
     "--dur": ember.dur,
     "--delay": ember.delay,
     "--drift": ember.drift,
-  };
-}
-
-function delayStyle(delay: string): CSSProperties {
-  return {
-    animationDelay: delay,
   };
 }
 
@@ -191,257 +52,190 @@ function Atmosphere() {
   );
 }
 
-function TerminalDemo() {
-  return (
-    <div
-      className="terminal"
-      role="img"
-      aria-label="Illustration: creating a community with Forge RPC returns its anchor key to the owner, and Forge never stores it."
-    >
-      <div className="term-bar" aria-hidden="true">
-        <i />
-        <i />
-        <i />
-        <span>forge — rpc</span>
-      </div>
-      <div className="term-body" aria-hidden="true">
-        {terminalLines.map((line) => (
-          <span className="term-line" key={line.delay} style={delayStyle(line.delay)}>
-            {line.children}
-          </span>
-        ))}
-      </div>
-    </div>
-  );
-}
+const imagesUrl = "https://images.bitsocialforge.com";
+const boardArchiveUrl = "https://5archive.org";
+const communityArchiveUrl = "https://seeditarchive.org";
 
 function Hero() {
   return (
-    <section className="hero" aria-label="Intro">
-      <p className="eyebrow">Bitsocial Forge Inc.</p>
-      <h1>
-        Accelerate
-        <br />
-        peer-to-peer
-        <br />
-        <span className="hot">social media</span>
-      </h1>
-      <p className="lede">
-        Bitsocial Forge builds infrastructure for <strong>Bitsocial</strong>: the open-source
-        peer-to-peer network for social apps. <strong>No servers. No global bans.</strong> Users and
-        communities are cryptographic property.
-      </p>
-      <div className="cta">
-        <a className="btn primary" href="#services">
-          Explore our services
-        </a>
-        <a className="btn ghost" href="https://x.com/bitsocialforge" rel="noopener">
-          Follow @bitsocialforge
-        </a>
+    <section className="hero" aria-labelledby="intro">
+      {["left", "right"].map((side) => (
+        <svg
+          key={side}
+          className={`signals ${side}`}
+          aria-hidden="true"
+          viewBox="0 0 900 520"
+          preserveAspectRatio="none"
+        >
+          <use className="upper" href="/assets/ember-wave.svg#upper" />
+          <use className="middle" href="/assets/ember-wave.svg#middle" />
+          <use className="lower" href="/assets/ember-wave.svg#lower" />
+        </svg>
+      ))}
+      <div className="wrap">
+        <h1 id="intro">
+          One-click hosting for social media <span>nobody can shut down</span>
+        </h1>
+        <p className="intro">
+          We’re building Forge RPC for Bitsocial, an open network where you can change hosts without
+          losing your community. Today we host media and archive discussions for{" "}
+          <a href="https://seedit.app">Seedit</a>&nbsp;and&nbsp;
+          <a href="https://5chan.app">5chan</a>.
+        </p>
+        <div className="actions">
+          <a className="button" href="#services">
+            Explore services <span aria-hidden="true">↓</span>
+          </a>
+          <a href="#forge-rpc">How it works</a>
+        </div>
       </div>
+    </section>
+  );
+}
+
+function ForgeRpc() {
+  return (
+    <section id="forge-rpc" className="columns section" aria-labelledby="hosting-heading">
+      <div>
+        <p className="label">
+          Forge RPC <span>In development</span>
+        </p>
+        <h2 id="hosting-heading">
+          Change hosts.
+          <br />
+          Keep your community.
+        </h2>
+        <p>
+          On most platforms, moving a forum means asking everyone to sign up again. On Bitsocial,
+          your community has its own address. You hold the key that decides who hosts it.
+        </p>
+        <p>
+          Readers help share posts, much like a torrent. One computer still needs to stay online.
+          We’re building Forge RPC so you can set up hosting in one click and run your community
+          from your phone.
+        </p>
+        <details>
+          <summary>How the keys work</summary>
+          <p>
+            You’ll receive an anchor key once, to keep offline. Forge won’t store it. The network
+            uses that key to identify your community. A separate key, called a minter key, lets
+            Forge sign routine updates on your behalf.
+          </p>
+          <p>
+            To switch hosts, you’ll use your anchor key to authorize a new minter key. Forge’s key
+            will stop working. You’ll be able to export your settings, content, signed moderation
+            logs and ownership history.
+          </p>
+        </details>
+      </div>
+      <HostingExample />
     </section>
   );
 }
 
 function Services() {
   return (
-    <section id="services" aria-labelledby="services-heading">
-      <hr className="heat-rule" />
-      <div className="sec-head">
-        <h2 id="services-heading">Our services</h2>
-      </div>
-      <p className="sec-intro">
-        Media hosting, search, and archives. Built and operated by Bitsocial Forge for the open
-        network.
-      </p>
-      <ul className="service-list" role="list">
-        {services.map((service) => (
-          <li key={service.id}>
-            <a
-              className="service-link"
-              href={`https://${service.domain}`}
-              aria-labelledby={`${service.id}-name`}
-              aria-describedby={`${service.id}-summary`}
-            >
-              <div className="service-identity">
-                <h3 id={`${service.id}-name`}>{service.name}</h3>
-                <span className="service-domain">{service.domain}</span>
-              </div>
-              <p id={`${service.id}-summary`}>{service.description}</p>
-              <span className="service-arrow" aria-hidden="true">
-                ↗
-              </span>
-            </a>
-          </li>
-        ))}
-      </ul>
-      <p className="service-next">
-        In development: <a href="#forge-rpc">Forge RPC</a>, hosted nodes for your communities.
-      </p>
-    </section>
-  );
-}
-
-function CustodyChain() {
-  return (
-    <div className="custody">
-      <ol className="custody-steps">
-        {custodySteps.map((step) => (
-          <li key={step.title}>
-            <span className="custody-node" aria-hidden="true" />
-            <h3>{step.title}</h3>
-            <p className="custody-holder">{step.holder}</p>
-            <p>{step.body}</p>
-          </li>
-        ))}
-      </ol>
-      <p className="custody-exit">
-        <span className="k">exit</span>
-        <span>
-          Sign a new anchor record pointing at your own node or a rival RPC, and Forge&apos;s minter
-          key stops counting. Settings, content, signed moderation logs, and ownership history
-          export at any time.
-        </span>
-      </p>
-    </div>
-  );
-}
-
-function ForgeRpc() {
-  return (
-    <section id="forge-rpc" aria-label="Forge RPC">
-      <hr className="heat-rule" />
-      <div className="sec-head">
-        <h2>Forge RPC</h2>
-        <span className="badge">In development</span>
-      </div>
-      <p className="sec-intro">
-        <strong>The first public Bitsocial RPC.</strong> Forge RPC is for Bitsocial what Infura is
-        for Ethereum: hosted nodes that keep your communities online, so you can create and run them
-        from a browser or a phone with nothing more than a credential and a websocket.
-      </p>
-      <p className="sec-intro">
-        Bitsocial nodes are light enough for a Raspberry Pi, so hosting is a convenience you can
-        leave, not a dependency. Forge RPC is{" "}
-        <strong>convenience infrastructure, not the owner of the protocol</strong>.
-      </p>
-
-      <CustodyChain />
-
-      <p className="earned">
-        Reasons to stay are <strong>earned, not enforced</strong>: uptime, moderation tooling,
-        challenge editing with rollback, backups, analytics, and ad-free paid tiers.
-      </p>
-
-      <p className="rpc-note">
-        Dashboard launching at <code>rpc.bitsocialforge.com</code>. Follow{" "}
-        <a href="https://x.com/bitsocialforge" rel="noopener">
-          @bitsocialforge
-        </a>{" "}
-        for updates.
-      </p>
-      <TerminalDemo />
-    </section>
-  );
-}
-
-function ForgeImages() {
-  return (
-    <section id="forge-images" aria-label="Forge Images">
-      <hr className="heat-rule" />
-      <div className="sec-head">
-        <h2>Forge Images</h2>
-      </div>
-      <p className="sec-intro">
-        <strong>Free media hosting for the open social web.</strong> Upload images, GIFs, and video
-        directly on Forge Images, or from the upload button in 5chan. Get a link you can post
-        anywhere, with no account required.
-      </p>
-      <p className="images-action">
-        <a className="btn primary" href="https://images.bitsocialforge.com">
-          Open Forge Images <span aria-hidden="true">↗</span>
+    <section id="services" className="section" aria-labelledby="services-heading">
+      <h2 id="services-heading">Services you can use today</h2>
+      <article className="service" id="forge-images">
+        <h3>Forge Images</h3>
+        <div>
+          <p>
+            Share an image, GIF or video for free. Upload from 5chan or directly on Forge Images and
+            get a link you can post anywhere. No account required.
+          </p>
+          <details>
+            <summary>Privacy, moderation and file limits</summary>
+            <p>
+              Files don’t expire. We check uploads before making them public and remove files that
+              break our rules or the law. Each app can choose its own upload providers.
+            </p>
+            <p>
+              Remove sensitive metadata before uploading. We strip it from supported images and
+              videos where possible, but GIFs, SWFs and files we can’t process safely stay
+              unchanged.
+            </p>
+            <p>
+              Upload limits apply to everyone. There are no paid tiers or per-file fees. Donations
+              and payments for other Forge services don’t change your access, limits or how we
+              handle your files.
+            </p>
+            <a href={`${imagesUrl}/faq`}>File sizes and upload FAQ</a>
+          </details>
+        </div>
+        <a className="outbound" href={imagesUrl}>
+          Upload a file
         </a>
-      </p>
-
-      <dl className="sheet">
-        {imagesSheet.map((row) => (
-          <div className="sheet-row" key={row.key}>
-            <dt>{row.key}</dt>
-            <dd>
-              <strong>{row.lead}</strong> {row.body}
-            </dd>
-          </div>
-        ))}
-      </dl>
+      </article>
+      <article className="service">
+        <h3>5archive</h3>
+        <p>
+          Find an old 5chan thread by a single word in a reply. Try searching for{" "}
+          <a href={`${boardArchiveUrl}/search?q=session&board=q`}>“session” on /q/</a> to see the
+          original post alongside the reply.
+        </p>
+        <a className="outbound" href={`${boardArchiveUrl}/search`}>
+          Search threads
+        </a>
+      </article>
+      <article className="service">
+        <h3>Seedit Archive</h3>
+        <p>
+          Look up posts and comments from public Seedit communities after they leave the live feed.
+          Try <a href={`${communityArchiveUrl}/search?q=pancakes`}>“pancakes”</a> to find the
+          “Pancakes or waffles?” discussion.
+        </p>
+        <a className="outbound" href={`${communityArchiveUrl}/search`}>
+          Search posts
+        </a>
+      </article>
     </section>
   );
 }
 
-function ForgeRole() {
+function Company() {
   return (
-    <section id="forge-role" aria-label="Forge's role">
-      <hr className="heat-rule" />
-      <div className="sec-head">
-        <h2>Forge&apos;s Role</h2>
-      </div>
-      <p className="sec-intro">
-        <strong>A company inside a protocol it does not own.</strong> Bitsocial Forge executes{" "}
-        <a href="https://bitsocial.net" rel="noopener">
-          the Bitsocial master plan
-        </a>{" "}
-        from Phase 1: build the infrastructure the network needs before a market for it exists, then
-        work to make that market exist.
-      </p>
-
-      <div className="split">
-        <div className="split-side">
-          <h3>Bitsocial</h3>
-          <p>
-            The protocol. Open source and owned by nobody, home to 5chan, Seedit, and the shared
-            client libraries.
-          </p>
-          <a href="https://github.com/bitsocialnet" rel="noopener">
-            github.com/bitsocialnet
-          </a>
-        </div>
-        <div className="split-side">
-          <h3>Bitsocial Forge Inc.</h3>
-          <p>
-            The company. It builds and runs services on the protocol: Forge Images, 5archive, Seedit
-            Archive, and the upcoming Forge RPC.
-          </p>
-          <a href="https://github.com/bitsocialforge" rel="noopener">
-            github.com/bitsocialforge
-          </a>
-        </div>
-      </div>
-
-      <ul className="tenets">
-        <li>
-          <strong>First, not only.</strong> A peer-to-peer network still needs someone to run the
-          unglamorous parts on day one. Being first is a starting position, not a claim on the
-          category.
-        </li>
-        <li>
-          <strong>Tooling for our own competition.</strong> The wire-protocol client package and
-          reference operator dashboard are built to be published, so rival RPCs stay wire-compatible
-          without any Forge code.
-        </li>
-        <li>
-          <strong>Revenue routed back out.</strong> A profitable Forge should fund the ecosystem it
-          competes in: independent clients, competing RPCs, media hosts, moderation and indexing
-          tools. Intent, not a live program.
-        </li>
-      </ul>
-
-      <blockquote className="quote">
+    <section id="forge-role" className="section columns company" aria-labelledby="company-heading">
+      <div>
+        <h2 id="company-heading">Who’s behind Forge?</h2>
         <p>
-          &quot;The end state is not one app. It is a market of clients, nodes, services, and
-          communities that can replace platform ownership with{" "}
-          <span className="hot">protocol competition</span>.&quot;
+          Bitsocial Forge Inc. is a hosting company founded by Tom Casaburi, one of{" "}
+          <a href="https://bitsocial.net/about">Bitsocial’s core developers</a>. Our goal is to make
+          running a community as easy as starting a group chat.
         </p>
-        <footer>the Bitsocial master plan</footer>
-      </blockquote>
+        <p>
+          <a href="https://bitsocial.net">Bitsocial</a> itself is an open-source network. No company
+          owns it. Anyone can build an app, host a community or compete with us.
+        </p>
+        <div className="founder">
+          <img src="/assets/tom-casaburi.webp" alt="" width="72" height="72" loading="lazy" />
+          <div>
+            <h3>Tom Casaburi</h3>
+            <p>Founder &amp; CEO, Bitsocial Forge</p>
+          </div>
+        </div>
+      </div>
+      <div className="involvement">
+        <h3>Build a social app</h3>
+        <p>
+          Read the <a href="https://docs.bitsocial.net">Bitsocial docs</a>, explore the{" "}
+          <a href="https://github.com/bitsocialnet">source code</a> or add uploads with the{" "}
+          <a href="https://github.com/bitsocialforge/forge-images/tree/master/packages/client">
+            Forge Images client
+          </a>
+          .
+        </p>
+        <h3>Work with us</h3>
+        <p>
+          See our projects on <a href="https://github.com/bitsocialforge">GitHub</a> or tell us what
+          you’d like to build at <a href="mailto:tom@bitsocial.net">tom@bitsocial.net</a>.
+        </p>
+        <h3>Follow our progress</h3>
+        <p>
+          Get product updates and Forge RPC launch news from{" "}
+          <a href="https://x.com/bitsocialforge">@bitsocialforge</a>.
+        </p>
+      </div>
     </section>
   );
 }
@@ -483,18 +277,15 @@ export function App() {
     <>
       <Atmosphere />
       <Topbar />
-      <TopbarSpacer />
-      <div className="wrap">
-        <main>
-          <Hero />
-          <Services />
-          <ForgeImages />
+      <main>
+        <Hero />
+        <div className="wrap">
           <ForgeRpc />
-          <ForgeRole />
-        </main>
-      </div>
+          <Services />
+          <Company />
+        </div>
+      </main>
       <SiteFooter />
-      <Analytics />
     </>
   );
 }

@@ -49,7 +49,7 @@ protocol** — copy on the site must never blur that line.
 
 ## Skills, tools, and delegation
 
-- Shared skills live in `.agents/skills/`; `.agents/roles/` is this repository’s generator source format. The generator writes native `.claude/skills/`, `.codex/agents/*.toml`, and `.cursor/agents/*.md` / `.claude/agents/*.md`. See [skills-and-tools.md](docs/agent-playbooks/skills-and-tools.md).
+- Shared skills live in `.agents/skills/`; `.agents/roles/` is this repository’s generator source format. The generator writes native `.claude/skills/`, `.codex/agents/*.toml`, and `.claude/agents/*.md`. See [skills-and-tools.md](docs/agent-playbooks/skills-and-tools.md).
 - Omit model and reasoning fields from committed skills and roles. Let the app, user settings, and supported runtime overrides choose or inherit them. Do not invent a universal “latest” alias.
 - Keep harness-specific permissions, hooks, and metadata explicit. Equal content does not prove equal runtime behavior.
 - Delegate substantial independent work when it improves speed, context isolation, or review. Small and coupled changes can remain local; use built-in workers where available instead of a compulsory specialist chain.
@@ -64,6 +64,7 @@ protocol** — copy on the site must never blur that line.
 | Change | Guidance and verification |
 |---|---|
 | Design, layout, typography, color, or motion | Use relevant `impeccable` guidance; for new surfaces, use `frontend-design`. Preserve the Brand and Content Rules above |
+| Choosing a native control, focus behavior, browser API, or browser-sensitive layout | Consult [Modern Web Guidance](.agents/skills/modern-web-guidance/SKILL.md) for the relevant feature |
 | UI behavior or layout | Check the affected flow in an isolated browser, console, local assets, desktop and 375px mobile; choose engines using [verification.md](docs/agent-playbooks/verification.md) |
 | Public copy | Recheck brand/product claims and keep title, meta description, and OG text consistent |
 | Code, automation, or build | Select affected checks using [verification.md](docs/agent-playbooks/verification.md); `yarn agent:verify` is the explicit integration pass |

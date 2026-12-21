@@ -18,13 +18,12 @@ Sans Mono fonts are self-hosted, with global styling in `styles.css`.
 ```bash
 corepack enable
 corepack yarn install
-corepack yarn start   # open the URL it prints
+corepack yarn start
 ```
 
-`corepack yarn start` serves the site through portless at
-`https://bitsocialforge.localhost` when portless is available (other branches
-get a branch-named host). `PORTLESS=0 corepack yarn start` runs Vite directly on
-`http://localhost:4173`, or the next free port.
+With Portless, use the printed `Forge preview` URL. Feature branches get their own host. If the proxy points at an old server, the launcher opens the current Vite URL directly. Set `BROWSER=none` to skip opening a browser.
+
+`PORTLESS=0 corepack yarn start` runs Vite directly on `http://localhost:4173` or the next free port.
 
 Useful checks:
 
@@ -49,7 +48,7 @@ Hosted on Vercel — every push to `master` deploys production at
 ## AI workflow
 
 Agent policy lives in [AGENTS.md](AGENTS.md), with repo-managed skills, hooks,
-and playbooks under `.agents/`, native `.claude/`, `.cursor/`, `.codex/`, and
+and playbooks under `.agents/`, native `.claude/` and `.codex/` files, and
 `docs/agent-playbooks/`.
 
 Shared skills and role sources live in `.agents/`; `yarn ai-workflow:sync` generates native compatibility files. Run `yarn ai-workflow:check` and `yarn ai-workflow:test` after AI workflow edits. `yarn agent:verify` runs the explicit integration and asset checks; lifecycle hooks only format edited files. See [verification guidance](docs/agent-playbooks/verification.md).

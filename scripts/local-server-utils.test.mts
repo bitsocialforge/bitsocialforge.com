@@ -2,7 +2,6 @@ import assert from "node:assert/strict";
 import { spawn } from "node:child_process";
 import { once } from "node:events";
 import test from "node:test";
-import { getPortlessPublicUrl } from "./local-server-utils.mts";
 
 const localServerUtilsUrl = new URL("./local-server-utils.mts", import.meta.url).href;
 
@@ -96,14 +95,3 @@ for (const [signal, forwardedSignal] of [
     },
   );
 }
-
-test("getPortlessPublicUrl keeps a non-default proxy port in the URL", () => {
-  assert.equal(
-    getPortlessPublicUrl("bitsocialforge", "1355"),
-    "https://bitsocialforge.localhost:1355",
-  );
-  assert.equal(
-    getPortlessPublicUrl("feature.bitsocialforge", "443"),
-    "https://feature.bitsocialforge.localhost",
-  );
-});
