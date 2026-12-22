@@ -59,7 +59,8 @@ export function sendToPreferredLanguage(codes: readonly string[]): void {
   try {
     saved = localStorage.getItem("language");
   } catch {
-    // Storage can be blocked. The browser's languages still apply.
+    // With storage blocked, a visitor who picks English would be sent away again on every page.
+    return;
   }
   const aliases: Record<string, string> = { nb: "no", nn: "no", tl: "fil", iw: "he", in: "id" };
   for (const tag of [saved, navigator.language, ...(navigator.languages ?? [])]) {

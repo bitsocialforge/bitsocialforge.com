@@ -135,25 +135,38 @@ const visits: [what: string, saved: string | null, browser: string[], lands: str
   ["a saved choice wins over the browser", "de", ["it"], "/de/why?a=1#forge"],
   ["a saved choice of English stays", "en", ["it"], null],
 ];
-for (const [what, saved, browser, lands] of visits) {
-  test(`first visit: ${what}`, () => {
-    let landed: string | null = null;
-    const run = new Function(
-      "localStorage",
-      "navigator",
-      "location",
-      `(${sendToPreferredLanguage.toString()})(${JSON.stringify(codes)})`,
-    );
-    run(
-      { getItem: () => saved },
-      { languages: browser, language: browser[0] },
-      {
-        pathname: "/why",
-        search: "?a=1",
-        hash: "#forge",
-        replace: (url: string) => (landed = url),
-      },
-    );
-    assert.equal(landed, lands);
-  });
+function visit(getItem: () => string | null, browser: string[]): string | null {
+  let landed: string | null = null;
+  const run = new Function(
+    "localStorage",
+    "navigator",
+    "location",
+    `(${sendToPreferredLanguage.toString()})(${JSON.stringify(codes)})`,
+  );
+  run(
+    { getItem },
+    { languages: browser, language: browser[0] },
+    {
+      pathname: "/why",
+      search: "?a=1",
+      hash: "#forge",
+      replace: (url: string) => (landed = url),
+    },
+  );
+  return landed;
 }
+
+for (const [what, saved, browser, lands] of visits) {
+  test(`first visit: ${what}`, () =>
+    assert.equal(
+      visit(() => saved, browser),
+      lands,
+    ));
+}
+
+test("first visit: a browser that blocks storage stays, so English can be read", () => {
+  const blocked = () => {
+    throw new Error("Storage is blocked");
+  };
+  assert.equal(visit(blocked, ["it"]), null);
+});
