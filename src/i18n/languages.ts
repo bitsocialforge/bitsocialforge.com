@@ -52,9 +52,11 @@ export function localizedPath(code: LanguageCode, path: string): string {
 
 /**
  * Runs in the head of the English pages, before anything paints. A saved choice wins, then the
- * browser's own languages. The function is serialized into the page, so it can't use imports.
+ * browser's own languages. A link from this site to an English page is always followed, so English
+ * also works in a new tab, or when the choice could not be saved. The function is serialized into the page, so it can't use imports.
  */
 export function sendToPreferredLanguage(codes: readonly string[]): void {
+  if (document.referrer.startsWith(`${location.origin}/`)) return;
   let saved: string | null = null;
   try {
     saved = localStorage.getItem("language");
