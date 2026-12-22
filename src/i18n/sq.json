@@ -1,0 +1,371 @@
+{
+  "meta": {
+    "home": {
+      "title": "Bitsocial Forge — Hostim me një klik për rrjete sociale që askush s’mund t’i mbyllë",
+      "description": "Ndaj imazhe dhe video me Forge Images, kërko në arkivat e 5chan dhe Seedit dhe shiko si do t’i hostojë Forge RPC komunitetet në rrjetin e hapur Bitsocial."
+    },
+    "rpc": {
+      "title": "Forge RPC — Hostim për komunitetin tënd, nga i cili mund të largohesh",
+      "description": "Forge RPC do ta mbajë komunitetin tënd Bitsocial në linjë, ndërsa çelësin e mban ti. Shiko si funksionojnë dy çelësat, si do të largohesh dhe çfarë mund të humbasësh."
+    },
+    "why": {
+      "title": "Pse ekziston Bitsocial Forge — Kush paguan faturën, e ka ndërprerësin në dorë",
+      "description": "Reddit mori nën kontroll komunitete që u mbyllën në shenjë proteste. Shiko kush e ka ndërprerësin në rrjete të tjera të hapura dhe çfarë ndryshon Bitsocial."
+    },
+    "about": {
+      "title": "Rreth Bitsocial Forge — Një kompani hostimi për një rrjet të hapur",
+      "description": "Kush e drejton Bitsocial Forge Inc., cilat shërbime ofron dhe çfarë mund të kërkosh prej saj."
+    }
+  },
+  "nav": {
+    "hosting": "Hostimi",
+    "images": "Imazhet",
+    "why": "Pse",
+    "docs": "Docs",
+    "about": "Kompania",
+    "home": "Faqja kryesore e Bitsocial Forge",
+    "main": "Navigimi kryesor",
+    "menu": "Menyja",
+    "footer": "Fundi i faqes"
+  },
+  "language": {
+    "label": "Gjuha",
+    "title": "Zgjidh gjuhën",
+    "search": "Kërko gjuhë...",
+    "noResults": "Asnjë gjuhë nuk përputhet me kërkimin tënd.",
+    "close": "Mbyll"
+  },
+  "footer": {
+    "colophon": "Farkëtuar mbi protokollin e hapur <b>Bitsocial</b> · pa ndalime globale · çelësat në dorën tënde"
+  },
+  "status": {
+    "live": "Aktiv",
+    "development": "Në zhvillim",
+    "preview": "Version paraprak"
+  },
+  "home": {
+    "hero": {
+      "follow": "Na ndiq në X",
+      "title": "Hostim me një klik për rrjete sociale <hot>që askush s’mund t’i mbyllë</hot>",
+      "intro": "Po ndërtojmë Forge RPC për Bitsocial, një rrjet të hapur ku mund ta ndryshosh ofruesin e hostimit pa e humbur komunitetin tënd. Sot hostojmë media dhe arkivojmë diskutime për <seedit>Seedit</seedit> dhe <fivechan>5chan</fivechan>.",
+      "services": "Shiko shërbimet",
+      "how": "Si funksionon"
+    },
+    "why": {
+      "label": "Pse ekziston Forge",
+      "title": "Komunitetet i ndërtojnë njerëzit.\nPronare janë platformat.",
+      "reddit": "Në qershor 2023, 7.000 subreddite u mbyllën në shenjë proteste kundër një vendimi për çmimet. Reddit i vuri moderatorët para një zgjedhjeje: të rihapnin ose të zëvendësoheshin.",
+      "bitsocial": "Në Bitsocial nuk ka asnjë kompani mbi moderatorët. Një komunitet i përket atij që ka çelësin e tij.",
+      "more": "Lexo pse e nisëm",
+      "platform": {
+        "title": "Në një platformë",
+        "text": "Një kompani e vetme e ka ndërprerësin në dorë. Ajo mund t’i zëvendësojë moderatorët ose ta mbyllë një komunitet."
+      },
+      "owners": {
+        "title": "Në Bitsocial",
+        "text": "Çdo pronar e ka në dorë ndërprerësin e komunitetit të vet. Mbi të nuk ka një tjetër."
+      }
+    },
+    "hosting": {
+      "title": "Ndrysho ofruesin.\nMbaje komunitetin tënd.",
+      "address": "Në shumicën e platformave, zhvendosja e një forumi do të thotë t’u kërkosh të gjithëve të regjistrohen sërish. Në Bitsocial, komuniteti yt ka adresën e vet. Ti e ke çelësin që vendos se kush e hoston.",
+      "torrent": "Lexuesit ndihmojnë për t’i shpërndarë postimet, pak a shumë si në një torrent. Megjithatë, një kompjuter duhet të qëndrojë në linjë. Po ndërtojmë Forge RPC që ta vendosësh hostimin me një klik dhe ta drejtosh komunitetin nga telefoni.",
+      "keysTitle": "Si funksionojnë çelësat",
+      "keys": "Do të marrësh vetëm një herë një çelës spirancë, për ta ruajtur jashtë linje. Forge nuk do ta ruajë. Rrjeti e përdor atë çelës për ta identifikuar komunitetin tënd. Një çelës tjetër, i quajtur çelësi lëshues, i lejon Forge të nënshkruajë përditësimet e zakonshme në emrin tënd.",
+      "switch": "Për ta ndryshuar ofruesin, do ta përdorësh çelësin spirancë për të autorizuar një çelës të ri lëshues. Çelësi i Forge do të pushojë së funksionuari. Do të mund të eksportosh cilësimet, përmbajtjen, regjistrat e nënshkruar të moderimit dhe historikun e pronësisë.",
+      "more": "Lexo më shumë për Forge RPC",
+      "example": {
+        "legend": "Provo ta ndryshosh ofruesin në këtë shembull",
+        "self": "Kompjuteri yt",
+        "forgeCaption": "Forge e hoston s/gaming. Çelësin e mban ti.",
+        "selfCaption": "Ti e hoston s/gaming. Adresa mbetet e njëjta."
+      }
+    },
+    "preview": {
+      "title": "Regjistrohu me një email.\nKomuniteti yt, me një hap të vetëm.",
+      "steps": [
+        "Forge do të kujdeset për kompjuterin që e mban komunitetin tënd në linjë.",
+        "Pa portofol kripto, frazë rikuperimi apo shtesë shfletuesi.",
+        "Çelësin do ta mbash ti dhe do të mund të largohesh në çdo kohë."
+      ],
+      "alt": "Dritare regjistrimi që kërkon një email, një emër të shfaqur dhe një fjalëkalim",
+      "caption": "Regjistrimi në Seedit, nga versioni paraprak i Forge RPC."
+    },
+    "layers": {
+      "label": "Vendi i Forge",
+      "title": "Tri shtresa.\nNe drejtojmë njërën.",
+      "text": "Aplikacione si Seedit dhe 5chan janë me burim të hapur. Rrjeti Bitsocial nën to nuk ka pronar. Forge është një kompani hostimi në atë rrjet: i mbajmë komunitetet në linjë, hostojmë media dhe arkivojmë diskutime.",
+      "independent": "Mund t’i përdorësh aplikacionet dhe rrjetin edhe pa ne.",
+      "apps": {
+        "title": "Aplikacionet",
+        "text": "Seedit, 5chan e të tjera. Me burim të hapur."
+      },
+      "network": {
+        "title": "Rrjeti Bitsocial",
+        "text": "Një protokoll i hapur. Nuk i përket asnjë kompanie."
+      },
+      "forge": "Hostim, media dhe arkiva."
+    },
+    "services": {
+      "title": "Shërbime që mund t’i përdorësh sot",
+      "images": {
+        "alt": "Faqja e ngarkimit e Forge Images",
+        "text": "Ndaj falas një imazh, një GIF ose një video. Ngarkoje nga 5chan ose drejtpërdrejt në Forge Images dhe merr një lidhje që mund ta postosh kudo. Nuk nevojitet llogari.",
+        "detailsTitle": "Privatësia, moderimi dhe kufijtë e skedarëve",
+        "details": [
+          "Skedarët nuk skadojnë. I kontrollojmë ngarkimet para se t’i bëjmë publike dhe i heqim skedarët që shkelin rregullat tona ose ligjin. Çdo aplikacion mund t’i zgjedhë vetë ofruesit e ngarkimit.",
+          "Hiqi metadatat e ndjeshme para ngarkimit. Kur është e mundur, ne i heqim nga imazhet dhe videot e mbështetura, por GIF-et, SWF-të dhe skedarët që nuk mund t’i përpunojmë në mënyrë të sigurt mbeten të pandryshuar.",
+          "Kufijtë e ngarkimit vlejnë për të gjithë. Nuk ka plane me pagesë dhe as tarifa për skedar. Dhurimet dhe pagesat për shërbime të tjera të Forge nuk e ndryshojnë aksesin tënd, kufijtë e tu apo mënyrën si i trajtojmë skedarët e tu."
+        ],
+        "faq": "Madhësia e skedarëve dhe FAQ për ngarkimin",
+        "client": "Shto ngarkimin e skedarëve në aplikacionin tënd",
+        "action": "Ngarko një skedar"
+      },
+      "boards": {
+        "alt": "Rezultatet e kërkimit në 5archive për “session” në bordin /q/",
+        "text": "Gjej një temë të vjetër të 5chan nga një fjalë e vetme në një përgjigje. Provo të kërkosh <search>“session” në /q/</search> për ta parë postimin fillestar krahas përgjigjes.",
+        "action": "Kërko tema"
+      },
+      "communities": {
+        "alt": "Rezultatet e kërkimit në Seedit Archive për “pancakes”",
+        "text": "Kërko postime dhe komente nga komunitetet publike të Seedit edhe pasi nuk shfaqen më në faqet aktive. Provo <search>“pancakes”</search> për të gjetur diskutimin “Pancakes or waffles?”.",
+        "action": "Kërko postime"
+      }
+    },
+    "company": {
+      "title": "Kush qëndron pas Forge?",
+      "forge": "Bitsocial Forge Inc. është një kompani hostimi e themeluar nga Tom Casaburi, një nga <team>zhvilluesit kryesorë të Bitsocial</team>. Synimi ynë është që drejtimi i një komuniteti të jetë po aq i lehtë sa hapja e një bisede në grup.",
+      "bitsocial": "Vetë <bitsocial>Bitsocial</bitsocial> është një rrjet me burim të hapur. Nuk i përket asnjë kompanie. Kushdo mund të ndërtojë një aplikacion, të hostojë një komunitet ose të konkurrojë me ne.",
+      "more": "Më shumë për kompaninë"
+    },
+    "paths": {
+      "title": "Çfarë të sjell këtu?",
+      "run": {
+        "title": "Drejto një komunitet",
+        "text": "Hostim nga i cili mund të largohesh. Në zhvillim."
+      },
+      "build": {
+        "title": "Ndërto një aplikacion",
+        "text": "Hap të njëjtat komunitete si Seedit dhe 5chan."
+      },
+      "use": {
+        "title": "Përdor aplikacionet",
+        "text": "Seedit është një forum. 5chan është një imageboard."
+      },
+      "work": {
+        "title": "Puno me ne",
+        "text": "Lexo kodin tonë, pastaj shkruaji Tom-it."
+      }
+    }
+  },
+  "founder": {
+    "role": "Themelues dhe CEO i Bitsocial Forge"
+  },
+  "rpc": {
+    "title": "Për kompjuterin kujdesemi ne. <hot>Komuniteti mbetet i yti.</hot>",
+    "intro": "Forge RPC do ta mbajë një komunitet Bitsocial në linjë ditë e natë, që ti ta drejtosh nga telefoni. Ti e ke çelësin që vendos se kush e hoston, dhe komunitetin mund ta çosh diku tjetër.",
+    "scene": {
+      "you": {
+        "title": "Ti",
+        "text": "Telefoni yt dhe çelësi yt"
+      },
+      "forge": {
+        "title": "Forge",
+        "text": "Një kompjuter gjithmonë i ndezur"
+      },
+      "readers": {
+        "title": "Lexuesit",
+        "text": "Ia kalojnë postimet njëri-tjetrit"
+      }
+    },
+    "host": {
+      "title": "Pse një komuniteti i duhet hostimi",
+      "torrent": "Në Bitsocial, lexuesit ndihmojnë për t’i shpërndarë postimet, pak a shumë si në një torrent. Mbetet vetëm një punë: një kompjuter duhet të qëndrojë në linjë për të marrë postimet e reja, për të zbatuar rregullat e komunitetit kundër spamit dhe për të nënshkruar çdo përditësim.",
+      "computer": "Mund të jetë një kompjuter i vogël. Disa komunitete të vogla i mban një <hardware>Raspberry Pi 4 me 2 GB memorie</hardware>. E vështira është ta mbash të ndezur dhe të përditësuar për vite me radhë. Kur është i fikur, komuniteti është vetëm për lexim.",
+      "self": "Kompjuteri yt",
+      "need": {
+        "label": "Çfarë të duhet",
+        "self": "Një Raspberry Pi ose një server i vogël, gjithmonë i ndezur",
+        "forge": "Një adresë emaili"
+      },
+      "uptime": {
+        "label": "Kush e mban në linjë dhe të përditësuar",
+        "self": "Ti",
+        "forge": "Forge"
+      },
+      "key": {
+        "label": "Kush e ka çelësin spirancë",
+        "self": "Ti",
+        "forge": "Ti"
+      },
+      "close": {
+        "label": "Kush mund ta mbyllë komunitetin",
+        "self": "Vetëm ti",
+        "forge": "Vetëm ti. Nëse nuk e hostojmë më, mund ta zhvendosësh."
+      }
+    },
+    "keys": {
+      "title": "Dy çelësa, njëri jashtë linje",
+      "intro": "Zakonisht, hostimi do të thotë ta dorëzosh kontrollin. Forge RPC e ndan atë në dy çelësa, kështu që kompjuteri që rri në linjë gjithë ditën nuk e ka kurrë çelësin që ka rëndësi.",
+      "anchor": {
+        "title": "Çelësi spirancë",
+        "text": "E ruan ti, jashtë linje. Prej tij vjen adresa e përhershme e komunitetit."
+      },
+      "minter": {
+        "title": "Çelësi lëshues",
+        "text": "E ka Forge, me lejen tënde. Nënshkruan përditësimet e zakonshme."
+      },
+      "community": {
+        "title": "Komuniteti yt",
+        "text": "Lexuesit kontrollojnë që çdo përditësim të jetë nënshkruar me çelësin lëshues që ke zgjedhur ti."
+      },
+      "replace": "Për të na zëvendësuar, e përdor çelësin spirancë për të autorizuar një çelës tjetër lëshues. Yni pushon së funksionuari dhe adresa që njohin lexuesit e tu mbetet e njëjta. Ky sistem quhet <spec>Delegated IPNS</spec>."
+    },
+    "leaving": {
+      "title": "Si do të largohesh",
+      "steps": [
+        "Eksporto cilësimet, postimet, regjistrat e nënshkruar të moderimit dhe historikun e pronësisë.",
+        "Nis një nyje në kompjuterin tënd ose hap një llogari te një ofrues tjetër.",
+        "Importoji aty të dhënat e eksportuara. Ofruesi i ri krijon çelësin e vet lëshues.",
+        "Autorizoje me çelësin tënd spirancë. Lexuesit ndjekin të njëjtën adresë."
+      ],
+      "note": "Vetëm hapi i parë varet nga ne. Nëse eksporton rregullisht, mund të largohesh edhe pa asnjë ndihmë nga ne."
+    },
+    "limits": {
+      "title": "Çfarë mund të humbasësh gjithsesi",
+      "anchor": {
+        "title": "Çelësi spirancë",
+        "text": "Do ta marrësh vetëm një herë dhe ne nuk do ta ruajmë. Nëse e humbet, nuk mund ta zhvendosësh komunitetin te një ofrues tjetër."
+      },
+      "posts": {
+        "title": "Postimet që nuk i ke eksportuar kurrë",
+        "text": "Çelësi e mbron adresën. Ai nuk i përmban postimet. Nëse një ofrues zhduket, historikun ta kthen eksporti yt i fundit."
+      },
+      "time": {
+        "title": "Koha mes dy ofruesve",
+        "text": "Pa asnjë ofrues në linjë, komuniteti është vetëm për lexim. Mund ta riaktivizosh sapo të jetë gati një ofrues i ri."
+      }
+    },
+    "launch": {
+      "title": "Kur do të mund ta përdorësh",
+      "text": "Forge RPC nuk është hapur ende dhe çmimet nuk janë caktuar. Një version paraprak privat e kryen tashmë regjistrimin në Seedit me email dhe fjalëkalim.",
+      "follow": "Ndiqe nisjen në X"
+    }
+  },
+  "why": {
+    "title": "Kush paguan faturën, <hot>e ka ndërprerësin në dorë</hot>",
+    "intro": "Në shumicën e rrjeteve sociale, një kompani e vetme paguan për t’u shërbyer të gjithë lexuesve, prandaj ajo e ka fjalën e fundit për çdo komunitet. Në Bitsocial askush nuk është në atë pozitë. Forge ekziston që drejtimi i një komuniteti atje të jetë i lehtë.",
+    "board": {
+      "open": "Hapur",
+      "closed": "Mbyllur",
+      "company": "Ndërprerësi i kompanisë",
+      "companyOn": "Një ndërprerës i vetëm i komandon të pesë komunitetet. Provoje.",
+      "companyOff": "Një vendim i vetëm i mbylli që të pesë.",
+      "owner": "Ndërprerësi i pronarit për {name}",
+      "ownersOn": "Çdo pronar ka një ndërprerës. Provo njërin.",
+      "ownersOff": "Një pronar mund ta mbyllë vetëm komunitetin e vet."
+    },
+    "reddit": {
+      "title": "Çfarë ndodhi në Reddit",
+      "price": "Reddit njofton se do të fillojë të kërkojë pagesë për API-në e tij, nga e cila varen aplikacionet e palëve të treta.",
+      "dark": "Mijëra subreddite bëhen private në shenjë proteste. Marrin pjesë më shumë se 7.000.",
+      "warning": "Reddit u thotë moderatorëve që i mbajnë ende të mbyllura subredditet e tyre se <source>mund të zëvendësohen</source>.",
+      "taken": "Reddit <source>e merr nën kontroll r/malefashionadvice</source>, një nga subredditet më të mëdha ende në protestë.",
+      "note": "Ato komunitete i kishin ndërtuar moderatorët, por ndërprerësi nuk ishte kurrë i tyre. Lexo <history>historinë e plotë</history> në Wikipedia."
+    },
+    "networks": {
+      "title": "Edhe rrjetet e hapura kanë një ndërprerës",
+      "text": "Në rrjetet e tjera të hapura, dikush përfundon gjithsesi duke paguar për trafikun e të gjithëve, dhe ai dikush mund ta fikë një komunitet. Pyetja që duhet bërë është çfarë e rrit faturën.",
+      "legend": "Me ngjyrë portokalli shënohet kush mund ta fikë një komunitet.",
+      "network": "Rrjeti",
+      "cost": "Kostoja rritet me",
+      "holder": "Kush e ka ndërprerësin",
+      "fediverse": {
+        "cost": "Madhësinë e instancës",
+        "holder": "Administratori i instancës"
+      },
+      "bluesky": {
+        "cost": "Gjithë rrjetin",
+        "holder": "AppView"
+      },
+      "nostr": {
+        "cost": "Trafikun e relay-ve",
+        "holder": "Relay-t dhe aplikacionet e njohura"
+      },
+      "farcaster": {
+        "cost": "Gjithë rrjetin",
+        "holder": "Validuesit dhe aplikacionet"
+      },
+      "bitsocial": {
+        "cost": "Një nyje të vogël për çdo pronar",
+        "holder": "Vetëm pronari, për komunitetin e vet"
+      }
+    },
+    "bitsocial": {
+      "title": "Çfarë ndryshon Bitsocial",
+      "owners": "Pronarët paguajnë për komunitetin e tyre dhe askush nuk paguan për gjithë rrjetin. Moderatorët vazhdojnë <moderation>të heqin spamin dhe të vendosin rregulla</moderation> në komunitetin e tyre. Mbi ta nuk ka asnjë nivel tjetër.",
+      "readers": "Çdo komunitet funksionon në një kompjuter të vogël që e zgjedh pronari. Lexuesit ia kalojnë postimet njëri-tjetrit, ndaj një komunitet i njohur fiton kapacitet ndërsa rritet. BitTorrent funksionon kështu prej më shumë se njëzet vjetësh.",
+      "swarm": "Kompjuteri i pronarit është me ngjyrë portokalli. Lexuesit e rinj lidhen edhe me njëri-tjetrin, jo vetëm me të."
+    },
+    "forge": {
+      "title": "Çfarë e pengon Forge ta marrë në dorë ndërprerësin",
+      "text": "Ai kompjuter i vogël duhet gjithsesi të qëndrojë në linjë, dhe shumica e njerëzve nuk duan të kujdesen për një të tillë. Ne do ta bëjmë për ta. Një kompani hostimi mund të kthehet në padronin e radhës, prandaj vetë sistemi duhet ta përjashtojë këtë.",
+      "key": {
+        "title": "Çelësin e mban ti",
+        "text": "Një ofrues punon me lejen tënde. Mund të na zëvendësosh pa na pyetur. <keys>Si funksionojnë çelësat</keys>"
+      },
+      "self": {
+        "title": "Mund ta hostosh vetë",
+        "text": "Softueri është me burim të hapur dhe një Raspberry Pi i mban disa komunitete."
+      },
+      "compete": {
+        "title": "Kushdo mund të konkurrojë me ne",
+        "text": "Bitsocial është një protokoll i hapur. Një kompani tjetër mund të ofrojë të njëjtin hostim dhe komuniteti yt mund të kalojë atje."
+      },
+      "network": {
+        "title": "Rrjeti nuk ka nevojë për ne",
+        "text": "Nëse Forge do të mbyllej, komunitetet që hostojmë do të ishin vetëm për lexim derisa pronarët t’i zhvendosnin. Të gjitha komunitetet e tjera do të vazhdonin si më parë."
+      }
+    }
+  },
+  "about": {
+    "title": "Një kompani hostimi <hot>për një rrjet të hapur</hot>",
+    "intro": "Bitsocial Forge Inc. ofron shërbime për komunitetet në <bitsocial>Bitsocial</bitsocial>. Rrjeti nuk është yni dhe mund ta përdorësh edhe pa ne.",
+    "scene": {
+      "hosts": "Ofrues të tjerë",
+      "readers": "Lexues"
+    },
+    "founder": {
+      "title": "Kush e drejton kompaninë",
+      "text": "Tom është gjithashtu bashkëthemelues i Bitsocial, në zhvillim që nga fillimi i vitit 2022, dhe një nga zhvilluesit e tij kryesorë. Rrjetin nuk e ndërton vetëm Forge. <team>Njihu me të gjithë ata që punojnë për të</team>."
+    },
+    "services": {
+      "title": "Çfarë drejtojmë",
+      "rpc": "Hostim që e mban një komunitet në linjë, ndërsa çelësin e mban pronari.",
+      "images": "Ngarkim falas i imazheve, GIF-eve dhe videove për postime në 5chan dhe kudo tjetër.",
+      "boards": "Kërkim në temat dhe përgjigjet e vjetra të 5chan.",
+      "communities": "Kërkim në postimet dhe komentet e komuniteteve publike të Seedit."
+    },
+    "commitments": {
+      "title": "Çfarë mund të kërkosh prej nesh",
+      "key": {
+        "title": "Çelësin e komunitetit tënd e mban ti",
+        "text": "E hostojmë me lejen tënde dhe mund ta çosh diku tjetër. <leaving>Si do të largohesh</leaving>"
+      },
+      "free": {
+        "title": "Forge Images është falas",
+        "text": "Nuk ka plane me pagesë dhe as tarifa për skedar. Pagesa për një shërbim tjetër të Forge nuk do t’i ndryshojë kufijtë e tu të ngarkimit apo mënyrën si i trajtojmë skedarët e tu."
+      },
+      "separate": {
+        "title": "Forge dhe Bitsocial mbeten të ndara",
+        "text": "Bitsocial është me burim të hapur dhe nuk i përket asnjë kompanie. Kushdo mund të ndërtojë mbi të, përfshirë konkurrentët tanë."
+      }
+    },
+    "contact": {
+      "title": "Na kontakto",
+      "email": "Bëj një pyetje ose na trego çfarë do të ndërtoje",
+      "github": "Lexo kodin tonë publik",
+      "x": "Ndiq lajmet tona"
+    }
+  }
+}

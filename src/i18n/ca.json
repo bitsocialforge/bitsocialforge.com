@@ -1,0 +1,371 @@
+{
+  "meta": {
+    "home": {
+      "title": "Bitsocial Forge — Allotjament en un clic per a xarxes socials que ningú no pot apagar",
+      "description": "Comparteix imatges i vídeos amb Forge Images, cerca als arxius de 5chan i Seedit i descobreix com Forge RPC allotjarà comunitats a la xarxa oberta Bitsocial."
+    },
+    "rpc": {
+      "title": "Forge RPC — Allotjament per a la teva comunitat, del qual pots marxar",
+      "description": "Forge RPC mantindrà en línia la teva comunitat de Bitsocial i la clau la tindràs tu. Descobreix com funcionen les dues claus, com podràs marxar i què podries perdre."
+    },
+    "why": {
+      "title": "Per què existeix Bitsocial Forge — Qui paga la factura té l’interruptor",
+      "description": "Reddit va prendre el control de comunitats que havien tancat en protesta. Descobreix qui té l’interruptor en altres xarxes obertes i què canvia amb Bitsocial."
+    },
+    "about": {
+      "title": "Sobre Bitsocial Forge — Una empresa d’allotjament per a una xarxa oberta",
+      "description": "Qui dirigeix Bitsocial Forge Inc., quins serveis gestiona i què li pots exigir."
+    }
+  },
+  "nav": {
+    "hosting": "Allotjament",
+    "images": "Imatges",
+    "why": "Motius",
+    "docs": "Docs",
+    "about": "Empresa",
+    "home": "Pàgina d’inici de Bitsocial Forge",
+    "main": "Navegació principal",
+    "menu": "Menú",
+    "footer": "Peu de pàgina"
+  },
+  "language": {
+    "label": "Idioma",
+    "title": "Selecciona l’idioma",
+    "search": "Cerca idiomes...",
+    "noResults": "No hi ha cap idioma que coincideixi amb la teva cerca.",
+    "close": "Tanca"
+  },
+  "footer": {
+    "colophon": "Forjat sobre el protocol obert <b>Bitsocial</b> · sense vetos globals · claus, no custòdia"
+  },
+  "status": {
+    "live": "Disponible",
+    "development": "En desenvolupament",
+    "preview": "Versió preliminar"
+  },
+  "home": {
+    "hero": {
+      "follow": "Segueix-nos a X",
+      "title": "Allotjament en un clic per a xarxes socials <hot>que ningú no pot apagar</hot>",
+      "intro": "Estem creant Forge RPC per a Bitsocial, una xarxa oberta on pots canviar de proveïdor d’allotjament sense perdre la teva comunitat. Avui ja allotgem contingut multimèdia i arxivem converses per a <seedit>Seedit</seedit> i <fivechan>5chan</fivechan>.",
+      "services": "Descobreix els serveis",
+      "how": "Com funciona"
+    },
+    "why": {
+      "label": "Per què existeix Forge",
+      "title": "Les comunitats les crea la gent.\nLes mestresses són les plataformes.",
+      "reddit": "El juny del 2023, 7.000 subreddits van tancar en protesta per una decisió sobre preus. Reddit va fer triar els moderadors: reobrir o ser substituïts.",
+      "bitsocial": "A Bitsocial no hi ha cap empresa per sobre dels moderadors. Una comunitat pertany a qui en té la clau.",
+      "more": "Llegeix per què vam començar",
+      "platform": {
+        "title": "En una plataforma",
+        "text": "Una sola empresa té l’interruptor. Pot substituir els moderadors o tancar una comunitat."
+      },
+      "owners": {
+        "title": "A Bitsocial",
+        "text": "Cada propietari té l’interruptor de la seva comunitat. No n’hi ha cap altre per sobre."
+      }
+    },
+    "hosting": {
+      "title": "Canvia de proveïdor.\nConserva la teva comunitat.",
+      "address": "A la majoria de plataformes, traslladar un fòrum vol dir demanar a tothom que es torni a registrar. A Bitsocial, la teva comunitat té una adreça pròpia. Tu tens la clau que decideix qui l’allotja.",
+      "torrent": "Els lectors ajuden a compartir les publicacions, com en un torrent. Tot i així, un ordinador ha de continuar en línia. Estem creant Forge RPC perquè puguis activar l’allotjament amb un clic i gestionar la teva comunitat des del mòbil.",
+      "keysTitle": "Com funcionen les claus",
+      "keys": "Rebràs una sola vegada una clau àncora, per guardar-la fora de línia. Forge no l’emmagatzemarà. La xarxa fa servir aquesta clau per identificar la teva comunitat. Una altra clau, anomenada clau emissora, permet a Forge signar en nom teu les actualitzacions habituals.",
+      "switch": "Per canviar de proveïdor, faràs servir la clau àncora per autoritzar una nova clau emissora. La de Forge deixarà de funcionar. Podràs exportar la configuració, el contingut, els registres de moderació signats i l’historial de propietat.",
+      "more": "Més informació sobre Forge RPC",
+      "example": {
+        "legend": "Prova de canviar de proveïdor en aquest exemple",
+        "self": "El teu ordinador",
+        "forgeCaption": "Forge allotja s/gaming. Tu conserves la clau.",
+        "selfCaption": "Tu allotges s/gaming. L’adreça continua sent la mateixa."
+      }
+    },
+    "preview": {
+      "title": "Registra’t amb un correu.\nTingues la teva comunitat en un sol pas.",
+      "steps": [
+        "Forge s’encarregarà de l’ordinador que manté la teva comunitat en línia.",
+        "Sense cartera, frase llavor ni extensió del navegador.",
+        "Conservaràs la clau i podràs marxar quan vulguis."
+      ],
+      "alt": "Finestra de registre que demana un correu electrònic, un nom visible i una contrasenya",
+      "caption": "El registre a Seedit, a la versió preliminar de Forge RPC."
+    },
+    "layers": {
+      "label": "El lloc de Forge",
+      "title": "Tres capes.\nNosaltres en gestionem una.",
+      "text": "Aplicacions com Seedit i 5chan són de codi obert. La xarxa Bitsocial que tenen a sota no té propietari. Forge és una empresa d’allotjament en aquesta xarxa: mantenim comunitats en línia, allotgem contingut multimèdia i arxivem converses.",
+      "independent": "Pots fer servir les aplicacions i la xarxa sense nosaltres.",
+      "apps": {
+        "title": "Aplicacions",
+        "text": "Seedit, 5chan i més. De codi obert."
+      },
+      "network": {
+        "title": "Xarxa Bitsocial",
+        "text": "Un protocol obert. No pertany a cap empresa."
+      },
+      "forge": "Allotjament, multimèdia i arxius."
+    },
+    "services": {
+      "title": "Serveis que pots fer servir avui",
+      "images": {
+        "alt": "Pàgina de pujada de Forge Images",
+        "text": "Comparteix gratis una imatge, un GIF o un vídeo. Puja’l des de 5chan o directament a Forge Images i obtén un enllaç que pots publicar on vulguis. No cal cap compte.",
+        "detailsTitle": "Privadesa, moderació i límits dels fitxers",
+        "details": [
+          "Els fitxers no caduquen. Revisem el que es puja abans de fer-ho públic i eliminem els fitxers que infringeixen les nostres normes o la llei. Cada aplicació pot triar els seus proveïdors de pujada.",
+          "Elimina les metadades sensibles abans de pujar un fitxer. Les traiem de les imatges i els vídeos compatibles sempre que és possible, però els GIF, els SWF i els fitxers que no podem processar de manera segura es queden igual.",
+          "Els límits de pujada són iguals per a tothom. No hi ha plans de pagament ni tarifes per fitxer. Els donatius i els pagaments per altres serveis de Forge no canvien el teu accés, els teus límits ni la manera com tractem els teus fitxers."
+        ],
+        "faq": "Mides dels fitxers i FAQ sobre pujades",
+        "client": "Afegeix la pujada de fitxers a la teva aplicació",
+        "action": "Puja un fitxer"
+      },
+      "boards": {
+        "alt": "Resultats de la cerca de «session» a 5archive, al tauler /q/",
+        "text": "Troba un fil antic de 5chan amb una sola paraula d’una resposta. Prova de cercar <search>«session» a /q/</search> per veure la publicació original al costat de la resposta.",
+        "action": "Cerca fils"
+      },
+      "communities": {
+        "alt": "Resultats de la cerca de «pancakes» a Seedit Archive",
+        "text": "Cerca publicacions i comentaris de les comunitats públiques de Seedit quan ja no surten al feed. Prova amb <search>«pancakes»</search> per trobar la conversa «Pancakes or waffles?».",
+        "action": "Cerca publicacions"
+      }
+    },
+    "company": {
+      "title": "Qui hi ha darrere de Forge?",
+      "forge": "Bitsocial Forge Inc. és una empresa d’allotjament fundada per Tom Casaburi, un dels <team>desenvolupadors principals de Bitsocial</team>. El nostre objectiu és que gestionar una comunitat sigui tan fàcil com crear un xat de grup.",
+      "bitsocial": "<bitsocial>Bitsocial</bitsocial>, en canvi, és una xarxa de codi obert. No pertany a cap empresa. Qualsevol pot crear una aplicació, allotjar una comunitat o competir amb nosaltres.",
+      "more": "Més sobre l’empresa"
+    },
+    "paths": {
+      "title": "Què et porta per aquí?",
+      "run": {
+        "title": "Gestionar una comunitat",
+        "text": "Un allotjament del qual pots marxar. En desenvolupament."
+      },
+      "build": {
+        "title": "Crear una aplicació",
+        "text": "Obre les mateixes comunitats que Seedit i 5chan."
+      },
+      "use": {
+        "title": "Fer servir les aplicacions",
+        "text": "Seedit és un fòrum. 5chan és un tauler d’imatges."
+      },
+      "work": {
+        "title": "Treballar amb nosaltres",
+        "text": "Llegeix el nostre codi i després escriu a en Tom."
+      }
+    }
+  },
+  "founder": {
+    "role": "Fundador i CEO de Bitsocial Forge"
+  },
+  "rpc": {
+    "title": "Nosaltres hi posem l’ordinador. <hot>La comunitat continua sent teva.</hot>",
+    "intro": "Forge RPC mantindrà una comunitat de Bitsocial en línia les 24 hores perquè puguis gestionar-la des del mòbil. Tu tens la clau que decideix qui l’allotja, i pots endur-te la comunitat a un altre lloc.",
+    "scene": {
+      "you": {
+        "title": "Tu",
+        "text": "El teu mòbil i la teva clau"
+      },
+      "forge": {
+        "title": "Forge",
+        "text": "Un ordinador sempre engegat"
+      },
+      "readers": {
+        "title": "Lectors",
+        "text": "Es passen les publicacions entre ells"
+      }
+    },
+    "host": {
+      "title": "Per què una comunitat necessita allotjament",
+      "torrent": "A Bitsocial, els lectors ajuden a compartir les publicacions, com en un torrent. Només queda una feina: un ordinador ha de continuar en línia per rebre les publicacions noves, aplicar les normes de la comunitat contra l’spam i signar cada actualització.",
+      "computer": "Pot ser un ordinador petit. En una <hardware>Raspberry Pi 4 amb 2 GB de memòria</hardware> hi caben unes quantes comunitats petites. El que costa és mantenir-lo engegat i al dia durant anys. Mentre està apagat, la comunitat és només de lectura.",
+      "self": "El teu propi ordinador",
+      "need": {
+        "label": "Què et cal",
+        "self": "Una Raspberry Pi o un servidor petit, sempre engegat",
+        "forge": "Una adreça de correu"
+      },
+      "uptime": {
+        "label": "Qui el manté en línia i al dia",
+        "self": "Tu",
+        "forge": "Forge"
+      },
+      "key": {
+        "label": "Qui té la clau àncora",
+        "self": "Tu",
+        "forge": "Tu"
+      },
+      "close": {
+        "label": "Qui pot tancar la comunitat",
+        "self": "Només tu",
+        "forge": "Només tu. Si deixem d’allotjar-la, la pots traslladar."
+      }
+    },
+    "keys": {
+      "title": "Dues claus, una fora de línia",
+      "intro": "Contractar un allotjament sol voler dir cedir el control. Forge RPC el reparteix en dues claus, de manera que l’ordinador que està en línia tot el dia no té mai la que importa.",
+      "anchor": {
+        "title": "Clau àncora",
+        "text": "La guardes tu, fora de línia. D’aquesta clau surt l’adreça permanent de la comunitat."
+      },
+      "minter": {
+        "title": "Clau emissora",
+        "text": "La té Forge, amb el teu permís. Signa les actualitzacions habituals."
+      },
+      "community": {
+        "title": "La teva comunitat",
+        "text": "Els lectors comproven que cada actualització estigui signada amb la clau emissora que has triat."
+      },
+      "replace": "Per substituir-nos, fas servir la clau àncora per autoritzar una altra clau emissora. La nostra deixa de funcionar i l’adreça que coneixen els teus lectors continua sent la mateixa. Aquest disseny s’anomena <spec>Delegated IPNS</spec>."
+    },
+    "leaving": {
+      "title": "Com podràs marxar",
+      "steps": [
+        "Exporta la configuració, les publicacions, els registres de moderació signats i l’historial de propietat.",
+        "Posa en marxa un node al teu ordinador o obre un compte amb un altre proveïdor.",
+        "Importa-hi les dades exportades. El nou proveïdor crea la seva pròpia clau emissora.",
+        "Autoritza-la amb la teva clau àncora. Els lectors segueixen la mateixa adreça."
+      ],
+      "note": "Només el primer pas depèn de nosaltres. Si exportes regularment, podries marxar sense cap ajuda nostra."
+    },
+    "limits": {
+      "title": "El que encara podries perdre",
+      "anchor": {
+        "title": "La clau àncora",
+        "text": "La rebràs una sola vegada i no l’emmagatzemarem. Si la perds, no pots traslladar la comunitat a un altre proveïdor."
+      },
+      "posts": {
+        "title": "Les publicacions que no has exportat mai",
+        "text": "La clau protegeix l’adreça. No conté les publicacions. Si un proveïdor desapareix, el que recupera l’historial és la teva última exportació."
+      },
+      "time": {
+        "title": "El temps entre proveïdors",
+        "text": "Sense cap proveïdor en línia, la comunitat és només de lectura. La pots reactivar tan bon punt hi hagi un nou proveïdor a punt."
+      }
+    },
+    "launch": {
+      "title": "Quan el podràs fer servir",
+      "text": "Forge RPC encara no està obert i els preus no estan decidits. Una versió preliminar privada ja permet registrar-se a Seedit amb un correu i una contrasenya.",
+      "follow": "Segueix el llançament a X"
+    }
+  },
+  "why": {
+    "title": "Qui paga la factura <hot>té l’interruptor</hot>",
+    "intro": "A la majoria de xarxes socials, una sola empresa paga per servir tots els lectors, i per això té l’última paraula sobre cada comunitat. A Bitsocial ningú no ocupa aquesta posició. Forge existeix perquè gestionar-hi una comunitat sigui fàcil.",
+    "board": {
+      "open": "Oberta",
+      "closed": "Tancada",
+      "company": "L’interruptor de l’empresa",
+      "companyOn": "Un sol interruptor controla les cinc comunitats. Prova’l.",
+      "companyOff": "Una sola decisió les ha tancat totes cinc.",
+      "owner": "L’interruptor del propietari de {name}",
+      "ownersOn": "Cada propietari té un interruptor. Prova’n un.",
+      "ownersOff": "Un propietari només pot tancar la seva pròpia comunitat."
+    },
+    "reddit": {
+      "title": "Què va passar a Reddit",
+      "price": "Reddit anuncia que començarà a cobrar per la seva API, de la qual depenen les aplicacions de tercers.",
+      "dark": "Milers de subreddits passen a ser privats en senyal de protesta. N’hi participen més de 7.000.",
+      "warning": "Reddit avisa els moderadors dels subreddits encara tancats que <source>poden ser substituïts</source>.",
+      "taken": "Reddit <source>pren el control de r/malefashionadvice</source>, un dels subreddits més grans que encara protestaven.",
+      "note": "Els moderadors havien aixecat aquelles comunitats, però l’interruptor no va ser mai seu. Llegeix <history>tota la història</history> a la Wikipedia."
+    },
+    "networks": {
+      "title": "Les xarxes obertes també tenen un interruptor",
+      "text": "En altres xarxes obertes, algú acaba pagant igualment el trànsit de tothom, i aquest algú pot apagar una comunitat. La pregunta que cal fer-se és què fa créixer la factura.",
+      "legend": "En taronja, qui pot apagar una comunitat.",
+      "network": "Xarxa",
+      "cost": "El cost creix amb",
+      "holder": "Qui té l’interruptor",
+      "fediverse": {
+        "cost": "La mida de la instància",
+        "holder": "L’administrador de la instància"
+      },
+      "bluesky": {
+        "cost": "Tota la xarxa",
+        "holder": "L’AppView"
+      },
+      "nostr": {
+        "cost": "El trànsit dels relays",
+        "holder": "Els relays i les apps populars"
+      },
+      "farcaster": {
+        "cost": "Tota la xarxa",
+        "holder": "Els validadors i les apps"
+      },
+      "bitsocial": {
+        "cost": "Un node petit per propietari",
+        "holder": "Només el propietari, per a la seva comunitat"
+      }
+    },
+    "bitsocial": {
+      "title": "Què canvia amb Bitsocial",
+      "owners": "Els propietaris paguen per la seva pròpia comunitat i ningú no paga per tota la xarxa. Els moderadors continuen <moderation>eliminant l’spam i fixant les normes</moderation> a la seva comunitat. No hi ha cap nivell per sobre d’ells.",
+      "readers": "Cada comunitat funciona en un ordinador petit que tria el seu propietari. Els lectors es passen les publicacions entre ells, i per això una comunitat popular guanya capacitat a mesura que creix. BitTorrent fa més de vint anys que funciona així.",
+      "swarm": "L’ordinador del propietari és el de color taronja. Els lectors nous també es connecten entre ells, no només a ell."
+    },
+    "forge": {
+      "title": "Què impedeix que Forge es quedi l’interruptor",
+      "text": "Aquell petit ordinador ha de continuar en línia, i la majoria de la gent no se’n vol ocupar. Ho farem nosaltres per ells. Una empresa d’allotjament podria convertir-se en la nova mestressa, i per això el mateix disseny ho ha d’impedir.",
+      "key": {
+        "title": "Tu conserves la clau",
+        "text": "Un proveïdor treballa amb el teu permís. Ens pots substituir sense demanar-ho. <keys>Com funcionen les claus</keys>"
+      },
+      "self": {
+        "title": "La pots allotjar pel teu compte",
+        "text": "El programari és de codi obert i en una Raspberry Pi hi caben unes quantes comunitats."
+      },
+      "compete": {
+        "title": "Qualsevol pot competir amb nosaltres",
+        "text": "Bitsocial és un protocol obert. Una altra empresa pot oferir el mateix allotjament i la teva comunitat s’hi pot traslladar."
+      },
+      "network": {
+        "title": "La xarxa no ens necessita",
+        "text": "Si Forge tanqués, les comunitats que allotgem quedarien només de lectura fins que els propietaris les traslladessin. Totes les altres continuarien endavant."
+      }
+    }
+  },
+  "about": {
+    "title": "Una empresa d’allotjament <hot>per a una xarxa oberta</hot>",
+    "intro": "Bitsocial Forge Inc. gestiona serveis per a comunitats a <bitsocial>Bitsocial</bitsocial>. La xarxa no és nostra i la pots fer servir sense nosaltres.",
+    "scene": {
+      "hosts": "Altres proveïdors",
+      "readers": "Lectors"
+    },
+    "founder": {
+      "title": "Qui dirigeix l’empresa",
+      "text": "En Tom també és cofundador de Bitsocial, en desenvolupament des de principis del 2022, i un dels seus desenvolupadors principals. La xarxa no la construeix només Forge. <team>Coneix totes les persones que hi treballen</team>."
+    },
+    "services": {
+      "title": "Què gestionem",
+      "rpc": "Un allotjament que manté una comunitat en línia mentre el propietari conserva la clau.",
+      "images": "Pujada gratuïta d’imatges, GIF i vídeos per publicar a 5chan i a qualsevol altre lloc.",
+      "boards": "Cerca en els fils antics de 5chan i les seves respostes.",
+      "communities": "Cerca de publicacions i comentaris de les comunitats públiques de Seedit."
+    },
+    "commitments": {
+      "title": "Què ens pots exigir",
+      "key": {
+        "title": "Tu conserves la clau de la teva comunitat",
+        "text": "L’allotgem amb el teu permís i te la pots endur a un altre lloc. <leaving>Com podràs marxar</leaving>"
+      },
+      "free": {
+        "title": "Forge Images és gratuït",
+        "text": "No hi ha plans de pagament ni tarifes per fitxer. Pagar per un altre servei de Forge no canviarà els teus límits de pujada ni la manera com tractem els teus fitxers."
+      },
+      "separate": {
+        "title": "Forge i Bitsocial es mantenen separats",
+        "text": "Bitsocial és de codi obert i no pertany a cap empresa. Qualsevol hi pot construir a sobre, inclosos els nostres competidors."
+      }
+    },
+    "contact": {
+      "title": "Contacte",
+      "email": "Fes una pregunta o explica’ns què t’agradaria crear",
+      "github": "Llegeix el nostre codi públic",
+      "x": "Segueix les nostres novetats"
+    }
+  }
+}

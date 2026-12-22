@@ -1,0 +1,371 @@
+{
+  "meta": {
+    "home": {
+      "title": "Bitsocial Forge — Hospedagem em um clique para redes sociais que ninguém pode derrubar",
+      "description": "Compartilhe imagens e vídeos com o Forge Images, pesquise os arquivos do 5chan e do Seedit e veja como o Forge RPC vai hospedar comunidades na rede aberta Bitsocial."
+    },
+    "rpc": {
+      "title": "Forge RPC — Hospedagem para a sua comunidade, sem amarras",
+      "description": "O Forge RPC vai manter sua comunidade do Bitsocial online, e a chave fica com você. Veja como funcionam as duas chaves, como você vai sair e o que ainda pode perder."
+    },
+    "why": {
+      "title": "Por que a Bitsocial Forge existe — Quem paga a conta controla o interruptor",
+      "description": "O Reddit assumiu comunidades que fecharam em protesto. Veja quem controla o interruptor em outras redes abertas e o que o Bitsocial muda."
+    },
+    "about": {
+      "title": "Sobre a Bitsocial Forge — Uma empresa de hospedagem para uma rede aberta",
+      "description": "Quem dirige a Bitsocial Forge Inc., quais serviços ela opera e o que você pode cobrar dela."
+    }
+  },
+  "nav": {
+    "hosting": "Hospedagem",
+    "images": "Imagens",
+    "why": "Motivos",
+    "docs": "Docs",
+    "about": "Sobre",
+    "home": "Página inicial da Bitsocial Forge",
+    "main": "Navegação principal",
+    "menu": "Menu",
+    "footer": "Rodapé"
+  },
+  "language": {
+    "label": "Idioma",
+    "title": "Selecionar idioma",
+    "search": "Pesquisar idiomas...",
+    "noResults": "Nenhum idioma corresponde à sua pesquisa.",
+    "close": "Fechar"
+  },
+  "footer": {
+    "colophon": "Forjado no protocolo aberto <b>Bitsocial</b> · sem banimentos globais · chaves, não custódia"
+  },
+  "status": {
+    "live": "No ar",
+    "development": "Em desenvolvimento",
+    "preview": "Versão prévia"
+  },
+  "home": {
+    "hero": {
+      "follow": "Siga a gente no X",
+      "title": "Hospedagem em um clique para redes sociais <hot>que ninguém pode derrubar</hot>",
+      "intro": "Estamos criando o Forge RPC para o Bitsocial, uma rede aberta em que você pode trocar de provedor de hospedagem sem perder a sua comunidade. Hoje já hospedamos mídia e arquivamos discussões para o <seedit>Seedit</seedit> e o <fivechan>5chan</fivechan>.",
+      "services": "Conheça os serviços",
+      "how": "Como funciona"
+    },
+    "why": {
+      "label": "Por que a Forge existe",
+      "title": "As pessoas constroem as comunidades.\nAs plataformas são as donas.",
+      "reddit": "Em junho de 2023, 7.000 subreddits fecharam as portas em protesto contra uma decisão de preços. O Reddit deu aos moderadores duas opções: reabrir ou ser substituídos.",
+      "bitsocial": "No Bitsocial não há nenhuma empresa acima dos moderadores. Uma comunidade pertence a quem tem a chave dela.",
+      "more": "Leia por que começamos",
+      "platform": {
+        "title": "Em uma plataforma",
+        "text": "Uma única empresa controla o interruptor. Ela pode substituir os moderadores ou fechar uma comunidade."
+      },
+      "owners": {
+        "title": "No Bitsocial",
+        "text": "Cada dono controla o interruptor da própria comunidade. Não existe outro acima dele."
+      }
+    },
+    "hosting": {
+      "title": "Troque de provedor.\nFique com a sua comunidade.",
+      "address": "Na maioria das plataformas, mudar um fórum de lugar significa pedir que todo mundo se cadastre de novo. No Bitsocial, sua comunidade tem um endereço próprio. É você quem tem a chave que decide quem a hospeda.",
+      "torrent": "Os leitores ajudam a compartilhar os posts, como em um torrent. Mesmo assim, um computador precisa ficar online. Estamos criando o Forge RPC para você ativar a hospedagem com um clique e administrar sua comunidade pelo celular.",
+      "keysTitle": "Como funcionam as chaves",
+      "keys": "Você vai receber uma única vez uma chave âncora, para guardar offline. A Forge não vai armazená-la. A rede usa essa chave para identificar a sua comunidade. Uma chave separada, chamada chave emissora, permite que a Forge assine as atualizações de rotina em seu nome.",
+      "switch": "Para trocar de provedor, você vai usar a chave âncora para autorizar uma nova chave emissora. A da Forge vai parar de funcionar. Você vai poder exportar suas configurações, o conteúdo, os registros de moderação assinados e o histórico de propriedade.",
+      "more": "Saiba mais sobre o Forge RPC",
+      "example": {
+        "legend": "Experimente trocar de provedor neste exemplo",
+        "self": "Seu computador",
+        "forgeCaption": "A Forge hospeda s/gaming. A chave fica com você.",
+        "selfCaption": "Você hospeda s/gaming. O endereço continua o mesmo."
+      }
+    },
+    "preview": {
+      "title": "Cadastre-se com um e-mail.\nTenha a sua comunidade em um passo.",
+      "steps": [
+        "A Forge vai cuidar do computador que mantém sua comunidade online.",
+        "Sem carteira, frase de recuperação ou extensão de navegador.",
+        "A chave vai ficar com você, e dá para sair quando quiser."
+      ],
+      "alt": "Janela de cadastro que pede um e-mail, um nome de exibição e uma senha",
+      "caption": "O cadastro no Seedit, na versão prévia do Forge RPC."
+    },
+    "layers": {
+      "label": "Onde a Forge entra",
+      "title": "Três camadas.\nNós cuidamos de uma delas.",
+      "text": "Apps como o Seedit e o 5chan são open source. A rede Bitsocial por baixo deles não tem dono. A Forge é uma empresa de hospedagem nessa rede: mantemos comunidades online, hospedamos mídia e arquivamos discussões.",
+      "independent": "Você pode usar os apps e a rede sem a gente.",
+      "apps": {
+        "title": "Apps",
+        "text": "Seedit, 5chan e outros. Open source."
+      },
+      "network": {
+        "title": "Rede Bitsocial",
+        "text": "Um protocolo aberto. Não pertence a nenhuma empresa."
+      },
+      "forge": "Hospedagem, mídia e arquivos."
+    },
+    "services": {
+      "title": "Serviços que você já pode usar",
+      "images": {
+        "alt": "Página de envio do Forge Images",
+        "text": "Compartilhe uma imagem, um GIF ou um vídeo de graça. Envie pelo 5chan ou direto no Forge Images e receba um link para postar onde quiser. Não precisa de conta.",
+        "detailsTitle": "Privacidade, moderação e limites de arquivo",
+        "details": [
+          "Os arquivos não expiram. Verificamos os envios antes de torná-los públicos e removemos os arquivos que violam nossas regras ou a lei. Cada app pode escolher seus próprios provedores de envio.",
+          "Remova os metadados sensíveis antes de enviar. Nós os retiramos das imagens e dos vídeos compatíveis sempre que possível, mas GIFs, SWFs e arquivos que não conseguimos processar com segurança ficam como estão.",
+          "Os limites de envio valem para todo mundo. Não há planos pagos nem taxas por arquivo. Doações e pagamentos por outros serviços da Forge não mudam o seu acesso, os seus limites nem a forma como tratamos os seus arquivos."
+        ],
+        "faq": "Tamanhos de arquivo e FAQ sobre envios",
+        "client": "Adicione o envio de arquivos ao seu próprio app",
+        "action": "Enviar um arquivo"
+      },
+      "boards": {
+        "alt": "Resultados da busca por “session” no 5archive, no board /q/",
+        "text": "Encontre um thread antigo do 5chan com uma única palavra de uma resposta. Experimente buscar <search>“session” em /q/</search> para ver o post original ao lado da resposta.",
+        "action": "Buscar threads"
+      },
+      "communities": {
+        "alt": "Resultados da busca por “pancakes” no Seedit Archive",
+        "text": "Procure posts e comentários de comunidades públicas do Seedit depois que eles saem do feed. Experimente <search>“pancakes”</search> para encontrar a discussão “Pancakes or waffles?”.",
+        "action": "Buscar posts"
+      }
+    },
+    "company": {
+      "title": "Quem está por trás da Forge?",
+      "forge": "A Bitsocial Forge Inc. é uma empresa de hospedagem fundada por Tom Casaburi, um dos <team>desenvolvedores principais do Bitsocial</team>. Nosso objetivo é tornar a administração de uma comunidade tão fácil quanto criar um grupo de conversa.",
+      "bitsocial": "Já o <bitsocial>Bitsocial</bitsocial> é uma rede open source. Não pertence a nenhuma empresa. Qualquer pessoa pode criar um app, hospedar uma comunidade ou competir com a gente.",
+      "more": "Mais sobre a empresa"
+    },
+    "paths": {
+      "title": "O que traz você aqui?",
+      "run": {
+        "title": "Administrar uma comunidade",
+        "text": "Uma hospedagem que você pode deixar. Em desenvolvimento."
+      },
+      "build": {
+        "title": "Criar um app",
+        "text": "Abra as mesmas comunidades do Seedit e do 5chan."
+      },
+      "use": {
+        "title": "Usar os apps",
+        "text": "O Seedit é um fórum. O 5chan é um imageboard."
+      },
+      "work": {
+        "title": "Trabalhar com a gente",
+        "text": "Leia nosso código e depois escreva para o Tom."
+      }
+    }
+  },
+  "founder": {
+    "role": "Fundador e CEO da Bitsocial Forge"
+  },
+  "rpc": {
+    "title": "A gente cuida do computador. <hot>A comunidade continua sua.</hot>",
+    "intro": "O Forge RPC vai manter uma comunidade do Bitsocial online 24 horas por dia, para você administrá-la pelo celular. É você quem tem a chave que decide quem a hospeda, e pode levar a comunidade para outro lugar.",
+    "scene": {
+      "you": {
+        "title": "Você",
+        "text": "Seu celular e sua chave"
+      },
+      "forge": {
+        "title": "Forge",
+        "text": "Um computador que fica ligado"
+      },
+      "readers": {
+        "title": "Leitores",
+        "text": "Eles passam os posts uns aos outros"
+      }
+    },
+    "host": {
+      "title": "Por que uma comunidade precisa de hospedagem",
+      "torrent": "No Bitsocial, os leitores ajudam a compartilhar os posts, como em um torrent. Sobra uma única tarefa: um computador precisa ficar online para receber os posts novos, aplicar as regras da comunidade contra spam e assinar cada atualização.",
+      "computer": "Pode ser um computador pequeno. Algumas comunidades pequenas cabem em um <hardware>Raspberry Pi 4 com 2 GB de memória</hardware>. O difícil é mantê-lo ligado e atualizado durante anos. Enquanto ele está desligado, a comunidade fica somente para leitura.",
+      "self": "Seu próprio computador",
+      "need": {
+        "label": "Do que você precisa",
+        "self": "Um Raspberry Pi ou um servidor pequeno, sempre ligado",
+        "forge": "Um endereço de e-mail"
+      },
+      "uptime": {
+        "label": "Quem mantém tudo online e atualizado",
+        "self": "Você",
+        "forge": "Forge"
+      },
+      "key": {
+        "label": "Quem tem a chave âncora",
+        "self": "Você",
+        "forge": "Você"
+      },
+      "close": {
+        "label": "Quem pode fechar a comunidade",
+        "self": "Só você",
+        "forge": "Só você. Se pararmos de hospedá-la, você pode levá-la para outro lugar."
+      }
+    },
+    "keys": {
+      "title": "Duas chaves, uma delas offline",
+      "intro": "Contratar hospedagem normalmente significa entregar o controle. O Forge RPC divide esse controle em duas chaves, e assim o computador que passa o dia online nunca tem a que importa.",
+      "anchor": {
+        "title": "Chave âncora",
+        "text": "Você a guarda offline. O endereço permanente da comunidade vem dela."
+      },
+      "minter": {
+        "title": "Chave emissora",
+        "text": "Fica com a Forge, com a sua permissão. Ela assina as atualizações de rotina."
+      },
+      "community": {
+        "title": "Sua comunidade",
+        "text": "Os leitores conferem se cada atualização foi assinada com a chave emissora que você escolheu."
+      },
+      "replace": "Para nos substituir, você usa a chave âncora para autorizar outra chave emissora. A nossa para de funcionar, e o endereço que seus leitores conhecem continua o mesmo. Esse modelo se chama <spec>Delegated IPNS</spec>."
+    },
+    "leaving": {
+      "title": "Como você vai sair",
+      "steps": [
+        "Exporte suas configurações, os posts, os registros de moderação assinados e o histórico de propriedade.",
+        "Inicie um nó no seu próprio computador ou abra uma conta em outro provedor.",
+        "Importe os dados exportados lá. O novo provedor cria a própria chave emissora.",
+        "Use a chave âncora para autorizá-la. Os leitores seguem o mesmo endereço."
+      ],
+      "note": "Só o primeiro passo depende de nós. Se você exportar com frequência, pode até sair sem nenhuma ajuda nossa."
+    },
+    "limits": {
+      "title": "O que você ainda pode perder",
+      "anchor": {
+        "title": "A chave âncora",
+        "text": "Você vai recebê-la uma única vez, e nós não vamos armazená-la. Se você a perder, não poderá levar a comunidade para outro provedor."
+      },
+      "posts": {
+        "title": "Os posts que você nunca exportou",
+        "text": "A chave protege o endereço. Ela não contém os posts. Se um provedor desaparecer, é a sua última exportação que traz o histórico de volta."
+      },
+      "time": {
+        "title": "O tempo entre um provedor e outro",
+        "text": "Sem nenhum provedor online, a comunidade fica somente para leitura. Você pode reativá-la assim que um novo provedor estiver pronto."
+      }
+    },
+    "launch": {
+      "title": "Quando você vai poder usar",
+      "text": "O Forge RPC ainda não está aberto e os preços não estão definidos. Uma versão prévia privada já faz o cadastro no Seedit com e-mail e senha.",
+      "follow": "Acompanhe o lançamento no X"
+    }
+  },
+  "why": {
+    "title": "Quem paga a conta <hot>controla o interruptor</hot>",
+    "intro": "Na maioria das redes sociais, uma única empresa paga para atender todos os leitores, então a última palavra sobre cada comunidade é dela. No Bitsocial, ninguém ocupa essa posição. A Forge existe para tornar fácil administrar uma comunidade nessa rede.",
+    "board": {
+      "open": "Aberta",
+      "closed": "Fechada",
+      "company": "O interruptor da empresa",
+      "companyOn": "Um único interruptor comanda as cinco comunidades. Experimente.",
+      "companyOff": "Uma única decisão fechou as cinco.",
+      "owner": "O interruptor do dono de {name}",
+      "ownersOn": "Cada dono tem um interruptor. Experimente um deles.",
+      "ownersOff": "Um dono só pode fechar a própria comunidade."
+    },
+    "reddit": {
+      "title": "O que aconteceu no Reddit",
+      "price": "O Reddit anuncia que vai começar a cobrar pela sua API, da qual dependem os apps de terceiros.",
+      "dark": "Milhares de subreddits ficam privados em protesto. Mais de 7.000 participam.",
+      "warning": "O Reddit avisa aos moderadores que continuam de portas fechadas que <source>eles podem ser substituídos</source>.",
+      "taken": "O Reddit <source>assume o controle de r/malefashionadvice</source>, um dos maiores subreddits ainda em protesto.",
+      "note": "Os moderadores tinham construído aquelas comunidades, mas o interruptor nunca foi deles. Leia <history>a história completa</history> na Wikipedia."
+    },
+    "networks": {
+      "title": "Redes abertas também têm um interruptor",
+      "text": "Em outras redes abertas, alguém ainda acaba pagando pelo tráfego de todo mundo, e esse alguém pode desligar uma comunidade. A pergunta a fazer é o que faz a conta crescer.",
+      "legend": "Em laranja, quem pode desligar uma comunidade.",
+      "network": "Rede",
+      "cost": "O custo cresce com",
+      "holder": "Quem controla o interruptor",
+      "fediverse": {
+        "cost": "O tamanho da instância",
+        "holder": "O administrador da instância"
+      },
+      "bluesky": {
+        "cost": "A rede inteira",
+        "holder": "O AppView"
+      },
+      "nostr": {
+        "cost": "O tráfego dos relays",
+        "holder": "Os relays e apps populares"
+      },
+      "farcaster": {
+        "cost": "A rede inteira",
+        "holder": "Os validadores e os apps"
+      },
+      "bitsocial": {
+        "cost": "Um nó pequeno por dono",
+        "holder": "Só o dono, na própria comunidade"
+      }
+    },
+    "bitsocial": {
+      "title": "O que o Bitsocial muda",
+      "owners": "Os donos pagam pela própria comunidade, e ninguém paga pela rede inteira. Os moderadores continuam <moderation>removendo spam e definindo regras</moderation> na comunidade deles. Não há nenhum nível acima deles.",
+      "readers": "Cada comunidade funciona em um computador pequeno escolhido pelo dono. Os leitores passam os posts uns aos outros, então uma comunidade popular ganha capacidade à medida que cresce. O BitTorrent funciona assim há mais de vinte anos.",
+      "swarm": "O computador do dono está em laranja. Os novos leitores também se conectam entre si, não só a ele."
+    },
+    "forge": {
+      "title": "O que impede a Forge de controlar o interruptor",
+      "text": "Aquele computador pequeno ainda precisa ficar online, e a maioria das pessoas não quer cuidar de um. Nós vamos fazer isso por elas. Uma empresa de hospedagem poderia virar a nova dona de tudo, então o próprio projeto precisa impedir isso.",
+      "key": {
+        "title": "A chave fica com você",
+        "text": "Um provedor trabalha com a sua permissão. Você pode nos substituir sem pedir. <keys>Como funcionam as chaves</keys>"
+      },
+      "self": {
+        "title": "Você pode hospedar por conta própria",
+        "text": "O software é open source, e algumas comunidades cabem em um Raspberry Pi."
+      },
+      "compete": {
+        "title": "Qualquer um pode competir com a gente",
+        "text": "O Bitsocial é um protocolo aberto. Outra empresa pode oferecer a mesma hospedagem, e a sua comunidade pode se mudar para lá."
+      },
+      "network": {
+        "title": "A rede não precisa de nós",
+        "text": "Se a Forge fechasse, as comunidades que hospedamos ficariam somente para leitura até que os donos as levassem para outro lugar. Todas as outras seguiriam em frente."
+      }
+    }
+  },
+  "about": {
+    "title": "Uma empresa de hospedagem <hot>para uma rede aberta</hot>",
+    "intro": "A Bitsocial Forge Inc. opera serviços para comunidades no <bitsocial>Bitsocial</bitsocial>. A rede não é nossa, e você pode usá-la sem a gente.",
+    "scene": {
+      "hosts": "Outros provedores",
+      "readers": "Leitores"
+    },
+    "founder": {
+      "title": "Quem dirige a empresa",
+      "text": "Tom também é cofundador do Bitsocial, em desenvolvimento desde o início de 2022, e um de seus desenvolvedores principais. A Forge não constrói a rede sozinha. <team>Conheça todo mundo que trabalha nela</team>."
+    },
+    "services": {
+      "title": "O que nós operamos",
+      "rpc": "Hospedagem que mantém uma comunidade online enquanto a chave fica com o dono.",
+      "images": "Envio gratuito de imagens, GIFs e vídeos para posts no 5chan e em qualquer outro lugar.",
+      "boards": "Busca em threads antigos do 5chan e nas respostas.",
+      "communities": "Busca em posts e comentários de comunidades públicas do Seedit."
+    },
+    "commitments": {
+      "title": "O que você pode cobrar de nós",
+      "key": {
+        "title": "A chave da sua comunidade fica com você",
+        "text": "Nós a hospedamos com a sua permissão, e você pode levá-la para outro lugar. <leaving>Como você vai sair</leaving>"
+      },
+      "free": {
+        "title": "O Forge Images é gratuito",
+        "text": "Não há planos pagos nem taxas por arquivo. Pagar por outro serviço da Forge não vai mudar os seus limites de envio nem a forma como tratamos os seus arquivos."
+      },
+      "separate": {
+        "title": "A Forge e o Bitsocial continuam separados",
+        "text": "O Bitsocial é open source e não pertence a nenhuma empresa. Qualquer pessoa pode criar em cima dele, inclusive nossos concorrentes."
+      }
+    },
+    "contact": {
+      "title": "Fale com a gente",
+      "email": "Faça uma pergunta ou conte o que você gostaria de criar",
+      "github": "Leia nosso código público",
+      "x": "Acompanhe nossas novidades"
+    }
+  }
+}

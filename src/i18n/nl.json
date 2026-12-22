@@ -1,0 +1,371 @@
+{
+  "meta": {
+    "home": {
+      "title": "Bitsocial Forge — Hosting in één klik voor social media die niemand kan uitzetten",
+      "description": "Deel media met Forge Images, doorzoek de archieven van 5chan en Seedit en bekijk hoe Forge RPC community’s gaat hosten op het open Bitsocial-netwerk."
+    },
+    "rpc": {
+      "title": "Forge RPC — Hosting voor je community waar je altijd weg kunt",
+      "description": "Forge RPC gaat je Bitsocial-community online houden, terwijl jij de sleutel houdt. Lees hoe de twee sleutels werken, hoe je vertrekt en wat je nog kunt verliezen."
+    },
+    "why": {
+      "title": "Waarom Bitsocial Forge bestaat — Wie de rekening betaalt, heeft de schakelaar in handen",
+      "description": "Reddit nam community’s over die uit protest dichtgingen. Lees wie op andere open netwerken de schakelaar in handen heeft en wat Bitsocial verandert."
+    },
+    "about": {
+      "title": "Over Bitsocial Forge — Een hostingbedrijf voor een open netwerk",
+      "description": "Wie Bitsocial Forge Inc. leidt, welke diensten het bedrijf draait en waar je het aan kunt houden."
+    }
+  },
+  "nav": {
+    "hosting": "Hosting",
+    "images": "Afbeeldingen",
+    "why": "Waarom",
+    "docs": "Docs",
+    "about": "Over",
+    "home": "Startpagina van Bitsocial Forge",
+    "main": "Hoofdnavigatie",
+    "menu": "Menu",
+    "footer": "Voettekst"
+  },
+  "language": {
+    "label": "Taal",
+    "title": "Taal selecteren",
+    "search": "Zoek talen...",
+    "noResults": "Er zijn geen talen die overeenkomen met je zoekopdracht.",
+    "close": "Sluiten"
+  },
+  "footer": {
+    "colophon": "Gesmeed op het open <b>Bitsocial</b>-protocol · geen wereldwijde bans · sleutels in eigen hand"
+  },
+  "status": {
+    "live": "Beschikbaar",
+    "development": "In ontwikkeling",
+    "preview": "Previewversie"
+  },
+  "home": {
+    "hero": {
+      "follow": "Volg ons op X",
+      "title": "Hosting in één klik voor social media <hot>die niemand kan uitzetten</hot>",
+      "intro": "We bouwen Forge RPC voor Bitsocial, een open netwerk waarop je van hostingprovider kunt wisselen zonder je community kwijt te raken. Nu al hosten we media en archiveren we discussies voor <seedit>Seedit</seedit> en <fivechan>5chan</fivechan>.",
+      "services": "Bekijk de diensten",
+      "how": "Hoe het werkt"
+    },
+    "why": {
+      "label": "Waarom Forge bestaat",
+      "title": "Mensen bouwen community’s.\nPlatforms bezitten ze.",
+      "reddit": "In juni 2023 gingen 7.000 subreddits op zwart uit protest tegen één prijsbesluit. Reddit stelde moderators voor de keuze: weer opengaan of vervangen worden.",
+      "bitsocial": "Op Bitsocial staat er geen bedrijf boven de moderators. Een community is van degene die de sleutel heeft.",
+      "more": "Lees waarom we zijn begonnen",
+      "platform": {
+        "title": "Op een platform",
+        "text": "Eén bedrijf heeft de schakelaar in handen. Het kan de moderators vervangen of een community sluiten."
+      },
+      "owners": {
+        "title": "Op Bitsocial",
+        "text": "Elke eigenaar heeft de schakelaar van de eigen community in handen. Daarboven zit geen andere."
+      }
+    },
+    "hosting": {
+      "title": "Wissel van provider.\nHoud je community.",
+      "address": "Op de meeste platforms betekent een forum verhuizen dat iedereen zich opnieuw moet aanmelden. Op Bitsocial heeft je community een eigen adres. Jij hebt de sleutel die bepaalt wie de hosting doet.",
+      "torrent": "Lezers helpen posts te delen, een beetje zoals bij een torrent. Er moet nog wel één computer online blijven. We bouwen Forge RPC zodat je hosting met één klik kunt instellen en je community vanaf je telefoon kunt beheren.",
+      "keysTitle": "Hoe de sleutels werken",
+      "keys": "Je krijgt straks eenmalig een ankersleutel, die je offline bewaart. Forge zal hem niet opslaan. Het netwerk gebruikt die sleutel om je community te herkennen. Met een aparte sleutel, de uitgiftesleutel, kan Forge namens jou gewone updates ondertekenen.",
+      "switch": "Om van provider te wisselen, gebruik je straks je ankersleutel om een nieuwe uitgiftesleutel te autoriseren. Die van Forge werkt dan niet meer. Je kunt straks je instellingen, inhoud, ondertekende moderatielogs en eigendomsgeschiedenis exporteren.",
+      "more": "Lees meer over Forge RPC",
+      "example": {
+        "legend": "Probeer in dit voorbeeld van provider te wisselen",
+        "self": "Je eigen computer",
+        "forgeCaption": "Forge host s/gaming. Jij houdt de sleutel.",
+        "selfCaption": "Jij host s/gaming. Het adres blijft hetzelfde."
+      }
+    },
+    "preview": {
+      "title": "Meld je aan met een e-mailadres.\nIn één stap een eigen community.",
+      "steps": [
+        "Forge gaat de computer draaien die je community online houdt.",
+        "Geen wallet, seed phrase of browserextensie.",
+        "Jij houdt straks de sleutel en kunt altijd vertrekken."
+      ],
+      "alt": "Aanmeldvenster dat vraagt om een e-mailadres, een weergavenaam en een wachtwoord",
+      "caption": "Aanmelden in Seedit, in de previewversie van Forge RPC."
+    },
+    "layers": {
+      "label": "De plek van Forge",
+      "title": "Drie lagen.\nWij draaien er één.",
+      "text": "Apps als Seedit en 5chan zijn open source. Het Bitsocial-netwerk eronder heeft geen eigenaar. Forge is een hostingbedrijf op dat netwerk: we houden community’s online, hosten media en archiveren discussies.",
+      "independent": "Je kunt de apps en het netwerk ook zonder ons gebruiken.",
+      "apps": {
+        "title": "Apps",
+        "text": "Seedit, 5chan en meer. Open source."
+      },
+      "network": {
+        "title": "Bitsocial-netwerk",
+        "text": "Een open protocol. Het is van geen enkel bedrijf."
+      },
+      "forge": "Hosting, media en archieven."
+    },
+    "services": {
+      "title": "Diensten die je nu al kunt gebruiken",
+      "images": {
+        "alt": "Uploadpagina van Forge Images",
+        "text": "Deel gratis een afbeelding, gif of video. Upload vanuit 5chan of rechtstreeks op Forge Images en je krijgt een link die je overal kunt plaatsen. Je hebt geen account nodig.",
+        "detailsTitle": "Privacy, moderatie en bestandslimieten",
+        "details": [
+          "Bestanden verlopen niet. We controleren uploads voordat we ze openbaar maken en verwijderen bestanden die onze regels of de wet overtreden. Elke app kan zijn eigen uploadproviders kiezen.",
+          "Verwijder gevoelige metadata voordat je iets uploadt. Waar mogelijk halen we die uit ondersteunde afbeeldingen en video’s, maar gifs, SWF’s en bestanden die we niet veilig kunnen verwerken blijven ongewijzigd.",
+          "De uploadlimieten gelten voor iedereen. Er zijn geen betaalde abonnementen of kosten per bestand. Donaties en betalingen voor andere diensten van Forge veranderen niets aan je toegang, je limieten of hoe we met je bestanden omgaan."
+        ],
+        "faq": "Bestandsgroottes en FAQ over uploaden",
+        "client": "Voeg uploads toe aan je eigen app",
+        "action": "Upload een bestand"
+      },
+      "boards": {
+        "alt": "Zoekresultaten van 5archive voor ‘session’ op het board /q/",
+        "text": "Vind een oude thread op 5chan via één woord in een reactie. Zoek bijvoorbeeld op <search>‘session’ in /q/</search> om de oorspronkelijke post naast de reactie te zien.",
+        "action": "Zoek in threads"
+      },
+      "communities": {
+        "alt": "Zoekresultaten van Seedit Archive voor ‘pancakes’",
+        "text": "Zoek posts en reacties uit openbare Seedit-community’s op nadat ze uit de feed zijn verdwenen. Probeer <search>‘pancakes’</search> om de discussie ‘Pancakes or waffles?’ te vinden.",
+        "action": "Zoek in posts"
+      }
+    },
+    "company": {
+      "title": "Wie zit er achter Forge?",
+      "forge": "Bitsocial Forge Inc. is een hostingbedrijf, opgericht door Tom Casaburi, een van de <team>kernontwikkelaars van Bitsocial</team>. Ons doel is een community runnen net zo makkelijk te maken als een groepschat beginnen.",
+      "bitsocial": "<bitsocial>Bitsocial</bitsocial> zelf is een open-sourcenetwerk. Het is van geen enkel bedrijf. Iedereen kan een app bouwen, een community hosten of met ons concurreren.",
+      "more": "Meer over het bedrijf"
+    },
+    "paths": {
+      "title": "Wat brengt je hier?",
+      "run": {
+        "title": "Een community runnen",
+        "text": "Hosting waar je altijd weg kunt. In ontwikkeling."
+      },
+      "build": {
+        "title": "Een app bouwen",
+        "text": "Open dezelfde community’s als Seedit en 5chan."
+      },
+      "use": {
+        "title": "De apps gebruiken",
+        "text": "Seedit is een forum. 5chan is een imageboard."
+      },
+      "work": {
+        "title": "Met ons werken",
+        "text": "Lees onze code en schrijf daarna naar Tom."
+      }
+    }
+  },
+  "founder": {
+    "role": "Oprichter en CEO van Bitsocial Forge"
+  },
+  "rpc": {
+    "title": "Wij draaien de computer. <hot>Jij houdt de community.</hot>",
+    "intro": "Forge RPC gaat een Bitsocial-community dag en nacht online houden, zodat je die vanaf je telefoon kunt beheren. Jij hebt de sleutel die bepaalt wie de hosting doet, en je kunt met je community verhuizen.",
+    "scene": {
+      "you": {
+        "title": "Jij",
+        "text": "Je telefoon en je sleutel"
+      },
+      "forge": {
+        "title": "Forge",
+        "text": "Een computer die altijd aanstaat"
+      },
+      "readers": {
+        "title": "Lezers",
+        "text": "Ze geven posts aan elkaar door"
+      }
+    },
+    "host": {
+      "title": "Waarom een community hosting nodig heeft",
+      "torrent": "Op Bitsocial helpen lezers posts te delen, een beetje zoals bij een torrent. Er blijft één taak over: een computer moet online blijven om nieuwe posts te ontvangen, de regels van de community tegen spam toe te passen en elke update te ondertekenen.",
+      "computer": "Dat kan een kleine computer zijn. Een paar kleine community’s passen op een <hardware>Raspberry Pi 4 met 2 GB geheugen</hardware>. Het lastige is hem jarenlang aan en up-to-date te houden. Zolang hij uitstaat, is de community alleen te lezen.",
+      "self": "Je eigen computer",
+      "need": {
+        "label": "Wat je nodig hebt",
+        "self": "Een Raspberry Pi of kleine server die altijd aanstaat",
+        "forge": "Een e-mailadres"
+      },
+      "uptime": {
+        "label": "Wie hem online en up-to-date houdt",
+        "self": "Jij",
+        "forge": "Forge"
+      },
+      "key": {
+        "label": "Wie de ankersleutel heeft",
+        "self": "Jij",
+        "forge": "Jij"
+      },
+      "close": {
+        "label": "Wie de community kan sluiten",
+        "self": "Alleen jij",
+        "forge": "Alleen jij. Als wij stoppen met hosten, kun je verhuizen."
+      }
+    },
+    "keys": {
+      "title": "Twee sleutels, waarvan één offline",
+      "intro": "Hosting betekent meestal dat je de controle uit handen geeft. Forge RPC verdeelt die over twee sleutels, zodat de computer die de hele dag online is nooit de sleutel heeft waar het om gaat.",
+      "anchor": {
+        "title": "Ankersleutel",
+        "text": "Jij bewaart hem offline. Het vaste adres van de community komt eruit voort."
+      },
+      "minter": {
+        "title": "Uitgiftesleutel",
+        "text": "Forge heeft hem, met jouw toestemming. Hij ondertekent gewone updates."
+      },
+      "community": {
+        "title": "Je community",
+        "text": "Lezers controleren of elke update is ondertekend met de uitgiftesleutel die jij hebt gekozen."
+      },
+      "replace": "Om ons te vervangen, autoriseer je met de ankersleutel een andere uitgiftesleutel. Die van ons werkt dan niet meer en het adres dat je lezers kennen blijft hetzelfde. Deze opzet heet <spec>Delegated IPNS</spec>."
+    },
+    "leaving": {
+      "title": "Hoe je straks vertrekt",
+      "steps": [
+        "Exporteer je instellingen, posts, ondertekende moderatielogs en eigendomsgeschiedenis.",
+        "Start een node op je eigen computer of open een account bij een andere provider.",
+        "Importeer de export daar. De nieuwe provider maakt een eigen uitgiftesleutel aan.",
+        "Autoriseer die met je ankersleutel. Lezers volgen hetzelfde adres."
+      ],
+      "note": "Alleen voor de eerste stap heb je ons nodig. Als je regelmatig exporteert, zou je zelfs helemaal zonder onze hulp kunnen vertrekken."
+    },
+    "limits": {
+      "title": "Wat je nog wel kunt verliezen",
+      "anchor": {
+        "title": "De ankersleutel",
+        "text": "Je krijgt hem straks één keer en wij zullen hem niet opslaan. Als je hem kwijtraakt, kun je de community niet naar een andere provider verhuizen."
+      },
+      "posts": {
+        "title": "Posts die je nooit hebt geëxporteerd",
+        "text": "De sleutel beschermt het adres. De posts zitten er niet in. Als een provider verdwijnt, haal je de geschiedenis terug met je laatste export."
+      },
+      "time": {
+        "title": "Tijd tussen twee providers",
+        "text": "Als er geen provider online is, is de community alleen te lezen. Je kunt de community weer op gang brengen zodra er een nieuwe provider klaarstaat."
+      }
+    },
+    "launch": {
+      "title": "Wanneer je het kunt gebruiken",
+      "text": "Forge RPC is nog niet open en de prijzen staan nog niet vast. In een besloten previewversie kun je je al met een e-mailadres en wachtwoord aanmelden in Seedit.",
+      "follow": "Volg de lancering op X"
+    }
+  },
+  "why": {
+    "title": "Wie de rekening betaalt, <hot>heeft de schakelaar in handen</hot>",
+    "intro": "Op de meeste sociale netwerken betaalt één bedrijf om alle lezers te bedienen, en dus heeft dat bedrijf het laatste woord over elke community. Op Bitsocial zit niemand in die positie. Forge bestaat om het makkelijk te maken daar een community te runnen.",
+    "board": {
+      "open": "Open",
+      "closed": "Gesloten",
+      "company": "De schakelaar van het bedrijf",
+      "companyOn": "Eén schakelaar bedient alle vijf community’s. Probeer maar.",
+      "companyOff": "Eén besluit heeft ze alle vijf gesloten.",
+      "owner": "De schakelaar van de eigenaar van {name}",
+      "ownersOn": "Elke eigenaar heeft een schakelaar. Probeer er een.",
+      "ownersOff": "Een eigenaar kan alleen de eigen community sluiten."
+    },
+    "reddit": {
+      "title": "Wat er op Reddit gebeurde",
+      "price": "Reddit kondigt aan geld te gaan vragen voor zijn API, waar apps van derden van afhankelijk zijn.",
+      "dark": "Duizenden subreddits gaan uit protest op privé. Meer dan 7.000 doen er mee.",
+      "warning": "Reddit laat moderators van subreddits die dicht blijven weten dat <source>ze vervangen kunnen worden</source>.",
+      "taken": "Reddit <source>neemt r/malefashionadvice over</source>, een van de grootste subreddits die nog protesteren.",
+      "note": "De moderators hadden die community’s opgebouwd, maar de schakelaar was nooit van hen. Lees <history>de hele geschiedenis</history> op Wikipedia."
+    },
+    "networks": {
+      "title": "Open netwerken hebben ook een schakelaar",
+      "text": "Ook op andere open netwerken betaalt uiteindelijk iemand voor het verkeer van iedereen, en die iemand kan een community uitzetten. De vraag is wat de rekening laat groeien.",
+      "legend": "Oranje geeft aan wie een community kan uitzetten.",
+      "network": "Netwerk",
+      "cost": "Kosten groeien met",
+      "holder": "Wie de schakelaar heeft",
+      "fediverse": {
+        "cost": "De grootte van de instantie",
+        "holder": "De beheerder van de instantie"
+      },
+      "bluesky": {
+        "cost": "Het hele netwerk",
+        "holder": "De AppView"
+      },
+      "nostr": {
+        "cost": "Het verkeer op relays",
+        "holder": "Populaire relays en apps"
+      },
+      "farcaster": {
+        "cost": "Het hele netwerk",
+        "holder": "De validators en apps"
+      },
+      "bitsocial": {
+        "cost": "Eén kleine node per eigenaar",
+        "holder": "Alleen de eigenaar, voor de eigen community"
+      }
+    },
+    "bitsocial": {
+      "title": "Wat Bitsocial verandert",
+      "owners": "Eigenaren betalen voor hun eigen community en niemand betaalt voor het hele netwerk. Moderators <moderation>verwijderen nog steeds spam en bepalen de regels</moderation> in hun community. Er zit geen laag boven hen.",
+      "readers": "Elke community draait op één kleine computer die de eigenaar kiest. Lezers geven posts aan elkaar door, dus een populaire community krijgt meer capaciteit naarmate die groeit. BitTorrent werkt al meer dan twintig jaar zo.",
+      "swarm": "De computer van de eigenaar is oranje. Nieuwe lezers maken ook verbinding met elkaar, niet alleen met die computer."
+    },
+    "forge": {
+      "title": "Wat voorkomt dat Forge de schakelaar in handen krijgt",
+      "text": "Die kleine computer moet nog steeds online blijven, en de meeste mensen hebben geen zin om er een te onderhouden. Dat gaan wij voor ze doen. Een hostingbedrijf zou de volgende poortwachter kunnen worden, dus het ontwerp zelf moet dat uitsluiten.",
+      "key": {
+        "title": "Jij houdt de sleutel",
+        "text": "Een provider werkt met jouw toestemming. Je kunt ons vervangen zonder het te vragen. <keys>Hoe de sleutels werken</keys>"
+      },
+      "self": {
+        "title": "Je kunt zelf hosten",
+        "text": "De software is open source en een paar community’s passen op een Raspberry Pi."
+      },
+      "compete": {
+        "title": "Iedereen kan met ons concurreren",
+        "text": "Bitsocial is een open protocol. Een ander bedrijf kan dezelfde hosting aanbieden en je community kan daarheen verhuizen."
+      },
+      "network": {
+        "title": "Het netwerk heeft ons niet nodig",
+        "text": "Als Forge zou stoppen, zouden de community’s die wij hosten alleen te lezen zijn tot hun eigenaren ze verhuizen. Alle andere community’s zouden gewoon doorgaan."
+      }
+    }
+  },
+  "about": {
+    "title": "Een hostingbedrijf <hot>voor een open netwerk</hot>",
+    "intro": "Bitsocial Forge Inc. draait diensten voor community’s op <bitsocial>Bitsocial</bitsocial>. Het netwerk is niet van ons en je kunt het ook zonder ons gebruiken.",
+    "scene": {
+      "hosts": "Andere providers",
+      "readers": "Lezers"
+    },
+    "founder": {
+      "title": "Wie het bedrijf leidt",
+      "text": "Tom is ook medeoprichter en kernontwikkelaar van Bitsocial, dat sinds begin 2022 in ontwikkeling is. Forge bouwt niet als enige aan het netwerk. <team>Maak kennis met iedereen die eraan werkt</team>."
+    },
+    "services": {
+      "title": "Wat wij draaien",
+      "rpc": "Hosting die een community online houdt terwijl de eigenaar de sleutel houdt.",
+      "images": "Gratis afbeeldingen, gifs en video’s uploaden voor posts op 5chan en overal elders.",
+      "boards": "Zoeken in oude threads en reacties op 5chan.",
+      "communities": "Zoeken in posts en reacties uit openbare Seedit-community’s."
+    },
+    "commitments": {
+      "title": "Waar je ons aan kunt houden",
+      "key": {
+        "title": "Jij houdt de sleutel van je community",
+        "text": "Wij hosten je community met jouw toestemming en je kunt ermee verhuizen. <leaving>Hoe je straks vertrekt</leaving>"
+      },
+      "free": {
+        "title": "Forge Images is gratis",
+        "text": "Er zijn geen betaalde abonnementen of kosten per bestand. Betalen voor een andere dienst van Forge verandert niets aan je uploadlimieten of hoe we met je bestanden omgaan."
+      },
+      "separate": {
+        "title": "Forge en Bitsocial blijven gescheiden",
+        "text": "Bitsocial is open source en van geen enkel bedrijf. Iedereen kan erop voortbouwen, ook onze concurrenten."
+      }
+    },
+    "contact": {
+      "title": "Neem contact op",
+      "email": "Stel een vraag of vertel ons wat jij zou bouwen",
+      "github": "Lees onze openbare code",
+      "x": "Volg ons nieuws"
+    }
+  }
+}
