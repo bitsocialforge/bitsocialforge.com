@@ -1,0 +1,371 @@
+{
+  "meta": {
+    "home": {
+      "title": "Bitsocial Forge — 一键托管谁也关不掉的社交媒体",
+      "description": "用 Forge Images 分享图片和视频，搜索 5chan 与 Seedit 的存档，并了解 Forge RPC 将如何在开放的 Bitsocial 网络上托管社区。"
+    },
+    "rpc": {
+      "title": "Forge RPC — 来去自由的社区托管",
+      "description": "Forge RPC 将让你的 Bitsocial 社区保持在线，而密钥始终在你手里。了解两把密钥如何运作、你将如何离开，以及你仍可能失去什么。"
+    },
+    "why": {
+      "title": "为什么创办 Bitsocial Forge — 谁买单，谁就握着开关",
+      "description": "Reddit 接管了为抗议而关闭的社区。看看在其他开放网络上是谁握着开关，以及 Bitsocial 带来了什么改变。"
+    },
+    "about": {
+      "title": "关于 Bitsocial Forge — 为开放网络服务的托管公司",
+      "description": "谁在经营 Bitsocial Forge Inc.，它运营哪些服务，以及它对你作出哪些承诺。"
+    }
+  },
+  "nav": {
+    "hosting": "托管",
+    "images": "图片",
+    "why": "初衷",
+    "docs": "文档",
+    "about": "关于",
+    "home": "Bitsocial Forge 首页",
+    "main": "主导航",
+    "menu": "菜单",
+    "footer": "页脚"
+  },
+  "language": {
+    "label": "语言",
+    "title": "选择语言",
+    "search": "搜索语言...",
+    "noResults": "没有符合搜索条件的语言。",
+    "close": "关闭"
+  },
+  "footer": {
+    "colophon": "以开放的 <b>Bitsocial</b> 协议锻造 · 没有全网封禁 · 密钥自持，不必托付他人"
+  },
+  "status": {
+    "live": "已上线",
+    "development": "开发中",
+    "preview": "预览版"
+  },
+  "home": {
+    "hero": {
+      "follow": "在 X 上关注我们",
+      "title": "一键托管<hot>谁也关不掉的</hot>社交媒体",
+      "intro": "Bitsocial 是一个开放网络，更换托管方也不会失去你的社区。我们正在为它开发 Forge RPC。目前，我们为 <seedit>Seedit</seedit> 和 <fivechan>5chan</fivechan> 托管媒体文件，并存档讨论内容。",
+      "services": "查看服务",
+      "how": "了解原理"
+    },
+    "why": {
+      "label": "Forge 的初衷",
+      "title": "社区由人建立，\n却归平台所有。",
+      "reddit": "2023 年 6 月，为抗议一项定价决定，7,000 个 Reddit 子版块集体关闭。Reddit 告诉版主：要么重新开放，要么被换掉。",
+      "bitsocial": "在 Bitsocial 上，没有凌驾于版主之上的公司。谁持有社区的密钥，社区就属于谁。",
+      "more": "了解我们为什么开始",
+      "platform": {
+        "title": "在平台上",
+        "text": "开关握在一家公司手里。它可以撤换版主，也可以关闭社区。"
+      },
+      "owners": {
+        "title": "在 Bitsocial 上",
+        "text": "每位所有者都握着自己社区的开关。在他们之上，没有另一个开关。"
+      }
+    },
+    "hosting": {
+      "title": "换了托管方，\n社区还是你的。",
+      "address": "在大多数平台上，论坛搬家就意味着请所有人重新注册。在 Bitsocial 上，你的社区有自己的地址，而由谁来托管，取决于你手里的密钥。",
+      "torrent": "读者会帮忙分享帖子，就像 BT 下载一样。但仍需要一台电脑一直在线。我们正在开发 Forge RPC，让你一键完成托管设置，用手机就能管理社区。",
+      "keysTitle": "密钥如何运作",
+      "keys": "你会收到一把锚定密钥，只发一次，请离线保管。Forge 不会存储它。网络凭这把密钥识别你的社区。另一把叫签发密钥，Forge 用它代你签署日常更新。",
+      "switch": "要更换托管方时，你将用锚定密钥授权一把新的签发密钥，Forge 的密钥随即失效。你将可以导出设置、内容、带签名的管理日志和所有权记录。",
+      "more": "进一步了解 Forge RPC",
+      "example": {
+        "legend": "在这个示例中试试更换托管方",
+        "self": "你的电脑",
+        "forgeCaption": "s/gaming 由 Forge 托管，密钥在你手里。",
+        "selfCaption": "s/gaming 由你自己托管，地址保持不变。"
+      }
+    },
+    "preview": {
+      "title": "用邮箱注册。\n一步拥有自己的社区。",
+      "steps": [
+        "Forge 将负责运行让你的社区保持在线的电脑。",
+        "不需要钱包、助记词或浏览器扩展。",
+        "密钥由你保管，你随时可以离开。"
+      ],
+      "alt": "注册窗口，要求填写邮箱、显示名称和密码",
+      "caption": "在 Seedit 中注册，画面来自 Forge RPC 预览版。"
+    },
+    "layers": {
+      "label": "Forge 的位置",
+      "title": "一共三层，\n我们只负责其中一层。",
+      "text": "Seedit 和 5chan 等应用是开源的。它们底层的 Bitsocial 网络没有所有者。Forge 是这个网络上的一家托管公司：我们让社区保持在线，托管媒体文件，存档讨论内容。",
+      "independent": "没有我们，你照样可以使用这些应用和这个网络。",
+      "apps": {
+        "title": "应用",
+        "text": "Seedit、5chan 等，全部开源。"
+      },
+      "network": {
+        "title": "Bitsocial 网络",
+        "text": "开放协议，不属于任何公司。"
+      },
+      "forge": "托管、媒体和存档。"
+    },
+    "services": {
+      "title": "现在就能用的服务",
+      "images": {
+        "alt": "Forge Images 上传页面",
+        "text": "免费分享图片、GIF 或视频。从 5chan 或直接在 Forge Images 上传，就能得到一个可以贴到任何地方的链接。无需账号。",
+        "detailsTitle": "隐私、审核与文件限制",
+        "details": [
+          "文件不会过期。我们会在公开之前检查上传内容，并删除违反我们规则或法律的文件。每个应用都可以自行选择上传服务商。",
+          "上传前请先清除敏感的元数据。对于支持的图片和视频，我们会尽可能将其去除，但 GIF、SWF 以及我们无法安全处理的文件会保持原样。",
+          "上传限制对所有人一视同仁。没有付费档位，也不按文件收费。捐款或为 Forge 的其他服务付费，都不会改变你的使用权限、限制，也不会改变我们处理你文件的方式。"
+        ],
+        "faq": "文件大小与上传 FAQ",
+        "client": "为你自己的应用添加上传功能",
+        "action": "上传文件"
+      },
+      "boards": {
+        "alt": "5archive 在 /q/ 版搜索“session”的结果",
+        "text": "只凭回复中的一个词，就能找到 5chan 的旧帖。试试<search>在 /q/ 搜索“session”</search>，原帖和回复会一起显示。",
+        "action": "搜索讨论串"
+      },
+      "communities": {
+        "alt": "Seedit Archive 中“pancakes”的搜索结果",
+        "text": "公开 Seedit 社区的帖子和评论，从信息流中消失后依然可以查到。试试搜索<search>“pancakes”</search>，找到“Pancakes or waffles?”这场讨论。",
+        "action": "搜索帖子"
+      }
+    },
+    "company": {
+      "title": "Forge 背后是谁？",
+      "forge": "Bitsocial Forge Inc. 是一家托管公司，由 <team>Bitsocial 核心开发者</team>之一 Tom Casaburi 创立。我们的目标是让运营社区像建一个群聊一样简单。",
+      "bitsocial": "<bitsocial>Bitsocial</bitsocial> 本身是一个开源网络，不属于任何公司。任何人都可以开发应用、托管社区，或者与我们竞争。",
+      "more": "进一步了解公司"
+    },
+    "paths": {
+      "title": "你想做什么？",
+      "run": {
+        "title": "运营社区",
+        "text": "来去自由的托管服务，正在开发中。"
+      },
+      "build": {
+        "title": "开发应用",
+        "text": "让你的应用打开与 Seedit 和 5chan 相同的社区。"
+      },
+      "use": {
+        "title": "使用应用",
+        "text": "Seedit 是论坛，5chan 是贴图讨论版。"
+      },
+      "work": {
+        "title": "与我们共事",
+        "text": "先读读我们的代码，再写信给 Tom。"
+      }
+    }
+  },
+  "founder": {
+    "role": "Bitsocial Forge 创始人兼首席执行官"
+  },
+  "rpc": {
+    "title": "电脑我们来运行，<hot>社区始终归你。</hot>",
+    "intro": "Forge RPC 将让 Bitsocial 社区全天候在线，你用手机就能管理。由谁托管，取决于你手里的密钥，你也可以把社区搬到别处。",
+    "scene": {
+      "you": {
+        "title": "你",
+        "text": "你的手机和密钥"
+      },
+      "forge": {
+        "title": "Forge",
+        "text": "一台始终开机的电脑"
+      },
+      "readers": {
+        "title": "读者",
+        "text": "彼此传递帖子"
+      }
+    },
+    "host": {
+      "title": "社区为什么需要托管",
+      "torrent": "在 Bitsocial 上，读者会互相分享帖子，就像 BT 下载一样。剩下的工作只有一项：必须有一台电脑保持在线，接收新帖子，执行社区的反垃圾规则，并为每次更新签名。",
+      "computer": "一台小电脑就够了。<hardware>一台 2 GB 内存的 Raspberry Pi 4</hardware> 可以运行几个小社区。难的是让它常年开机并保持更新。它关机期间，社区处于只读状态。",
+      "self": "你自己的电脑",
+      "need": {
+        "label": "你需要什么",
+        "self": "一台始终开机的 Raspberry Pi 或小型服务器",
+        "forge": "一个邮箱地址"
+      },
+      "uptime": {
+        "label": "谁负责在线和更新",
+        "self": "你",
+        "forge": "Forge"
+      },
+      "key": {
+        "label": "谁持有锚定密钥",
+        "self": "你",
+        "forge": "你"
+      },
+      "close": {
+        "label": "谁能关闭社区",
+        "self": "只有你",
+        "forge": "只有你。如果我们停止托管，你可以把它搬走。"
+      }
+    },
+    "keys": {
+      "title": "两把密钥，一把离线保管",
+      "intro": "把社区交给别人托管，通常意味着交出控制权。Forge RPC 把控制权拆成两把密钥，这样整天在线的那台电脑永远不会持有真正重要的那一把。",
+      "anchor": {
+        "title": "锚定密钥",
+        "text": "由你离线保管。社区的永久地址就来自这把密钥。"
+      },
+      "minter": {
+        "title": "签发密钥",
+        "text": "经你许可，由 Forge 持有，用来签署日常更新。"
+      },
+      "community": {
+        "title": "你的社区",
+        "text": "读者会核对每次更新是否由你选定的签发密钥签名。"
+      },
+      "replace": "要换掉我们，你只需用锚定密钥授权另一把签发密钥。我们的密钥随即失效，读者熟悉的地址保持不变。这种设计叫做 <spec>Delegated IPNS</spec>。"
+    },
+    "leaving": {
+      "title": "你将如何离开",
+      "steps": [
+        "导出你的设置、帖子、带签名的管理日志和所有权记录。",
+        "在自己的电脑上启动一个节点，或在其他托管方那里开设账号。",
+        "在那里导入你导出的数据。新的托管方会生成自己的签发密钥。",
+        "用你的锚定密钥为它授权。读者关注的地址不变。"
+      ],
+      "note": "只有第一步需要我们参与。如果你定期导出，完全不用我们帮忙也能离开。"
+    },
+    "limits": {
+      "title": "你仍可能失去什么",
+      "anchor": {
+        "title": "锚定密钥",
+        "text": "它只会发给你一次，我们不会存储。一旦丢失，你就无法把社区搬到其他托管方。"
+      },
+      "posts": {
+        "title": "从未导出的帖子",
+        "text": "密钥保护的是地址，里面并不包含帖子。如果托管方消失了，要靠你最近一次导出的数据来恢复历史内容。"
+      },
+      "time": {
+        "title": "更换托管方的空档期",
+        "text": "没有托管方在线时，社区处于只读状态。只要新的托管方准备就绪，你随时可以让它恢复运转。"
+      }
+    },
+    "launch": {
+      "title": "什么时候能用",
+      "text": "Forge RPC 尚未开放，价格也还没有确定。目前的内部预览版已经可以用邮箱和密码在 Seedit 中注册。",
+      "follow": "在 X 上关注上线进展"
+    }
+  },
+  "why": {
+    "title": "谁买单，<hot>谁就握着开关</hot>",
+    "intro": "在大多数社交网络上，为所有读者提供服务的费用由一家公司承担，因此每个社区的最终决定权也在它手里。在 Bitsocial 上，没有谁处在这样的位置。Forge 的存在，就是为了让在那里运营社区变得简单。",
+    "board": {
+      "open": "开放",
+      "closed": "已关闭",
+      "company": "公司的开关",
+      "companyOn": "一个开关控制着全部五个社区。试试看。",
+      "companyOff": "一个决定，五个社区全部关闭。",
+      "owner": "{name} 所有者的开关",
+      "ownersOn": "每位所有者都有一个开关。随便试一个。",
+      "ownersOff": "所有者只能关闭自己的社区。"
+    },
+    "reddit": {
+      "title": "Reddit 上发生了什么",
+      "price": "Reddit 宣布将开始对其 API 收费，而第三方应用正依赖这个 API。",
+      "dark": "数千个子版块转为私密以示抗议，参与的超过 7,000 个。",
+      "warning": "Reddit 告诉坚持关闭的版主：<source>他们可以被换掉</source>。",
+      "taken": "Reddit <source>接管了 r/malefashionadvice</source>，它是当时仍在抗议的最大子版块之一。",
+      "note": "社区是版主们建立起来的，但开关从来都不属于他们。可在 Wikipedia 上阅读<history>事件全过程</history>。"
+    },
+    "networks": {
+      "title": "开放网络也有开关",
+      "text": "在其他开放网络上，最终还是得有人为所有人的流量买单，而这个人就能关掉一个社区。真正该问的是：什么会让这笔账单变大？",
+      "legend": "橙色表示能关掉社区的一方。",
+      "network": "网络",
+      "cost": "成本随什么增长",
+      "holder": "开关在谁手里",
+      "fediverse": {
+        "cost": "实例规模",
+        "holder": "实例管理员"
+      },
+      "bluesky": {
+        "cost": "整个网络",
+        "holder": "AppView"
+      },
+      "nostr": {
+        "cost": "中继流量",
+        "holder": "热门中继和应用"
+      },
+      "farcaster": {
+        "cost": "整个网络",
+        "holder": "验证者集合和应用"
+      },
+      "bitsocial": {
+        "cost": "每位所有者一个小节点",
+        "holder": "只有所有者，且仅限自己的社区"
+      }
+    },
+    "bitsocial": {
+      "title": "Bitsocial 改变了什么",
+      "owners": "所有者只为自己的社区付费，没有人需要为整个网络买单。版主仍然在自己的社区里<moderation>清除垃圾信息、制定规则</moderation>。在他们之上，再没有更高一层。",
+      "readers": "每个社区都运行在所有者自己选择的一台小电脑上。读者彼此传递帖子，因此热门社区越壮大，承载能力就越强。BitTorrent 这样运作已经二十多年了。",
+      "swarm": "橙色的是所有者的电脑。新读者不仅会连接到它，也会彼此相连。"
+    },
+    "forge": {
+      "title": "是什么防止 Forge 握住开关",
+      "text": "那台小电脑仍然必须保持在线，而大多数人并不想照看它。我们会代劳。但托管公司有可能成为下一个守门人，所以必须从设计上排除这种可能。",
+      "key": {
+        "title": "密钥在你手里",
+        "text": "托管方凭你的许可工作。你不必征求我们同意，就能换掉我们。<keys>密钥如何运作</keys>"
+      },
+      "self": {
+        "title": "你可以自己托管",
+        "text": "软件是开源的，一台 Raspberry Pi 就能运行几个社区。"
+      },
+      "compete": {
+        "title": "任何人都可以与我们竞争",
+        "text": "Bitsocial 是开放协议。其他公司可以提供同样的托管服务，你的社区也可以搬过去。"
+      },
+      "network": {
+        "title": "这个网络不依赖我们",
+        "text": "如果 Forge 关门，由我们托管的社区会处于只读状态，直到所有者把它们搬走。其他所有社区照常运转。"
+      }
+    }
+  },
+  "about": {
+    "title": "一家<hot>为开放网络服务</hot>的托管公司",
+    "intro": "Bitsocial Forge Inc. 为 <bitsocial>Bitsocial</bitsocial> 上的社区运营各项服务。这个网络不归我们所有，没有我们你也能使用。",
+    "scene": {
+      "hosts": "其他托管方",
+      "readers": "读者"
+    },
+    "founder": {
+      "title": "谁在经营",
+      "text": "Tom 也是 Bitsocial 的联合创始人和核心开发者，该项目自 2022 年初开发至今。参与建设这个网络的不只有 Forge。<team>认识每一位参与者</team>。"
+    },
+    "services": {
+      "title": "我们运营什么",
+      "rpc": "让社区保持在线、密钥仍归所有者的托管服务。",
+      "images": "免费上传图片、GIF 和视频，可用于 5chan 及其他任何地方的帖子。",
+      "boards": "搜索 5chan 的旧帖和回复。",
+      "communities": "搜索公开 Seedit 社区的帖子和评论。"
+    },
+    "commitments": {
+      "title": "我们对你的承诺",
+      "key": {
+        "title": "社区的密钥由你保管",
+        "text": "我们经你许可来托管社区，你也可以把它搬到别处。<leaving>你将如何离开</leaving>"
+      },
+      "free": {
+        "title": "Forge Images 免费",
+        "text": "没有付费档位，也不按文件收费。为 Forge 的其他服务付费，不会改变你的上传限制，也不会改变我们处理你文件的方式。"
+      },
+      "separate": {
+        "title": "Forge 与 Bitsocial 始终各自独立",
+        "text": "Bitsocial 是开源的，不属于任何公司。任何人都可以在它之上开发，包括我们的竞争对手。"
+      }
+    },
+    "contact": {
+      "title": "联系我们",
+      "email": "向我们提问，或说说你想打造什么",
+      "github": "阅读我们公开的代码",
+      "x": "关注我们的最新动态"
+    }
+  }
+}

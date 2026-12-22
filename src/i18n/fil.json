@@ -1,0 +1,371 @@
+{
+  "meta": {
+    "home": {
+      "title": "Bitsocial Forge — One-click hosting para sa social media na walang makakapagpasara",
+      "description": "Mag-share ng media sa Forge Images, maghanap sa mga archive ng 5chan at Seedit, at alamin kung paano magho-host ang Forge RPC ng mga komunidad sa bukas na Bitsocial."
+    },
+    "rpc": {
+      "title": "Forge RPC — Hosting ng komunidad na puwede mong iwan",
+      "description": "Pananatilihing online ng Forge RPC ang komunidad mo sa Bitsocial habang hawak mo ang susi. Alamin kung paano gumagana ang dalawang susi at ano ang puwede pa ring mawala."
+    },
+    "why": {
+      "title": "Bakit may Bitsocial Forge — Kung sino ang nagbabayad, siya ang may hawak ng switch",
+      "description": "Kinuha ng Reddit ang mga komunidad na nagsara bilang protesta. Alamin kung sino ang may hawak ng switch sa ibang bukas na network at kung ano ang binabago ng Bitsocial."
+    },
+    "about": {
+      "title": "Tungkol sa Bitsocial Forge — Kumpanya ng hosting para sa bukas na network",
+      "description": "Kung sino ang nagpapatakbo ng Bitsocial Forge Inc., anong mga serbisyo ang hawak nito, at ano ang mga pangako nito sa iyo."
+    }
+  },
+  "nav": {
+    "hosting": "Hosting",
+    "images": "Larawan",
+    "why": "Bakit",
+    "docs": "Docs",
+    "about": "Kumpanya",
+    "home": "Home ng Bitsocial Forge",
+    "main": "Pangunahing menu",
+    "menu": "Menu",
+    "footer": "Ibaba ng page"
+  },
+  "language": {
+    "label": "Wika",
+    "title": "Pumili ng wika",
+    "search": "Maghanap ng mga wika...",
+    "noResults": "Walang mga wikang tumutugma sa iyong paghahanap.",
+    "close": "Isara"
+  },
+  "footer": {
+    "colophon": "Pinanday sa bukas na <b>Bitsocial</b> protocol · walang global ban · sariling susi, hindi ipinagkatiwala sa iba"
+  },
+  "status": {
+    "live": "Magagamit na",
+    "development": "Ginagawa pa",
+    "preview": "Preview build"
+  },
+  "home": {
+    "hero": {
+      "follow": "I-follow kami sa X",
+      "title": "One-click hosting para sa social media na <hot>walang makakapagpasara</hot>",
+      "intro": "Binubuo namin ang Forge RPC para sa Bitsocial, isang bukas na network kung saan puwede kang magpalit ng host nang hindi nawawala ang komunidad mo. Sa ngayon, nagho-host kami ng media at nag-a-archive ng mga usapan para sa <seedit>Seedit</seedit> at <fivechan>5chan</fivechan>.",
+      "services": "Tingnan ang mga serbisyo",
+      "how": "Paano ito gumagana"
+    },
+    "why": {
+      "label": "Bakit may Forge",
+      "title": "Tao ang bumubuo ng komunidad.\nPlatform ang nagmamay-ari.",
+      "reddit": "Noong Hunyo 2023, sabay-sabay na nagsara ang 7,000 subreddit para iprotesta ang isang desisyon sa presyo. Sinabihan ng Reddit ang mga moderator na magbukas ulit, kung hindi ay papalitan sila.",
+      "bitsocial": "Sa Bitsocial, walang kumpanyang nasa itaas ng mga moderator. Ang komunidad ay pag-aari ng kung sino ang may hawak ng susi nito.",
+      "more": "Basahin kung bakit kami nagsimula",
+      "platform": {
+        "title": "Sa isang platform",
+        "text": "Isang kumpanya ang may hawak ng switch. Puwede nitong palitan ang mga moderator o isara ang isang komunidad."
+      },
+      "owners": {
+        "title": "Sa Bitsocial",
+        "text": "Bawat may-ari ang may hawak ng switch ng sarili niyang komunidad. Wala nang iba pang switch sa itaas nila."
+      }
+    },
+    "hosting": {
+      "title": "Magpalit ng host.\nSa iyo pa rin ang komunidad mo.",
+      "address": "Sa karamihan ng platform, kapag inilipat mo ang isang forum, kailangan mong hilingin sa lahat na mag-sign up ulit. Sa Bitsocial, may sariling address ang komunidad mo. Hawak mo ang susi na nagpapasya kung sino ang magho-host nito.",
+      "torrent": "Tumutulong ang mga mambabasa sa pag-share ng mga post, parang sa torrent. Pero kailangan pa rin ng isang computer na laging online. Binubuo namin ang Forge RPC para makapag-set up ka ng hosting sa isang click at mapatakbo mo ang komunidad mo mula sa telepono.",
+      "keysTitle": "Paano gumagana ang mga susi",
+      "keys": "Isang beses mo lang matatanggap ang anchor key, na itatago mo nang offline. Hindi ito iimbakin ng Forge. Ginagamit ng network ang susing iyon para makilala ang komunidad mo. May hiwalay na susi, ang minter key, na nagbibigay-daan sa Forge na pirmahan ang mga karaniwang update para sa iyo.",
+      "switch": "Para magpalit ng host, gagamitin mo ang anchor key mo para pahintulutan ang isang bagong minter key. Hindi na gagana ang susi ng Forge. Mae-export mo ang iyong mga setting, content, pirmadong moderation log, at kasaysayan ng pagmamay-ari.",
+      "more": "Magbasa pa tungkol sa Forge RPC",
+      "example": {
+        "legend": "Subukang magpalit ng host sa halimbawang ito",
+        "self": "Sarili mong computer",
+        "forgeCaption": "Forge ang nagho-host ng s/gaming. Nasa iyo ang susi.",
+        "selfCaption": "Ikaw ang nagho-host ng s/gaming. Pareho pa rin ang address."
+      }
+    },
+    "preview": {
+      "title": "Mag-sign up gamit ang email.\nMagkaroon ng komunidad sa isang hakbang.",
+      "steps": [
+        "Forge ang magpapatakbo ng computer na magpapanatiling online sa komunidad mo.",
+        "Walang wallet, seed phrase, o browser extension.",
+        "Nasa iyo ang susi at puwede kang umalis anumang oras."
+      ],
+      "alt": "Sign-up dialog na humihingi ng email, display name, at password",
+      "caption": "Pag-sign up sa Seedit, mula sa preview build ng Forge RPC."
+    },
+    "layers": {
+      "label": "Nasaan ang Forge dito",
+      "title": "Tatlong layer.\nIsa lang ang pinapatakbo namin.",
+      "text": "Open source ang mga app gaya ng Seedit at 5chan. Walang may-ari ang Bitsocial network na nasa ilalim nila. Ang Forge ay isang kumpanya ng hosting sa network na iyon: pinananatili naming online ang mga komunidad, nagho-host kami ng media, at nag-a-archive ng mga usapan.",
+      "independent": "Magagamit mo ang mga app at ang network kahit wala kami.",
+      "apps": {
+        "title": "Mga app",
+        "text": "Seedit, 5chan, at iba pa. Open source."
+      },
+      "network": {
+        "title": "Ang Bitsocial network",
+        "text": "Isang bukas na protocol. Walang kumpanyang nagmamay-ari nito."
+      },
+      "forge": "Hosting, media, at mga archive."
+    },
+    "services": {
+      "title": "Mga serbisyong magagamit mo na ngayon",
+      "images": {
+        "alt": "Upload page ng Forge Images",
+        "text": "Mag-share ng larawan, GIF, o video nang libre. Mag-upload mula sa 5chan o direkta sa Forge Images at kumuha ng link na puwede mong i-post kahit saan. Hindi kailangan ng account.",
+        "detailsTitle": "Privacy, moderation, at mga limitasyon sa file",
+        "details": [
+          "Hindi nag-e-expire ang mga file. Sinusuri namin ang mga upload bago gawing pampubliko at inaalis ang mga file na lumalabag sa mga patakaran namin o sa batas. Bawat app ay puwedeng pumili ng sarili nitong upload provider.",
+          "Alisin ang sensitibong metadata bago mag-upload. Tinatanggal namin ito sa mga suportadong larawan at video kung posible, pero hindi nagagalaw ang mga GIF, SWF, at file na hindi namin kayang iproseso nang ligtas.",
+          "Pareho para sa lahat ang mga limitasyon sa upload. Walang tier na may bayad at walang singil sa bawat file. Hindi nababago ng mga donasyon at bayad para sa ibang serbisyo ng Forge ang access mo, ang mga limitasyon mo, o ang paghawak namin sa mga file mo."
+        ],
+        "faq": "Laki ng file at FAQ sa pag-upload",
+        "client": "Magdagdag ng upload sa sarili mong app",
+        "action": "Mag-upload ng file"
+      },
+      "boards": {
+        "alt": "Mga resulta ng paghahanap sa “session” sa /q/ board ng 5archive",
+        "text": "Hanapin ang isang lumang thread sa 5chan gamit lang ang isang salita sa isang reply. Subukang hanapin ang <search>“session” sa /q/</search> para makita ang orihinal na post kasama ng reply.",
+        "action": "Maghanap ng thread"
+      },
+      "communities": {
+        "alt": "Mga resulta ng paghahanap sa “pancakes” sa Seedit Archive",
+        "text": "Hanapin ang mga post at komento mula sa mga pampublikong komunidad ng Seedit kahit wala na sila sa feed. Subukan ang <search>“pancakes”</search> para mahanap ang usapang “Pancakes or waffles?”.",
+        "action": "Maghanap ng post"
+      }
+    },
+    "company": {
+      "title": "Sino ang nasa likod ng Forge?",
+      "forge": "Ang Bitsocial Forge Inc. ay isang kumpanya ng hosting na itinatag ni Tom Casaburi, isa sa mga <team>core developer ng Bitsocial</team>. Layunin naming gawing kasindali ng pagsisimula ng group chat ang pagpapatakbo ng komunidad.",
+      "bitsocial": "Ang <bitsocial>Bitsocial</bitsocial> mismo ay isang open-source na network. Walang kumpanyang nagmamay-ari nito. Kahit sino ay puwedeng gumawa ng app, mag-host ng komunidad, o makipagkumpitensya sa amin.",
+      "more": "Higit pa tungkol sa kumpanya"
+    },
+    "paths": {
+      "title": "Ano ang gusto mong gawin?",
+      "run": {
+        "title": "Magpatakbo ng komunidad",
+        "text": "Hosting na puwede mong iwan. Ginagawa pa."
+      },
+      "build": {
+        "title": "Gumawa ng app",
+        "text": "Buksan ang mismong mga komunidad na nasa Seedit at 5chan."
+      },
+      "use": {
+        "title": "Gamitin ang mga app",
+        "text": "Forum ang Seedit. Imageboard ang 5chan."
+      },
+      "work": {
+        "title": "Makipagtrabaho sa amin",
+        "text": "Basahin ang code namin, tapos sumulat kay Tom."
+      }
+    }
+  },
+  "founder": {
+    "role": "Founder at CEO ng Bitsocial Forge"
+  },
+  "rpc": {
+    "title": "Kami ang nagpapatakbo ng computer. <hot>Sa iyo pa rin ang komunidad.</hot>",
+    "intro": "Pananatilihing online ng Forge RPC ang isang komunidad sa Bitsocial buong araw at gabi, para mapatakbo mo ito mula sa telepono. Hawak mo ang susi na nagpapasya kung sino ang magho-host nito, at puwede mo itong ilipat sa iba.",
+    "scene": {
+      "you": {
+        "title": "Ikaw",
+        "text": "Ang telepono at susi mo"
+      },
+      "forge": {
+        "title": "Forge",
+        "text": "Isang computer na laging bukas"
+      },
+      "readers": {
+        "title": "Mga mambabasa",
+        "text": "Ipinapasa nila ang mga post sa isa’t isa"
+      }
+    },
+    "host": {
+      "title": "Bakit kailangan ng host ang isang komunidad",
+      "torrent": "Sa Bitsocial, nagtutulungan ang mga mambabasa sa pag-share ng mga post, parang sa torrent. Isang trabaho na lang ang natitira: kailangang may computer na laging online para tumanggap ng mga bagong post, magpatupad ng mga patakaran ng komunidad laban sa spam, at pumirma sa bawat update.",
+      "computer": "Puwedeng maliit na computer lang ito. Kasya ang ilang maliliit na komunidad sa isang <hardware>Raspberry Pi 4 na may 2 GB na memory</hardware>. Ang mahirap ay panatilihin itong bukas at updated nang ilang taon. Habang nakapatay ito, read-only ang komunidad.",
+      "self": "Sarili mong computer",
+      "need": {
+        "label": "Ang kailangan mo",
+        "self": "Raspberry Pi o maliit na server na laging bukas",
+        "forge": "Isang email address"
+      },
+      "uptime": {
+        "label": "Uptime at mga update",
+        "self": "Ikaw",
+        "forge": "Forge"
+      },
+      "key": {
+        "label": "May hawak ng anchor key",
+        "self": "Ikaw",
+        "forge": "Ikaw"
+      },
+      "close": {
+        "label": "Makakapagsara ng komunidad",
+        "self": "Ikaw lang",
+        "forge": "Ikaw lang. Kung itigil namin ang pagho-host, puwede mo itong ilipat."
+      }
+    },
+    "keys": {
+      "title": "Dalawang susi, offline ang isa",
+      "intro": "Kadalasan, ang pagpapa-host ay nangangahulugang pagbibigay ng kontrol sa iba. Hinahati iyon ng Forge RPC sa dalawang susi, kaya hindi kailanman nasa computer na buong araw na online ang susing pinakamahalaga.",
+      "anchor": {
+        "title": "Anchor key",
+        "text": "Itinatago mo ito nang offline. Dito nagmumula ang permanenteng address ng komunidad."
+      },
+      "minter": {
+        "title": "Minter key",
+        "text": "Hawak ito ng Forge, nang may pahintulot mo. Ito ang pumipirma sa mga karaniwang update."
+      },
+      "community": {
+        "title": "Ang komunidad mo",
+        "text": "Tinitiyak ng mga mambabasa na bawat update ay pinirmahan gamit ang minter key na pinili mo."
+      },
+      "replace": "Para palitan kami, gamitin mo ang anchor key para pahintulutan ang ibang minter key. Hindi na gagana ang sa amin, at mananatiling pareho ang address na alam ng mga mambabasa mo. <spec>Delegated IPNS</spec> ang tawag sa disenyong ito."
+    },
+    "leaving": {
+      "title": "Paano ka aalis",
+      "steps": [
+        "I-export ang iyong mga setting, post, pirmadong moderation log, at kasaysayan ng pagmamay-ari.",
+        "Magsimula ng node sa sarili mong computer, o magbukas ng account sa ibang host.",
+        "I-import doon ang na-export mo. Gagawa ang bagong host ng sarili nitong minter key.",
+        "Gamitin ang anchor key mo para pahintulutan ito. Pareho pa rin ang address na sinusundan ng mga mambabasa."
+      ],
+      "note": "Ang unang hakbang lang ang may kinalaman sa amin. Kung regular kang mag-e-export, puwede kang umalis nang walang anumang tulong namin."
+    },
+    "limits": {
+      "title": "Ano ang puwede pa ring mawala sa iyo",
+      "anchor": {
+        "title": "Ang anchor key",
+        "text": "Isang beses mo lang ito matatanggap at hindi namin ito iimbakin. Kapag nawala mo ito, hindi mo na maililipat ang komunidad sa ibang host."
+      },
+      "posts": {
+        "title": "Mga post na hindi mo na-export",
+        "text": "Pinoprotektahan ng susi ang address. Wala rito ang mga post. Kung maglaho ang isang host, ang pinakahuling export mo ang magbabalik ng kasaysayan."
+      },
+      "time": {
+        "title": "Ang pagitan ng paglipat ng host",
+        "text": "Kapag walang host na online, read-only ang komunidad. Puwede mo itong buhayin ulit kapag handa na ang bagong host."
+      }
+    },
+    "launch": {
+      "title": "Kailan mo ito magagamit",
+      "text": "Hindi pa bukas ang Forge RPC at wala pang itinakdang presyo. Gumagana na sa isang pribadong preview build ang pag-sign up sa Seedit gamit ang email at password.",
+      "follow": "Subaybayan ang paglulunsad sa X"
+    }
+  },
+  "why": {
+    "title": "Kung sino ang nagbabayad, <hot>siya ang may hawak ng switch</hot>",
+    "intro": "Sa karamihan ng social network, isang kumpanya ang nagbabayad para mapagsilbihan ang bawat mambabasa, kaya ito ang may huling salita sa bawat komunidad. Sa Bitsocial, walang nasa ganoong posisyon. Narito ang Forge para gawing madali ang pagpapatakbo ng komunidad doon.",
+    "board": {
+      "open": "Bukas",
+      "closed": "Sarado",
+      "company": "Ang switch ng kumpanya",
+      "companyOn": "Isang switch ang kumokontrol sa lahat ng limang komunidad. Subukan mo.",
+      "companyOff": "Isang desisyon ang nagsara sa lahat ng lima.",
+      "owner": "Ang switch ng may-ari ng {name}",
+      "ownersOn": "May switch ang bawat may-ari. Subukan ang isa.",
+      "ownersOff": "Sariling komunidad lang ang puwedeng isara ng may-ari."
+    },
+    "reddit": {
+      "title": "Ang nangyari sa Reddit",
+      "price": "Inanunsyo ng Reddit na maniningil na ito para sa API nito, kung saan umaasa ang mga third-party app.",
+      "dark": "Libo-libong subreddit ang naging pribado bilang protesta. Mahigit 7,000 ang sumali.",
+      "warning": "Sinabi ng Reddit sa mga moderator na pinananatiling sarado ang komunidad nila na <source>puwede silang palitan</source>.",
+      "taken": "<source>Kinuha ng Reddit ang r/malefashionadvice</source>, isa sa pinakamalalaking subreddit na nagpoprotesta pa rin.",
+      "note": "Ang mga moderator ang bumuo ng mga komunidad na iyon, pero hindi kailanman naging kanila ang switch. Basahin ang <history>buong kasaysayan</history> sa Wikipedia."
+    },
+    "networks": {
+      "title": "May switch din ang mga bukas na network",
+      "text": "Sa ibang bukas na network, sa huli ay may nagbabayad pa rin para sa traffic ng lahat, at siya ang puwedeng mag-off ng isang komunidad. Ang dapat itanong ay kung ano ang nagpapalaki sa bayarin.",
+      "legend": "Kulay kahel ang mga puwedeng mag-off ng isang komunidad.",
+      "network": "Network",
+      "cost": "Nagpapalaki sa gastos",
+      "holder": "May hawak ng switch",
+      "fediverse": {
+        "cost": "Laki ng instance",
+        "holder": "Ang admin ng instance"
+      },
+      "bluesky": {
+        "cost": "Buong network",
+        "holder": "Ang AppView"
+      },
+      "nostr": {
+        "cost": "Traffic ng relay",
+        "holder": "Mga sikat na relay at app"
+      },
+      "farcaster": {
+        "cost": "Buong network",
+        "holder": "Mga validator at app"
+      },
+      "bitsocial": {
+        "cost": "Isang maliit na node bawat may-ari",
+        "holder": "Ang may-ari lang, para sa sarili niyang komunidad"
+      }
+    },
+    "bitsocial": {
+      "title": "Ano ang binabago ng Bitsocial",
+      "owners": "Binabayaran ng mga may-ari ang sarili nilang komunidad at walang nagbabayad para sa buong network. Ang mga moderator pa rin ang <moderation>nag-aalis ng spam at nagtatakda ng mga patakaran</moderation> sa komunidad nila. Wala nang antas sa itaas nila.",
+      "readers": "Tumatakbo ang bawat komunidad sa isang maliit na computer na pinili ng may-ari nito. Ipinapasa ng mga mambabasa ang mga post sa isa’t isa, kaya lumalaki ang kapasidad ng isang sikat na komunidad habang lumalago ito. Mahigit dalawampung taon nang ganito gumagana ang BitTorrent.",
+      "swarm": "Kulay kahel ang computer ng may-ari. Kumokonekta ang mga bagong mambabasa sa isa’t isa, hindi lang dito."
+    },
+    "forge": {
+      "title": "Ano ang pumipigil sa Forge na humawak ng switch",
+      "text": "Kailangan pa ring manatiling online ang maliit na computer na iyon, at karamihan ng tao ay ayaw mag-alaga nito. Kami ang gagawa niyon para sa kanila. Puwedeng maging susunod na gatekeeper ang isang kumpanya ng hosting, kaya kailangang isara ng disenyo ang posibilidad na iyon.",
+      "key": {
+        "title": "Nasa iyo ang susi",
+        "text": "Gumagana ang host nang may pahintulot mo. Puwede mo kaming palitan nang hindi nagpapaalam. <keys>Paano gumagana ang mga susi</keys>"
+      },
+      "self": {
+        "title": "Puwedeng ikaw mismo ang mag-host",
+        "text": "Open source ang software at kasya ang ilang komunidad sa isang Raspberry Pi."
+      },
+      "compete": {
+        "title": "Kahit sino ay puwedeng makipag\u00ADkumpitensya sa amin",
+        "text": "Bukas na protocol ang Bitsocial. Puwedeng mag-alok ang ibang kumpanya ng kaparehong hosting at puwedeng lumipat doon ang komunidad mo."
+      },
+      "network": {
+        "title": "Hindi kami kailangan ng network",
+        "text": "Kung magsara ang Forge, magiging read-only ang mga komunidad na hino-host namin hanggang ilipat sila ng mga may-ari. Tuloy lang ang lahat ng iba pang komunidad."
+      }
+    }
+  },
+  "about": {
+    "title": "Kumpanya ng hosting <hot>para sa bukas na network</hot>",
+    "intro": "Nagpapatakbo ang Bitsocial Forge Inc. ng mga serbisyo para sa mga komunidad sa <bitsocial>Bitsocial</bitsocial>. Hindi namin pag-aari ang network, at magagamit mo ito kahit wala kami.",
+    "scene": {
+      "hosts": "Ibang mga host",
+      "readers": "Mga mambabasa"
+    },
+    "founder": {
+      "title": "Sino ang nagpapatakbo nito",
+      "text": "Si Tom ay co-founder at core developer din ng Bitsocial, na binubuo na mula pa noong unang bahagi ng 2022. Hindi lang Forge ang bumubuo sa network. <team>Kilalanin ang lahat ng gumagawa nito</team>."
+    },
+    "services": {
+      "title": "Ang mga pinapatakbo namin",
+      "rpc": "Hosting na nagpapanatiling online sa komunidad habang nasa may-ari ang susi.",
+      "images": "Libreng pag-upload ng larawan, GIF, at video para sa mga post sa 5chan at kahit saan pa.",
+      "boards": "Paghahanap sa mga lumang thread at reply sa 5chan.",
+      "communities": "Paghahanap sa mga post at komento mula sa mga pampublikong komunidad ng Seedit."
+    },
+    "commitments": {
+      "title": "Ang mga pangako namin sa iyo",
+      "key": {
+        "title": "Nasa iyo ang susi ng komunidad mo",
+        "text": "Hino-host namin ito nang may pahintulot mo, at puwede mo itong ilipat sa iba. <leaving>Paano ka aalis</leaving>"
+      },
+      "free": {
+        "title": "Libre ang Forge Images",
+        "text": "Walang tier na may bayad at walang singil sa bawat file. Hindi mababago ng pagbabayad para sa ibang serbisyo ng Forge ang mga limitasyon mo sa upload o ang paghawak namin sa mga file mo."
+      },
+      "separate": {
+        "title": "Mananatiling magkahiwalay ang Forge at Bitsocial",
+        "text": "Open source ang Bitsocial at walang kumpanyang nagmamay-ari nito. Kahit sino ay puwedeng bumuo gamit ito, kasama ang mga kakumpitensya namin."
+      }
+    },
+    "contact": {
+      "title": "Makipag-ugnayan",
+      "email": "Magtanong o ikuwento kung ano ang gusto mong buuin",
+      "github": "Basahin ang pampubliko naming code",
+      "x": "Subaybayan ang mga balita namin"
+    }
+  }
+}
