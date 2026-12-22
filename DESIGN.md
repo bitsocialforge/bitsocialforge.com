@@ -40,8 +40,9 @@ Heat metaphor governs intensity: hotter = brighter = more important
 - Language panel: the bitsocial.net selector in ember colors.
 - Heat-rule dividers: horizontal 1px gradient (dark red → ember → white-hot
   center), like heated steel.
-- Rising ember particles: fixed-position CSS-only animation, subtle, disabled
-  under `prefers-reduced-motion`.
+- Rising ember particles: fixed-position CSS-only animation, subtle, stops after
+  about 30 seconds, disabled under `prefers-reduced-motion` and without hardware
+  acceleration.
 - Scanline overlay + furnace glow at viewport bottom: atmosphere, kept faint.
 - Terminal window with prompt lines and blinking block cursor.
 - Timeline markers: hollow circles echoing the logo nodes; the active phase is

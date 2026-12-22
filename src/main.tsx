@@ -1,6 +1,16 @@
 import { inject } from "@vercel/analytics";
 import "./lib/dev-tools";
 
+// Without a graphics card, the processor draws every animated frame. The browser refuses this
+// context when it would be slow, for example with hardware acceleration turned off.
+function hasFastGraphics(): boolean {
+  const context = document
+    .createElement("canvas")
+    .getContext("webgl", { failIfMajorPerformanceCaveat: true });
+  context?.getExtension("WEBGL_lose_context")?.loseContext();
+  return context !== null;
+}
+
 // Treat limited resources and data saving as hints to skip decorative effects.
 // Keep the static page if scripts are blocked or the browser reports no CPU count.
 const device: Navigator & { deviceMemory?: number; connection?: { saveData?: boolean } } =
@@ -8,7 +18,8 @@ const device: Navigator & { deviceMemory?: number; connection?: { saveData?: boo
 if (
   device.hardwareConcurrency > 2 &&
   (device.deviceMemory === undefined || device.deviceMemory > 2) &&
-  !device.connection?.saveData
+  !device.connection?.saveData &&
+  hasFastGraphics()
 ) {
   document.documentElement.classList.add("effects");
 }

@@ -6,6 +6,7 @@ import { directionOf, languages, sendToPreferredLanguage } from "../src/i18n/lan
 const files = ["index.html", "rpc.html", "why.html", "about.html"];
 const codes = languages.map(({ code }) => code);
 const built = new Map<string, string>();
+let styles = "";
 
 function page(file: string): string {
   const html = built.get(file);
@@ -36,6 +37,7 @@ before(async () => {
   const result = await build({ build: { write: false }, logLevel: "silent" });
   assert.ok("output" in result);
   for (const file of result.output) {
+    if (file.type === "asset" && file.fileName.endsWith(".css")) styles += String(file.source);
     if (file.type === "asset" && /\.(html|xml)$/.test(file.fileName)) {
       built.set(file.fileName, String(file.source));
     }
@@ -110,6 +112,11 @@ for (const code of codes) {
 
 test("the home page keeps the section that the Bitsocial docs link to", () => {
   assert.ok(page("index.html").includes('id="forge-rpc"'));
+});
+
+test("no animation runs forever, so an open tab does not keep the processor busy", () => {
+  assert.match(styles, /@keyframes rise/);
+  assert.doesNotMatch(styles, /\binfinite\b/);
 });
 
 test("the sitemap lists every page once", () => {

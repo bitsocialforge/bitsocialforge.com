@@ -116,11 +116,13 @@ a:hover { color: var(--ember-hot); }
     transparent 1px 3px
   );
 }
-.effects .scanlines, .og-capture .scanlines { mix-blend-mode: screen; }
+/* Blending redraws the whole screen for every ember frame, so only the still capture does it. */
+.og-capture .scanlines { mix-blend-mode: screen; }
 
+/* Starts below the topbar, whose blur is costly to redraw. */
 .embers {
   position: fixed;
-  inset: 0;
+  inset: 5.5rem 0 0;
   pointer-events: none;
   z-index: 1;
   overflow: hidden;
@@ -146,7 +148,8 @@ a:hover { color: var(--ember-hot); }
 
 @media (prefers-reduced-motion: no-preference) and (update: fast) {
   html.effects { scroll-behavior: smooth; }
-  .effects .embers span { animation: rise var(--dur) linear var(--delay) infinite; }
+  /* Two rises each, about 30 seconds. An open tab must not keep drawing. */
+  .effects .embers span { animation: rise var(--dur) linear var(--delay) 2; }
 }
 
 /* ---- layout ------------------------------------------------------- */
