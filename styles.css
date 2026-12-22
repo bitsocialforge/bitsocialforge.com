@@ -514,7 +514,7 @@ a:hover { color: var(--ember-hot); }
 .language-panel[open] { display: flex; flex-direction: column; gap: 1.25rem; }
 .language-panel::backdrop { background: rgba(5, 3, 2, 0.6); }
 .language-head { display: flex; align-items: center; justify-content: space-between; }
-.language-head h2 { color: var(--white-hot); font-size: 1.125rem; }
+.language-head h2 { font-size: 1.125rem; }
 .language-head button {
   display: grid;
   place-items: center;
@@ -653,7 +653,7 @@ h1 {
   text-wrap: balance;
   text-shadow: 0 0 32px rgba(255, 106, 0, 0.25);
 }
-h1 span, h2, .label { color: var(--ember); }
+h1 span, .label { color: var(--ember); }
 h2 {
   font-size: clamp(1.75rem, 3vw, 2.25rem);
   text-wrap: balance;

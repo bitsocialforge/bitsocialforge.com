@@ -11,9 +11,9 @@ page; there are no cool tones anywhere.
 
 - `--bg: #050302` — near-black, warm tinted (never pure #000)
 - `--bg-raised: #0d0704` — raised panels
-- `--ember: #ff6a00` — primary accent: headings, links, logo strokes, markers
+- `--ember: #ff6a00` — primary accent: the hot line of each page title, labels, links, logo, markers
 - `--ember-hot: #ffa14d` — hover states, inline code, highlights
-- `--white-hot: #ffd9ad` — strongest text: display headings, card titles
+- `--white-hot: #ffd9ad` — strongest text: page, section and card titles
 - `--text: #d99a63` — body copy (warm amber, readable on black)
 - `--text-dim: #8f5f36` — labels, secondary text
 - `--line: rgba(255,106,0,.22)` / `--line-dim: rgba(255,106,0,.12)` — borders
