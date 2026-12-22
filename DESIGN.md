@@ -3,9 +3,10 @@
 ## Aesthetic Direction
 
 Amber-phosphor terminal meets blacksmith forge. A near-black, warm-tinted
-surface lit from below by furnace glow, with monospace body text and all
-color in the ember-orange family. Committed color strategy: orange carries the
-page; there are no cool tones anywhere.
+surface lit from below by furnace glow, with warm white monospace body text.
+Committed color strategy: orange carries the accents, drawings and glow, and
+text stays warm white so the orange stands out; there are no cool tones
+anywhere.
 
 ## Color (CSS variables in styles.css)
 
@@ -13,13 +14,16 @@ page; there are no cool tones anywhere.
 - `--bg-raised: #0d0704` — raised panels
 - `--ember: #ff6a00` — primary accent: the hot line of each page title, labels, links, logo, markers
 - `--ember-hot: #ffa14d` — hover states, inline code, highlights
-- `--white-hot: #ffd9ad` — strongest text: page, section and card titles
-- `--text: #d99a63` — body copy (warm amber, readable on black)
-- `--text-dim: #8f5f36` — labels, secondary text
+- `--title: #fff5ea` — page titles
+- `--heading: #ffeddb` — section and card titles, bold words, navigation
+- `--sub: #e6d5c4` — the line under a page title
+- `--text: #d8c7b6` — body copy
+- `--text-dim: #a89482` — labels, secondary text
+- `--white-hot: #ffd9ad` / `--drawn-dim: #a06b3f` — drawings and rules only, never text
 - `--line: rgba(255,106,0,.22)` / `--line-dim: rgba(255,106,0,.12)` — borders
 
 Heat metaphor governs intensity: hotter = brighter = more important
-(dim → text → ember → white-hot).
+(dim → text → heading → title). Ember marks what matters most in a line.
 
 ## Typography
 
@@ -63,7 +67,7 @@ Heat metaphor governs intensity: hotter = brighter = more important
 
 ## Hard Rules
 
-- Black background, orange monospace type. No cool colors, no white surfaces.
+- Black background, warm white type, orange accents. No orange body text, no cool colors, no white surfaces.
 - Keep the app static and self-contained: no external assets, CDNs, new trackers, backend runtime, authentication, or data-submitting forms. Existing Vercel analytics is the only approved deployment telemetry.
 - React components should stay typed with TypeScript and preserve the semantic structure of the page.
 - Never draw the logo hollow or put it inside a shape.

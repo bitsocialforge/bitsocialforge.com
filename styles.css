@@ -12,10 +12,15 @@
   --line-dim: rgba(255, 106, 0, 0.12);
   --ember: #ff6a00;
   --ember-hot: #ffa14d;
+  --title: #fff5ea;
+  --heading: #ffeddb;
+  --heading-hover: #fffaf4;
+  --sub: #e6d5c4;
+  --text: #d8c7b6;
+  --text-dim: #a89482;
+  /* For drawings and rules, never for text. */
   --white-hot: #ffd9ad;
-  --white-hot-hover: #fff0df;
-  --text: #d99a63;
-  --text-dim: #a06b3f;
+  --drawn-dim: #a06b3f;
   --coal: #140a04;
   --font-display: "Exo", sans-serif;
   --mono-text: "Spline Sans Mono", ui-monospace, monospace;
@@ -284,7 +289,7 @@ a:hover { color: var(--ember-hot); }
   font-size: 1.25rem;
   font-weight: 400;
   line-height: 1.4;
-  color: var(--white-hot);
+  color: var(--heading);
 }
 
 .topbar-brand-name em {
@@ -313,7 +318,7 @@ a:hover { color: var(--ember-hot); }
   font-family: var(--font-display);
   font-size: 1.125rem;
   line-height: 1;
-  color: var(--white-hot);
+  color: var(--heading);
   transition: color 0.2s ease;
 }
 
@@ -330,7 +335,7 @@ a:hover { color: var(--ember-hot); }
 }
 
 .topbar-link:hover {
-  color: var(--white-hot-hover);
+  color: var(--heading-hover);
 }
 
 .topbar-link[aria-current="page"] {
@@ -359,7 +364,7 @@ a:hover { color: var(--ember-hot); }
 }
 
 .topbar-hamburger:hover {
-  color: var(--white-hot-hover);
+  color: var(--heading-hover);
 }
 
 .topbar-hamburger-lines {
@@ -478,7 +483,7 @@ a:hover { color: var(--ember-hot); }
   cursor: pointer;
 }
 .language-button .icon { width: 1rem; height: 1rem; }
-.language-button:hover { background: var(--line-dim); color: var(--white-hot-hover); }
+.language-button:hover { background: var(--line-dim); color: var(--heading-hover); }
 .topbar-desktop-nav .language-button { margin-inline-start: 0.75rem; }
 .topbar-desktop-nav .language-button::before {
   content: "";
@@ -531,7 +536,7 @@ a:hover { color: var(--ember-hot); }
   color: var(--text);
   cursor: pointer;
 }
-.language-head button:hover { background: var(--line-dim); color: var(--white-hot); }
+.language-head button:hover { background: var(--line-dim); color: var(--heading); }
 .language-search { position: relative; }
 .language-search .icon {
   position: absolute;
@@ -549,7 +554,7 @@ a:hover { color: var(--ember-hot); }
   border: 1px solid var(--line);
   border-radius: 999px;
   background: var(--coal);
-  color: var(--white-hot);
+  color: var(--heading);
   caret-color: var(--ember);
   font: 400 1rem/1.5 var(--font-display);
 }
@@ -578,7 +583,7 @@ a:hover { color: var(--ember-hot); }
   border: 1px solid var(--line-dim);
   border-radius: 14px;
   background: var(--coal);
-  color: var(--white-hot);
+  color: var(--heading);
   font-weight: 500;
   line-height: 1.3;
 }
@@ -645,12 +650,13 @@ main .wrap, .site-footer .wrap {
 
 h1, h2, h3 {
   font-family: var(--font-display);
-  color: var(--white-hot);
+  color: var(--heading);
   font-weight: 600;
   line-height: max(1.15, var(--heading-leading));
   overflow-wrap: break-word;
 }
 h1 {
+  color: var(--title);
   font-size: clamp(2.75rem, 5.1vw, 4.625rem);
   line-height: var(--heading-leading);
   letter-spacing: var(--heading-tracking);
@@ -763,7 +769,7 @@ p + p { margin-top: 1rem; }
   border: 1px solid var(--wire);
   border-radius: 999px;
   background: var(--line-dim);
-  color: var(--white-hot);
+  color: var(--heading);
   font: 600 0.8125rem/1.3 var(--font-display);
 }
 .follow-pill::before {
@@ -778,6 +784,7 @@ p + p { margin-top: 1rem; }
 }
 h1 span { display: block; }
 .intro {
+  color: var(--sub);
   max-width: 63ch;
   margin: 2rem auto 2.25rem;
   font-size: 1.0625rem;
@@ -827,7 +834,7 @@ main summary {
   list-style: none;
   width: fit-content;
   min-height: 44px;
-  color: var(--white-hot);
+  color: var(--heading);
   font-family: var(--font-display);
   font-size: 1rem;
   font-weight: 600;
@@ -902,7 +909,7 @@ legend {
   opacity: 0;
   cursor: pointer;
 }
-.host-options label:hover { color: var(--white-hot); background: var(--bg-raised); }
+.host-options label:hover { color: var(--heading); background: var(--bg-raised); }
 .host-options label:has(:checked) { color: var(--bg); background: var(--ember); }
 .host-options label:has(:focus-visible) { outline: 2px solid var(--white-hot); outline-offset: 2px; }
 .example p { margin-top: 0.85rem; font-size: 0.875rem; }
@@ -953,7 +960,7 @@ legend {
 .link-rows span { flex: 1; }
 .link-rows b {
   display: block;
-  color: var(--white-hot);
+  color: var(--heading);
   font: 600 1.125rem/1.4 var(--font-display);
   overflow-wrap: anywhere;
 }
@@ -1024,7 +1031,7 @@ legend {
 .power .switch { fill: var(--ember); stroke: none; }
 .power .knob { fill: var(--bg); stroke: none; }
 .power .open { fill: var(--white-hot); stroke: none; }
-.power .closed { fill: var(--bg); stroke: var(--text-dim); }
+.power .closed { fill: var(--bg); stroke: var(--drawn-dim); }
 .power h3 { margin-top: 1rem; font-size: 1.125rem; }
 .power p { margin-top: 0.35rem; font-size: 0.875rem; }
 .preview figure { order: -1; }
@@ -1036,7 +1043,7 @@ legend {
   gap: 1.1rem;
   padding-block: 0.8rem;
   border-top: 1px solid var(--line-dim);
-  color: var(--white-hot);
+  color: var(--heading);
 }
 .steps li:last-child { border-bottom: 1px solid var(--line-dim); }
 .steps li::before {
@@ -1095,10 +1102,10 @@ thead th, .stack-table td::before {
   letter-spacing: var(--tracking);
 }
 thead th { border-bottom-color: var(--line); }
-tbody th { color: var(--white-hot); font: 600 1.0625rem/1.5 var(--font-display); }
+tbody th { color: var(--heading); font: 600 1.0625rem/1.5 var(--font-display); }
 tbody th a { color: inherit; text-decoration: underline; text-decoration-color: var(--wire); text-underline-offset: 0.21em; }
 .ours th { color: var(--ember); }
-.ours td { color: var(--white-hot); }
+.ours td { color: var(--heading); }
 
 /* ---- long pages ----------------------------------------------------- */
 
@@ -1110,7 +1117,7 @@ tbody th a { color: inherit; text-decoration: underline; text-decoration-color: 
   padding-block: clamp(3rem, 6vw, 5rem) clamp(3rem, 5vw, 4.5rem);
 }
 .page-head h1 { font-size: clamp(2.25rem, 4vw, 3.5rem); }
-.page-head .lede { max-width: 62ch; margin-top: 1.75rem; font-size: 1.0625rem; }
+.page-head .lede { max-width: 62ch; color: var(--sub); margin-top: 1.75rem; font-size: 1.0625rem; }
 .chapter {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
@@ -1135,7 +1142,7 @@ tbody th a { color: inherit; text-decoration: underline; text-decoration-color: 
   border-top: 1px solid var(--line-dim);
 }
 .facts > div:first-child { padding-top: 0; border-top: 0; }
-.facts dt { display: contents; color: var(--white-hot); font: 600 1.25rem/1.4 var(--font-display); }
+.facts dt { display: contents; color: var(--heading); font: 600 1.25rem/1.4 var(--font-display); }
 .facts .icon { width: 1.75rem; height: 1.75rem; color: var(--ember); }
 .facts dd { grid-column: 2; max-width: 62ch; margin-top: 0.35rem; }
 .facts a {
@@ -1160,7 +1167,7 @@ tbody th a { color: inherit; text-decoration: underline; text-decoration-color: 
 .drawing .ember { fill: var(--ember); stroke: none; }
 .drawing .open { fill: var(--white-hot); stroke: none; }
 .drawing .hole { fill: var(--bg); stroke: none; }
-.drawing .closed { fill: var(--bg); stroke: var(--text-dim); }
+.drawing .closed { fill: var(--bg); stroke: var(--drawn-dim); }
 .drawing .host-node { fill: var(--bg); stroke: var(--ember); stroke-width: 2.5; }
 .drawing .halo { fill: var(--line-dim); stroke: var(--line); }
 .drawing .note { fill: var(--bg); stroke: var(--white-hot); stroke-width: 1.8; }
@@ -1226,7 +1233,7 @@ tbody th a { color: inherit; text-decoration: underline; text-decoration-color: 
   font-size: 0.8125rem;
   line-height: 1.5;
 }
-.board b { color: var(--white-hot); font: 600 1rem/1.5 var(--font-display); }
+.board b { color: var(--heading); font: 600 1rem/1.5 var(--font-display); }
 .lamp {
   width: 1.5rem;
   height: 1.5rem;
@@ -1255,15 +1262,15 @@ tbody th a { color: inherit; text-decoration: underline; text-decoration-color: 
   border-radius: 50%;
   background: var(--bg);
 }
-.board input:not(:checked) { background: var(--coal); box-shadow: inset 0 0 0 1.5px var(--text-dim); }
-.board input:not(:checked)::after { inset-inline-end: 1.75rem; background: var(--text-dim); }
+.board input:not(:checked) { background: var(--coal); box-shadow: inset 0 0 0 1.5px var(--drawn-dim); }
+.board input:not(:checked)::after { inset-inline-end: 1.75rem; background: var(--drawn-dim); }
 .company-switch {
   display: grid;
   justify-items: center;
   gap: 0.75rem;
   width: fit-content;
   margin-inline: auto;
-  color: var(--white-hot);
+  color: var(--heading);
   font: 600 1rem/1.4 var(--font-display);
   cursor: pointer;
 }
@@ -1285,7 +1292,7 @@ tbody th a { color: inherit; text-decoration: underline; text-decoration-color: 
 .company:has(:not(:checked)[role="switch"]) .when-open, .owners li:has(:not(:checked)[role="switch"]) .when-open,
 .owners:has(:not(:checked)[role="switch"]) figcaption .when-open { display: none; }
 .company:has(:not(:checked)[role="switch"]) .lamp, .owners li:has(:not(:checked)[role="switch"]) .lamp {
-  border-color: var(--text-dim);
+  border-color: var(--drawn-dim);
   background: transparent;
 }
 .company:has(:not(:checked)[role="switch"]) li b, .owners li:has(:not(:checked)[role="switch"]) b { color: var(--text-dim); }
@@ -1304,7 +1311,7 @@ tbody th a { color: inherit; text-decoration: underline; text-decoration-color: 
   line-height: 1.55;
 }
 .flow p { margin: 0; }
-.flow b { display: block; color: var(--white-hot); font: 600 1.125rem/1.5 var(--font-display); }
+.flow b { display: block; color: var(--heading); font: 600 1.125rem/1.5 var(--font-display); }
 
 .forge-in-network figcaption {
   display: flex;
@@ -1332,12 +1339,12 @@ tbody th a { color: inherit; text-decoration: underline; text-decoration-color: 
 .operated li:first-child { padding-top: 0; border-top: 0; }
 .operated .shot { aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }
 .operated h3 { font-size: 1.375rem; }
-.operated h3 a { color: var(--white-hot); }
+.operated h3 a { color: var(--heading); }
 .operated h3 a:hover { color: var(--ember-hot); }
 .operated .status { margin-top: 0.25rem; }
 .operated .status + p { margin-top: 0.75rem; }
 .status.pending { color: var(--text); }
-.status.pending::before { background: none; box-shadow: inset 0 0 0 1.5px var(--text-dim); }
+.status.pending::before { background: none; box-shadow: inset 0 0 0 1.5px var(--drawn-dim); }
 
 /* ---- footer -------------------------------------------------------- */
 
