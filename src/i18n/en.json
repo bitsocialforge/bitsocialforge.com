@@ -47,7 +47,7 @@
     "hero": {
       "follow": "Follow us on X",
       "title": "One-click hosting for social media <hot>nobody can shut down</hot>",
-      "intro": "We’re building Forge RPC for Bitsocial, an open network where you can change hosts without losing your community. Today we host media and archive discussions for <seedit>Seedit</seedit> and <fivechan>5chan</fivechan>.",
+      "intro": "We’re building Forge RPC for Bitsocial, an open network where you can change hosts without losing your community. Today we host media and archive discussions for <seedit>Seedit</seedit> and <fivechan>5chan</fivechan>.",
       "services": "Explore services",
       "how": "How it works"
     },

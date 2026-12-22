@@ -1,3 +1,5 @@
+import { useLanguage } from "../i18n/context";
+
 // A fixed illustration, with two possible hosts in the same network of readers.
 const readers = [
   [32, 114],
@@ -19,6 +21,7 @@ const readers = [
 ];
 
 export function HostingExample() {
+  const { example } = useLanguage().t.home.hosting;
   return (
     <figure className="example">
       <svg viewBox="0 0 550 294" aria-hidden="true">
@@ -49,7 +52,7 @@ export function HostingExample() {
       </svg>
       <figcaption>
         <fieldset>
-          <legend>Try switching hosts in this example</legend>
+          <legend>{example.legend}</legend>
           <div className="host-options">
             <label>
               <input type="radio" name="host" value="forge" defaultChecked />
@@ -57,13 +60,13 @@ export function HostingExample() {
             </label>
             <label>
               <input type="radio" name="host" value="self" />
-              Your computer
+              {example.self}
             </label>
           </div>
         </fieldset>
         <p aria-live="polite">
-          <span className="forge-caption">Forge hosts s/gaming. You keep the key.</span>
-          <span className="self-caption">You host s/gaming. The address stays the same.</span>
+          <span className="forge-caption">{example.forgeCaption}</span>
+          <span className="self-caption">{example.selfCaption}</span>
         </p>
       </figcaption>
     </figure>
