@@ -21,14 +21,13 @@ run_required_check() {
 # Use the system python3: pyenv shims can fail in sandboxed shells.
 check_html_local_refs() {
   /usr/bin/python3 - <<'PY'
+import glob
 import html.parser
 import os
 import sys
 import urllib.parse
 
-if not os.path.isfile("index.html"):
-    print("index.html is missing")
-    sys.exit(1)
+PAGES = sorted({"index.html", *glob.glob("*.html")})
 
 class RefCollector(html.parser.HTMLParser):
     def __init__(self):
@@ -42,26 +41,29 @@ class RefCollector(html.parser.HTMLParser):
 
     handle_startendtag = handle_starttag
 
-collector = RefCollector()
-with open("index.html", encoding="utf-8") as f:
-    collector.feed(f.read())
-
 failures = []
 checked = 0
-for line, ref in collector.refs:
-    if ref.startswith(("http://", "https://", "mailto:", "#", "tel:", "data:", "//")):
+for page in PAGES:
+    if not os.path.isfile(page):
+        failures.append(f"{page} is missing")
         continue
-    path = urllib.parse.urlparse(ref).path
-    if path.startswith("/_vercel/"):
-        continue
-    local = path.lstrip("/")
-    if local == "" or local.endswith("/"):
-        local = os.path.join(local, "index.html")
-    checked += 1
-    # Absolute URLs may resolve to Vite public/ passthrough files or to
-    # source files in the project root.
-    if not (os.path.isfile(os.path.join("public", local)) or os.path.isfile(local)):
-        failures.append(f"index.html:{line}: local reference does not resolve: {ref}")
+    collector = RefCollector()
+    with open(page, encoding="utf-8") as f:
+        collector.feed(f.read())
+    for line, ref in collector.refs:
+        if ref.startswith(("http://", "https://", "mailto:", "#", "tel:", "data:", "//")):
+            continue
+        path = urllib.parse.urlparse(ref).path
+        if path.startswith("/_vercel/"):
+            continue
+        local = path.lstrip("/")
+        if local == "" or local.endswith("/"):
+            local = os.path.join(local, "index.html")
+        checked += 1
+        # Absolute URLs may resolve to Vite public/ passthrough files or to
+        # source files in the project root.
+        if not (os.path.isfile(os.path.join("public", local)) or os.path.isfile(local)):
+            failures.append(f"{page}:{line}: local reference does not resolve: {ref}")
 
 for failure in failures:
     print(failure)
@@ -125,13 +127,12 @@ check_public_files_in_dist() {
 
 check_html_structure() {
   /usr/bin/python3 - <<'PY'
+import glob
 import html.parser
 import os
 import sys
 
-if not os.path.isfile("index.html"):
-    print("index.html is missing")
-    sys.exit(1)
+PAGES = sorted({"index.html", *glob.glob("*.html")})
 
 VOID = {
     "area", "base", "br", "col", "embed", "hr", "img", "input",
@@ -139,8 +140,9 @@ VOID = {
 }
 
 class StructureChecker(html.parser.HTMLParser):
-    def __init__(self):
+    def __init__(self, page):
         super().__init__()
+        self.page = page
         self.stack = []
         self.errors = []
 
@@ -161,24 +163,30 @@ class StructureChecker(html.parser.HTMLParser):
             while self.stack and self.stack[-1][0] != tag:
                 unclosed, line = self.stack.pop()
                 self.errors.append(
-                    f"index.html:{line}: <{unclosed}> is never closed"
+                    f"{self.page}:{line}: <{unclosed}> is never closed"
                     f" (still open when </{tag}> appears at line {self.getpos()[0]})"
                 )
             self.stack.pop()
         else:
-            self.errors.append(f"index.html:{self.getpos()[0]}: unexpected closing tag </{tag}>")
+            self.errors.append(f"{self.page}:{self.getpos()[0]}: unexpected closing tag </{tag}>")
 
-checker = StructureChecker()
-with open("index.html", encoding="utf-8") as f:
-    checker.feed(f.read())
-checker.close()
-for tag, line in checker.stack:
-    checker.errors.append(f"index.html:{line}: <{tag}> is never closed")
+errors = []
+for page in PAGES:
+    if not os.path.isfile(page):
+        errors.append(f"{page} is missing")
+        continue
+    checker = StructureChecker(page)
+    with open(page, encoding="utf-8") as f:
+        checker.feed(f.read())
+    checker.close()
+    for tag, line in checker.stack:
+        checker.errors.append(f"{page}:{line}: <{tag}> is never closed")
+    errors.extend(checker.errors)
 
-for error in checker.errors:
+for error in errors:
     print(error)
-print(f"tag structure check found {len(checker.errors)} problem(s)")
-sys.exit(1 if checker.errors else 0)
+print(f"tag structure check found {len(errors)} problem(s)")
+sys.exit(1 if errors else 0)
 PY
 }
 
@@ -192,9 +200,9 @@ run_required_check "TypeScript script tests pass" corepack yarn test:scripts || 
 run_required_check "Oxlint passes" corepack yarn lint || failures=1
 run_required_check "Vite build passes" corepack yarn build || failures=1
 run_required_check "public/ passthrough files land in dist/" check_public_files_in_dist || failures=1
-run_required_check "index.html local href/src references resolve" check_html_local_refs || failures=1
+run_required_check "page shells: local href/src references resolve" check_html_local_refs || failures=1
 run_required_check "styles.css and fonts/fonts.css url(...) references resolve" check_css_url_refs || failures=1
-run_required_check "index.html tag structure sanity (html.parser)" check_html_structure || failures=1
+run_required_check "page shells: tag structure sanity (html.parser)" check_html_structure || failures=1
 
 if [ "$failures" -ne 0 ]; then
   echo "Verification failed." >&2

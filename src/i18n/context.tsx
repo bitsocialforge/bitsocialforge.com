@@ -42,7 +42,10 @@ export function rich(
 ): ReactNode {
   const parts: ReactNode[] = [];
   let end = 0;
-  for (const match of text.matchAll(/<(\w+)>(.*?)<\/\1>|\n/g)) {
+  // In right-to-left text, the punctuation that ends a Latin name would jump to its other side.
+  for (const match of text.matchAll(
+    /<(\w+)>(.*?)<\/\1>|\n|Bitsocial Forge Inc\.|Pancakes or waffles\?/g,
+  )) {
     const [whole, name, words = ""] = match;
     parts.push(text.slice(end, match.index));
     if (name) {
@@ -50,7 +53,7 @@ export function rich(
       if (!render) throw new Error(`No element is defined for <${name}> in "${text}"`);
       parts.push(render(words));
     } else {
-      parts.push(<br />);
+      parts.push(whole === "\n" ? <br /> : <bdi>{whole}</bdi>);
     }
     end = match.index + whole.length;
   }

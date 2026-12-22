@@ -30,8 +30,9 @@ if (header && menu && bar && logo && nav && "ResizeObserver" in window) {
   for (const item of [bar, logo, nav]) observer.observe(item);
   measure();
 
-  const closeOutside = (event: Event) => {
-    if (menu.open && !header.contains(event.target as Node)) menu.open = false;
+  const closeOutside = ({ target }: Event) => {
+    if (!menu.open || !(target instanceof Element)) return;
+    if (!header.contains(target) && !target.closest("dialog")) menu.open = false;
   };
   document.addEventListener("pointerdown", closeOutside);
   document.addEventListener("focusin", closeOutside);
@@ -39,10 +40,62 @@ if (header && menu && bar && logo && nav && "ResizeObserver" in window) {
     if (event.target instanceof Element && event.target.closest("a")) menu.open = false;
   });
   document.addEventListener("keydown", (event) => {
-    if (menu.open && event.key === "Escape") {
+    if (menu.open && event.key === "Escape" && !document.querySelector("dialog[open]")) {
       menu.open = false;
       menu.querySelector("summary")?.focus();
     }
+  });
+}
+
+// The language panel opens without script. Add the search, and remember the choice.
+const panel = document.querySelector<HTMLDialogElement>("#languages");
+const search = panel?.querySelector("input");
+if (panel && search) {
+  const options = [...panel.querySelectorAll<HTMLElement>("[data-search]")];
+  const empty = panel.querySelector<HTMLElement>(".language-empty");
+  const visibleLinks = () =>
+    options.filter((option) => !option.hidden).flatMap((option) => option.querySelector("a") ?? []);
+
+  const filter = () => {
+    const query = search.value.trim().toLowerCase();
+    for (const option of options) option.hidden = !option.dataset.search?.includes(query);
+    if (empty) empty.hidden = visibleLinks().length > 0;
+  };
+  search.closest("div")?.removeAttribute("hidden");
+  search.addEventListener("input", filter);
+
+  for (const button of document.querySelectorAll(".language-button")) {
+    button.addEventListener("click", (event) => {
+      event.preventDefault();
+      search.value = "";
+      filter();
+      panel.showModal();
+      // On a phone this would cover the list with the keyboard.
+      if (matchMedia("(pointer: fine)").matches) search.focus();
+      panel.querySelector("[aria-current]")?.scrollIntoView({ block: "center" });
+    });
+  }
+  panel.addEventListener("click", (event) => {
+    if (!(event.target instanceof Element)) return;
+    if (event.target === panel || event.target.closest("[command=close]")) panel.close();
+    const choice = event.target.closest<HTMLAnchorElement>("a[data-language]");
+    if (!choice) return;
+    choice.hash = location.hash;
+    try {
+      localStorage.setItem("language", choice.dataset.language ?? "en");
+    } catch {
+      // Storage can be blocked. The link still opens the chosen language.
+    }
+  });
+  panel.addEventListener("keydown", (event) => {
+    const links = visibleLinks();
+    if (event.key === "Enter" && event.target === search) links[0]?.click();
+    const step = { ArrowDown: 1, ArrowUp: -1 }[event.key];
+    if (!step || links.length === 0) return;
+    event.preventDefault();
+    const index = links.findIndex((item) => item === document.activeElement);
+    const next = index < 0 && step < 0 ? links.length - 1 : index + step;
+    links[(next + links.length) % links.length]?.focus();
   });
 }
 
