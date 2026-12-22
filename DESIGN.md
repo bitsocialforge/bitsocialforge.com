@@ -3,7 +3,7 @@
 ## Aesthetic Direction
 
 Amber-phosphor terminal meets blacksmith forge. A near-black, warm-tinted
-surface lit from below by furnace glow, with all type in monospace and all
+surface lit from below by furnace glow, with monospace body text and all
 color in the ember-orange family. Committed color strategy: orange carries the
 page; there are no cool tones anywhere.
 
@@ -23,17 +23,21 @@ Heat metaphor governs intensity: hotter = brighter = more important
 
 ## Typography
 
-- Display: Martian Mono (700/800), uppercase, tight leading — headings,
-  buttons, phase tags. Industrial, wide, load-bearing.
-- Body: Spline Sans Mono (400/500/600) — everything else.
-- Both self-hosted in `fonts/` (latin subset woff2). Never add remote fonts.
+- Display: Exo, sentence case, tight leading — headings, buttons, navigation.
+- Body: Spline Sans Mono — everything else.
+- Both self-hosted in `fonts/`. Never add remote fonts. Spline Sans Mono only
+  covers Western European letters, so other languages use a system face, set
+  per language at the top of `styles.css`.
 - Body max width ~65ch. Hierarchy via scale and heat, not new fonts.
 
 ## Signature Elements
 
-- Logo: rounded hexagon containing a 7-node network graph, hollow circles,
-  orange strokes only, no fills. Lines are trimmed at circle edges so nodes
-  stay hollow. Inline SVG in header/footer, standalone in `public/assets/`.
+- Logo: seven solid ember nodes joined by 30° connectors, with no container
+  shape. Inline SVG in header/footer, standalone in `public/assets/`.
+- Drawings (`src/components/drawings.tsx`): flat vector scenes built from the
+  same switches, lamps and wires. Ember marks whoever is in control; pale dots
+  are communities and readers. Icons share one 24px grid and one stroke.
+- Language panel: the bitsocial.net selector in ember colors.
 - Heat-rule dividers: horizontal 1px gradient (dark red → ember → white-hot
   center), like heated steel.
 - Rising ember particles: fixed-position CSS-only animation, subtle, disabled
@@ -61,4 +65,4 @@ Heat metaphor governs intensity: hotter = brighter = more important
 - Black background, orange monospace type. No cool colors, no white surfaces.
 - Keep the app static and self-contained: no external assets, CDNs, new trackers, backend runtime, authentication, or data-submitting forms. Existing Vercel analytics is the only approved deployment telemetry.
 - React components should stay typed with TypeScript and preserve the semantic structure of the page.
-- Never restyle the logo as solid/filled; hollow strokes only.
+- Never draw the logo hollow or put it inside a shape.

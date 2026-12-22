@@ -7,7 +7,8 @@ infrastructure company accelerating peer-to-peer social media on the open
 Bitsocial protocol. The site exists to make one thing legible: Forge builds
 convenience infrastructure without owning the protocol or its users. Its first
 products are Forge RPC, an in-development non-custodial Bitsocial RPC, and
-Forge Images, an upcoming free media host for Bitsocial clients.
+Forge Images, a free media host that is live. It also runs 5archive and Seedit
+Archive.
 
 ## Register
 
@@ -19,7 +20,7 @@ brand
   behind the infrastructure.
 - Developers and node operators evaluating Forge RPC versus self-hosting.
 - Bitsocial client users checking how Forge Images handles access, durability,
-  moderation, and legal-abuse procedures before it launches.
+  moderation, and legal-abuse procedures.
 - Crypto-native builders and potential partners/investors who read whitepapers
   and master plans for fun.
 - They are terminal-literate, skeptical of platform lock-in, allergic to
@@ -35,7 +36,7 @@ brand
   like a machine built by people who live in terminals.
 - Key phrases: "Accelerate peer-to-peer social media", "convenience
   infrastructure, not the owner of the protocol", "earned, not enforced",
-  "no servers, no global bans", "keys over custody".
+  "no global bans", "keys over custody".
 
 ## Anti-references
 
@@ -46,8 +47,8 @@ brand
 
 ## Strategic Principles
 
-1. Truth over polish: never present in-development products (Forge RPC and
-   Forge Images) as live; never invent roadmap items beyond published plans.
+1. Truth over polish: never present an in-development product (Forge RPC) as
+   live; never invent roadmap items beyond published plans.
 2. The open protocol comes first: always distinguish Bitsocial (open protocol,
    bitsocial.net) from Bitsocial Forge Inc. (company).
 3. Exit is the product: the non-custodial and exit guarantees are the core
