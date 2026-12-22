@@ -1,0 +1,371 @@
+{
+  "meta": {
+    "home": {
+      "title": "Bitsocial Forge — Găzduire cu un clic pentru rețele sociale pe care nu le poate opri nimeni",
+      "description": "Distribuie imagini și videoclipuri cu Forge Images, caută în arhivele 5chan și Seedit și vezi cum va găzdui Forge RPC comunități în rețeaua deschisă Bitsocial."
+    },
+    "rpc": {
+      "title": "Forge RPC — Găzduire de comunități pe care o poți părăsi",
+      "description": "Forge RPC îți va ține comunitatea Bitsocial online, iar cheia va rămâne la tine. Vezi cum funcționează cele două chei, cum vei putea pleca și ce ai putea pierde."
+    },
+    "why": {
+      "title": "De ce există Bitsocial Forge — Cine plătește factura ține mâna pe întrerupător",
+      "description": "Reddit a preluat comunități care se închiseseră în semn de protest. Vezi cine ține mâna pe întrerupător în alte rețele deschise și ce schimbă Bitsocial."
+    },
+    "about": {
+      "title": "Despre Bitsocial Forge — O companie de găzduire pentru o rețea deschisă",
+      "description": "Cine conduce Bitsocial Forge Inc., ce servicii administrează și ce poți pretinde de la ea."
+    }
+  },
+  "nav": {
+    "hosting": "Găzduire",
+    "images": "Imagini",
+    "why": "Motive",
+    "docs": "Docs",
+    "about": "Despre",
+    "home": "Pagina principală Bitsocial Forge",
+    "main": "Navigare principală",
+    "menu": "Meniu",
+    "footer": "Subsol"
+  },
+  "language": {
+    "label": "Limbă",
+    "title": "Selectează limba",
+    "search": "Caută limbi...",
+    "noResults": "Nicio limbă nu corespunde căutării tale.",
+    "close": "Închide"
+  },
+  "footer": {
+    "colophon": "Forjat pe protocolul deschis <b>Bitsocial</b> · fără interdicții globale · chei, nu custodie"
+  },
+  "status": {
+    "live": "Disponibil",
+    "development": "În dezvoltare",
+    "preview": "Versiune preliminară"
+  },
+  "home": {
+    "hero": {
+      "follow": "Urmărește-ne pe X",
+      "title": "Găzduire cu un clic pentru rețele sociale <hot>pe care nu le poate opri nimeni</hot>",
+      "intro": "Construim Forge RPC pentru Bitsocial, o rețea deschisă în care poți schimba furnizorul de găzduire fără să-ți pierzi comunitatea. Astăzi găzduim fișiere media și arhivăm discuții pentru <seedit>Seedit</seedit> și <fivechan>5chan</fivechan>.",
+      "services": "Descoperă serviciile",
+      "how": "Cum funcționează"
+    },
+    "why": {
+      "label": "De ce există Forge",
+      "title": "Oamenii construiesc comunitățile.\nPlatformele le stăpânesc.",
+      "reddit": "În iunie 2023, 7.000 de subreddituri s-au închis în semn de protest față de o decizie privind prețurile. Reddit le-a dat moderatorilor de ales: redeschid sau sunt înlocuiți.",
+      "bitsocial": "Pe Bitsocial nu există nicio companie deasupra moderatorilor. O comunitate aparține celui care îi deține cheia.",
+      "more": "Citește de ce am pornit la drum",
+      "platform": {
+        "title": "Pe o platformă",
+        "text": "O singură companie ține mâna pe întrerupător. Poate înlocui moderatorii sau poate închide o comunitate."
+      },
+      "owners": {
+        "title": "Pe Bitsocial",
+        "text": "Fiecare proprietar ține mâna pe întrerupătorul propriei comunități. Nu există altul deasupra."
+      }
+    },
+    "hosting": {
+      "title": "Schimbă furnizorul.\nPăstrează-ți comunitatea.",
+      "address": "Pe majoritatea platformelor, mutarea unui forum înseamnă să le ceri tuturor să se înscrie din nou. Pe Bitsocial, comunitatea ta are propria adresă. Tu deții cheia care decide cine o găzduiește.",
+      "torrent": "Cititorii ajută la distribuirea postărilor, ca într-un torrent. Totuși, un calculator trebuie să rămână online. Construim Forge RPC ca să poți activa găzduirea cu un clic și să-ți administrezi comunitatea de pe telefon.",
+      "keysTitle": "Cum funcționează cheile",
+      "keys": "Vei primi o singură dată o cheie de ancorare, pe care s-o păstrezi offline. Forge nu o va stoca. Rețeaua folosește această cheie ca să-ți identifice comunitatea. O altă cheie, numită cheie de emitere, îi permite lui Forge să semneze actualizările obișnuite în numele tău.",
+      "switch": "Ca să schimbi furnizorul, vei folosi cheia de ancorare pentru a autoriza o nouă cheie de emitere. Cheia folosită de Forge nu va mai funcționa. Vei putea exporta setările, conținutul, jurnalele de moderare semnate și istoricul proprietății.",
+      "more": "Află mai multe despre Forge RPC",
+      "example": {
+        "legend": "Încearcă să schimbi furnizorul în acest exemplu",
+        "self": "Calculatorul tău",
+        "forgeCaption": "Forge găzduiește s/gaming. Cheia rămâne la tine.",
+        "selfCaption": "Tu găzduiești s/gaming. Adresa rămâne aceeași."
+      }
+    },
+    "preview": {
+      "title": "Înscrie-te cu un e-mail.\nAi comunitatea ta dintr-un singur pas.",
+      "steps": [
+        "Forge se va ocupa de calculatorul care îți ține comunitatea online.",
+        "Fără portofel crypto, frază de recuperare sau extensie de browser.",
+        "Vei păstra cheia și vei putea pleca oricând."
+      ],
+      "alt": "Fereastră de înscriere care cere un e-mail, un nume afișat și o parolă",
+      "caption": "Înscrierea în Seedit, din versiunea preliminară Forge RPC."
+    },
+    "layers": {
+      "label": "Unde se încadrează Forge",
+      "title": "Trei straturi.\nNoi administrăm unul.",
+      "text": "Aplicații precum Seedit și 5chan sunt open source. Rețeaua Bitsocial de sub ele nu are proprietar. Forge este o companie de găzduire din această rețea: ținem comunități online, găzduim fișiere media și arhivăm discuții.",
+      "independent": "Poți folosi aplicațiile și rețeaua și fără noi.",
+      "apps": {
+        "title": "Aplicații",
+        "text": "Seedit, 5chan și altele. Open source."
+      },
+      "network": {
+        "title": "Rețeaua Bitsocial",
+        "text": "Un protocol deschis. Nu aparține niciunei companii."
+      },
+      "forge": "Găzduire, media și arhive."
+    },
+    "services": {
+      "title": "Servicii pe care le poți folosi astăzi",
+      "images": {
+        "alt": "Pagina de încărcare Forge Images",
+        "text": "Distribuie gratuit o imagine, un GIF sau un videoclip. Încarcă fișierul din 5chan sau direct pe Forge Images și primești un link pe care îl poți posta oriunde. Nu ai nevoie de cont.",
+        "detailsTitle": "Confidențialitate, moderare și limite pentru fișiere",
+        "details": [
+          "Fișierele nu expiră. Verificăm încărcările înainte să le facem publice și eliminăm fișierele care încalcă regulile noastre sau legea. Fiecare aplicație își poate alege propriii furnizori de încărcare.",
+          "Elimină metadatele sensibile înainte de încărcare. Le ștergem din imaginile și videoclipurile acceptate atunci când se poate, dar GIF-urile, SWF-urile și fișierele pe care nu le putem procesa în siguranță rămân neschimbate.",
+          "Limitele de încărcare sunt aceleași pentru toți. Nu există planuri plătite și nici taxe pe fișier. Donațiile și plățile pentru alte servicii Forge nu îți schimbă accesul, limitele sau modul în care îți tratăm fișierele."
+        ],
+        "faq": "Dimensiunile fișierelor și FAQ despre încărcare",
+        "client": "Adaugă încărcarea de fișiere în propria aplicație",
+        "action": "Încarcă un fișier"
+      },
+      "boards": {
+        "alt": "Rezultatele căutării „session” în 5archive, pe boardul /q/",
+        "text": "Găsește o discuție veche de pe 5chan după un singur cuvânt dintr-un răspuns. Încearcă să cauți <search>„session” pe /q/</search> ca să vezi postarea originală alături de răspuns.",
+        "action": "Caută discuții"
+      },
+      "communities": {
+        "alt": "Rezultatele căutării „pancakes” în Seedit Archive",
+        "text": "Caută postări și comentarii din comunitățile publice Seedit după ce au ieșit din feed. Încearcă <search>„pancakes”</search> ca să găsești discuția „Pancakes or waffles?”.",
+        "action": "Caută postări"
+      }
+    },
+    "company": {
+      "title": "Cine se află în spatele Forge?",
+      "forge": "Bitsocial Forge Inc. este o companie de găzduire fondată de Tom Casaburi, unul dintre <team>dezvoltatorii principali ai Bitsocial</team>. Vrem ca administrarea unei comunități să fie la fel de ușoară ca pornirea unei conversații de grup.",
+      "bitsocial": "<bitsocial>Bitsocial</bitsocial>, în schimb, este o rețea open source. Nu aparține niciunei companii. Oricine poate crea o aplicație, poate găzdui o comunitate sau ne poate face concurență.",
+      "more": "Mai multe despre companie"
+    },
+    "paths": {
+      "title": "Ce te aduce aici?",
+      "run": {
+        "title": "Administrează o comunitate",
+        "text": "Găzduire pe care o poți părăsi. În dezvoltare."
+      },
+      "build": {
+        "title": "Creează o aplicație",
+        "text": "Deschide aceleași comunități ca Seedit și 5chan."
+      },
+      "use": {
+        "title": "Folosește aplicațiile",
+        "text": "Seedit este un forum. 5chan este un imageboard."
+      },
+      "work": {
+        "title": "Lucrează cu noi",
+        "text": "Citește codul nostru, apoi scrie-i lui Tom."
+      }
+    }
+  },
+  "founder": {
+    "role": "Fondator și CEO al Bitsocial Forge"
+  },
+  "rpc": {
+    "title": "Noi ne ocupăm de calculator. <hot>Comunitatea rămâne a ta.</hot>",
+    "intro": "Forge RPC va ține o comunitate Bitsocial online non-stop, ca să o poți administra de pe telefon. Tu deții cheia care decide cine o găzduiește și poți muta comunitatea în altă parte.",
+    "scene": {
+      "you": {
+        "title": "Tu",
+        "text": "Telefonul tău și cheia ta"
+      },
+      "forge": {
+        "title": "Forge",
+        "text": "Un calculator mereu pornit"
+      },
+      "readers": {
+        "title": "Cititori",
+        "text": "Își trimit postările unii altora"
+      }
+    },
+    "host": {
+      "title": "De ce o comunitate are nevoie de găzduire",
+      "torrent": "Pe Bitsocial, cititorii ajută la distribuirea postărilor, ca într-un torrent. Mai rămâne o singură sarcină: un calculator trebuie să stea online ca să primească postările noi, să aplice regulile comunității împotriva spamului și să semneze fiecare actualizare.",
+      "computer": "Poate fi un calculator mic. Câteva comunități mici încap pe un <hardware>Raspberry Pi 4 cu 2 GB de memorie</hardware>. Greu este să-l ții pornit și actualizat ani la rând. Cât timp este oprit, comunitatea poate fi doar citită.",
+      "self": "Propriul calculator",
+      "need": {
+        "label": "Ce îți trebuie",
+        "self": "Un Raspberry Pi sau un server mic, mereu pornit",
+        "forge": "O adresă de e-mail"
+      },
+      "uptime": {
+        "label": "Cine îl ține online și actualizat",
+        "self": "Tu",
+        "forge": "Forge"
+      },
+      "key": {
+        "label": "Cine deține cheia de ancorare",
+        "self": "Tu",
+        "forge": "Tu"
+      },
+      "close": {
+        "label": "Cine poate închide comunitatea",
+        "self": "Doar tu",
+        "forge": "Doar tu. Dacă nu o mai găzduim, o poți muta."
+      }
+    },
+    "keys": {
+      "title": "Două chei, dintre care una offline",
+      "intro": "De obicei, găzduirea înseamnă să cedezi controlul. Forge RPC îl împarte în două chei, astfel încât calculatorul care stă online toată ziua nu are niciodată cheia care contează.",
+      "anchor": {
+        "title": "Cheia de ancorare",
+        "text": "O păstrezi tu, offline. Din ea provine adresa permanentă a comunității."
+      },
+      "minter": {
+        "title": "Cheia de emitere",
+        "text": "O deține Forge, cu permisiunea ta. Semnează actualizările obișnuite."
+      },
+      "community": {
+        "title": "Comunitatea ta",
+        "text": "Cititorii verifică dacă fiecare actualizare a fost semnată cu cheia de emitere aleasă de tine."
+      },
+      "replace": "Ca să ne înlocuiești, folosești cheia de ancorare pentru a autoriza altă cheie de emitere. A noastră nu mai funcționează, iar adresa pe care o știu cititorii tăi rămâne aceeași. Acest sistem se numește <spec>Delegated IPNS</spec>."
+    },
+    "leaving": {
+      "title": "Cum vei putea pleca",
+      "steps": [
+        "Exportă setările, postările, jurnalele de moderare semnate și istoricul proprietății.",
+        "Pornește un nod pe calculatorul tău sau deschide un cont la alt furnizor.",
+        "Importă acolo datele exportate. Noul furnizor își creează propria cheie de emitere.",
+        "Autorizeaz-o cu cheia ta de ancorare. Cititorii urmăresc aceeași adresă."
+      ],
+      "note": "Doar primul pas depinde de noi. Dacă exporți regulat, ai putea pleca fără niciun ajutor din partea noastră."
+    },
+    "limits": {
+      "title": "Ce ai putea totuși să pierzi",
+      "anchor": {
+        "title": "Cheia de ancorare",
+        "text": "O vei primi o singură dată, iar noi nu o vom stoca. Dacă o pierzi, nu poți muta comunitatea la alt furnizor."
+      },
+      "posts": {
+        "title": "Postările pe care nu le-ai exportat niciodată",
+        "text": "Cheia protejează adresa. Nu conține postările. Dacă un furnizor dispare, ultimul tău export este cel care aduce istoricul înapoi."
+      },
+      "time": {
+        "title": "Timpul dintre doi furnizori",
+        "text": "Fără niciun furnizor online, comunitatea poate fi doar citită. O poți reactiva imediat ce este pregătit un furnizor nou."
+      }
+    },
+    "launch": {
+      "title": "Când îl vei putea folosi",
+      "text": "Forge RPC nu este încă deschis, iar prețurile nu sunt stabilite. O versiune preliminară privată permite deja înscrierea în Seedit cu e-mail și parolă.",
+      "follow": "Urmărește lansarea pe X"
+    }
+  },
+  "why": {
+    "title": "Cine plătește factura <hot>ține mâna pe întrerupător</hot>",
+    "intro": "Pe majoritatea rețelelor sociale, o singură companie plătește ca să-i deservească pe toți cititorii, așa că are ultimul cuvânt în fiecare comunitate. Pe Bitsocial, nimeni nu are această poziție. Forge există ca să fie ușor să administrezi o comunitate acolo.",
+    "board": {
+      "open": "Deschisă",
+      "closed": "Închisă",
+      "company": "Întrerupătorul companiei",
+      "companyOn": "Un singur întrerupător controlează toate cele cinci comunități. Încearcă-l.",
+      "companyOff": "O singură decizie le-a închis pe toate cinci.",
+      "owner": "Întrerupătorul proprietarului pentru {name}",
+      "ownersOn": "Fiecare proprietar are un întrerupător. Încearcă unul.",
+      "ownersOff": "Un proprietar își poate închide doar propria comunitate."
+    },
+    "reddit": {
+      "title": "Ce s-a întâmplat pe Reddit",
+      "price": "Reddit anunță că va începe să ceară bani pentru API-ul său, de care depind aplicațiile terțe.",
+      "dark": "Mii de subreddituri devin private în semn de protest. Participă peste 7.000.",
+      "warning": "Reddit le spune moderatorilor care își țin comunitățile închise că <source>pot fi înlocuiți</source>.",
+      "taken": "Reddit <source>preia controlul asupra r/malefashionadvice</source>, unul dintre cele mai mari subreddituri care încă protestau.",
+      "note": "Moderatorii construiseră acele comunități, dar întrerupătorul nu a fost niciodată al lor. Citește <history>toată povestea</history> pe Wikipedia."
+    },
+    "networks": {
+      "title": "Și rețelele deschise au un întrerupător",
+      "text": "În alte rețele deschise, cineva ajunge tot să plătească traficul tuturor, iar acel cineva poate opri o comunitate. Întrebarea este ce anume face factura să crească.",
+      "legend": "Cu portocaliu este marcat cine poate opri o comunitate.",
+      "network": "Rețea",
+      "cost": "Costul crește odată cu",
+      "holder": "Cine are întrerupătorul",
+      "fediverse": {
+        "cost": "Dimensiunea instanței",
+        "holder": "Administratorul instanței"
+      },
+      "bluesky": {
+        "cost": "Întreaga rețea",
+        "holder": "AppView"
+      },
+      "nostr": {
+        "cost": "Traficul relay-urilor",
+        "holder": "Relay-urile și aplicațiile populare"
+      },
+      "farcaster": {
+        "cost": "Întreaga rețea",
+        "holder": "Validatorii și aplicațiile"
+      },
+      "bitsocial": {
+        "cost": "Un nod mic pentru fiecare proprietar",
+        "holder": "Doar proprietarul, pentru comunitatea lui"
+      }
+    },
+    "bitsocial": {
+      "title": "Ce schimbă Bitsocial",
+      "owners": "Proprietarii plătesc pentru propria comunitate și nimeni nu plătește pentru întreaga rețea. Moderatorii continuă <moderation>să elimine spamul și să stabilească reguli</moderation> în comunitatea lor. Deasupra lor nu există niciun alt nivel.",
+      "readers": "Fiecare comunitate rulează pe un calculator mic, ales de proprietarul ei. Cititorii își trimit postările unii altora, așa că o comunitate populară câștigă capacitate pe măsură ce crește. BitTorrent funcționează așa de peste douăzeci de ani.",
+      "swarm": "Calculatorul proprietarului este cel portocaliu. Cititorii noi se conectează și între ei, nu doar la el."
+    },
+    "forge": {
+      "title": "Ce împiedică Forge să pună mâna pe întrerupător",
+      "text": "Acel calculator mic trebuie totuși să rămână online, iar cei mai mulți oameni nu vor să aibă grijă de unul. O vom face noi pentru ei. O companie de găzduire ar putea deveni următorul stăpân, așa că sistemul însuși trebuie să excludă asta.",
+      "key": {
+        "title": "Cheia rămâne la tine",
+        "text": "Un furnizor lucrează cu permisiunea ta. Ne poți înlocui fără să ne întrebi. <keys>Cum funcționează cheile</keys>"
+      },
+      "self": {
+        "title": "O poți găzdui chiar tu",
+        "text": "Software-ul este open source, iar câteva comunități încap pe un Raspberry Pi."
+      },
+      "compete": {
+        "title": "Oricine ne poate face concurență",
+        "text": "Bitsocial este un protocol deschis. Altă companie poate oferi aceeași găzduire, iar comunitatea ta se poate muta la ea."
+      },
+      "network": {
+        "title": "Rețeaua nu are nevoie de noi",
+        "text": "Dacă Forge s-ar închide, comunitățile pe care le găzduim ar putea fi doar citite până când proprietarii le-ar muta. Toate celelalte ar merge mai departe."
+      }
+    }
+  },
+  "about": {
+    "title": "O companie de găzduire <hot>pentru o rețea deschisă</hot>",
+    "intro": "Bitsocial Forge Inc. administrează servicii pentru comunitățile de pe <bitsocial>Bitsocial</bitsocial>. Rețeaua nu ne aparține și o poți folosi și fără noi.",
+    "scene": {
+      "hosts": "Alți furnizori",
+      "readers": "Cititori"
+    },
+    "founder": {
+      "title": "Cine conduce compania",
+      "text": "Tom este și cofondator al Bitsocial, aflat în dezvoltare de la începutul anului 2022, și unul dintre dezvoltatorii săi principali. Rețeaua nu este construită doar de Forge. <team>Cunoaște-i pe toți cei care lucrează la ea</team>."
+    },
+    "services": {
+      "title": "Ce administrăm",
+      "rpc": "Găzduire care ține o comunitate online în timp ce proprietarul păstrează cheia.",
+      "images": "Încărcare gratuită de imagini, GIF-uri și videoclipuri pentru postări pe 5chan și oriunde altundeva.",
+      "boards": "Căutare în discuțiile și răspunsurile vechi de pe 5chan.",
+      "communities": "Căutare în postările și comentariile din comunitățile publice Seedit."
+    },
+    "commitments": {
+      "title": "Ce poți pretinde de la noi",
+      "key": {
+        "title": "Cheia comunității tale rămâne la tine",
+        "text": "O găzduim cu permisiunea ta și o poți muta în altă parte. <leaving>Cum vei putea pleca</leaving>"
+      },
+      "free": {
+        "title": "Forge Images este gratuit",
+        "text": "Nu există planuri plătite și nici taxe pe fișier. Dacă plătești pentru alt serviciu Forge, limitele tale de încărcare și modul în care îți tratăm fișierele nu se vor schimba."
+      },
+      "separate": {
+        "title": "Forge și Bitsocial rămân separate",
+        "text": "Bitsocial este open source și nu aparține niciunei companii. Oricine poate construi pe baza lui, inclusiv concurenții noștri."
+      }
+    },
+    "contact": {
+      "title": "Contactează-ne",
+      "email": "Pune o întrebare sau spune-ne ce ai vrea să construiești",
+      "github": "Citește codul nostru public",
+      "x": "Urmărește noutățile noastre"
+    }
+  }
+}
