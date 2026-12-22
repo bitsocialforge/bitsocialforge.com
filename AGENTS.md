@@ -7,11 +7,13 @@ infrastructure company executing Phase 1 of the Bitsocial master plan. It is a
 static React + TypeScript site built with Vite, deployed on Vercel, with DNS on
 Cloudflare.
 
-- `index.html` — Vite HTML shell, metadata, and analytics bootstrap
-- `src/` — React + TypeScript application code
+- `index.html`, `rpc.html`, `why.html`, `about.html` — one HTML shell per page; Vercel serves them at `/`, `/rpc`, `/why` and `/about`, and every other language in its own folder (`/es`, `/es/why`)
+- `src/site.tsx` — the list of pages, their metadata tags and the renderer. A new page needs an entry here, an HTML shell, and a `meta` entry in the strings files. `vite.config.ts` renders all pages in all languages and writes `sitemap.xml`
+- `src/i18n/` — `en.json` is the source of all site copy; every other `<code>.json` mirrors its keys, tags and placeholders. A copy change must update every language in the same change; `scripts/translations.test.mts` checks the structure
+- `src/pages/` — page content; `src/components/` — shared topbar, footer, and page parts; `src/lib/links.ts` — external URLs
 - `styles.css` — global visual system and CSS variables
 - `fonts/` — self-hosted woff2 fonts (Exo, Spline Sans Mono) + `fonts.css`
-- `public/` — passthrough files copied verbatim into the build (`robots.txt`, `sitemap.xml`, and `public/assets/` with logo, favicon, OG image)
+- `public/` — passthrough files copied verbatim into the build (`robots.txt` and `public/assets/` with logo, favicon, OG image)
 - `package.json` / `yarn.lock` — Yarn-managed React/Vite/TypeScript toolchain
 - `vite.config.ts` / `tsconfig.json` — Vite and TypeScript config
 - `vercel.json` — Vite build + static hosting config
@@ -66,7 +68,7 @@ protocol** — copy on the site must never blur that line.
 | Design, layout, typography, color, or motion | Use relevant `impeccable` guidance; for new surfaces, use `frontend-design`. Preserve the Brand and Content Rules above |
 | Choosing a native control, focus behavior, browser API, or browser-sensitive layout | Consult [Modern Web Guidance](.agents/skills/modern-web-guidance/SKILL.md) for the relevant feature |
 | UI behavior or layout | Check the affected flow in an isolated browser, console, local assets, desktop and 375px mobile; choose engines using [verification.md](docs/agent-playbooks/verification.md) |
-| Public copy | Recheck brand/product claims and keep title, meta description, and OG text consistent |
+| Public copy | Edit `src/i18n/en.json` and every translation, recheck brand/product claims, and run `node --experimental-strip-types --test scripts/translations.test.mts` |
 | Code, automation, or build | Select affected checks using [verification.md](docs/agent-playbooks/verification.md); `yarn agent:verify` is the explicit integration pass |
 | `package.json` | Run `corepack yarn install` and include `yarn.lock` |
 | AI workflow files | Edit shared sources; run `yarn ai-workflow:sync`, `yarn ai-workflow:check`, and `yarn ai-workflow:test` |
@@ -88,6 +90,7 @@ protocol** — copy on the site must never blur that line.
 
 - Keep dependencies minimal and intentional. Do not add frameworks, routers, state libraries, CSS-in-JS, component libraries, analytics, or runtime services unless the task truly needs them.
 - Keep `package.json`, `yarn.lock`, `.yarnrc.yml`, and Vite/TypeScript config in sync when the toolchain changes.
+- The site ships in right-to-left languages: use logical properties (`margin-inline-start`, not `margin-left`) and leave room for longer text.
 - Keep all styling in `styles.css` driven by the CSS variables at the top of the file. Do not hardcode colors in markup or introduce a parallel styling layer.
 - Preserve `prefers-reduced-motion` fallbacks whenever you add or change animation.
 - Keep the site fully self-contained: every `href`/`src` to a local asset must resolve to a file in the repo.
