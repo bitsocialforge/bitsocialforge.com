@@ -1,0 +1,371 @@
+{
+  "meta": {
+    "home": {
+      "title": "Bitsocial Forge — Hosting med ett klikk for sosiale medier ingen kan stenge",
+      "description": "Del medier med Forge Images, søk i arkivene for 5chan og Seedit, og se hvordan Forge RPC skal drifte fellesskap på det åpne nettverket Bitsocial."
+    },
+    "rpc": {
+      "title": "Forge RPC — Hosting for fellesskap som du kan forlate",
+      "description": "Forge RPC skal holde Bitsocial-fellesskapet ditt på nett mens du har nøkkelen. Se hvordan de to nøklene virker, hvordan du forlater oss og hva du likevel kan miste."
+    },
+    "why": {
+      "title": "Hvorfor Bitsocial Forge finnes — Den som betaler regningen, har hånden på strømbryteren",
+      "description": "Reddit tok over fellesskap som stengte i protest. Se hvem som har hånden på strømbryteren i andre åpne nettverk, og hva Bitsocial endrer."
+    },
+    "about": {
+      "title": "Om Bitsocial Forge — Et hostingselskap for et åpent nettverk",
+      "description": "Hvem som driver Bitsocial Forge Inc., hvilke tjenester selskapet har, og hva du kan kreve av det."
+    }
+  },
+  "nav": {
+    "hosting": "Hosting",
+    "images": "Bilder",
+    "why": "Hvorfor",
+    "docs": "Dokumentasjon",
+    "about": "Om oss",
+    "home": "Bitsocial Forge, forside",
+    "main": "Hovedmeny",
+    "menu": "Meny",
+    "footer": "Bunnmeny"
+  },
+  "language": {
+    "label": "Språk",
+    "title": "Velg språk",
+    "search": "Søk etter språk...",
+    "noResults": "Ingen språk samsvarer med søket ditt.",
+    "close": "Lukk"
+  },
+  "footer": {
+    "colophon": "Smidd på den åpne protokollen <b>Bitsocial</b> · ingen globale utestengelser · nøkler i egne hender"
+  },
+  "status": {
+    "live": "I drift",
+    "development": "Under utvikling",
+    "preview": "Forhåndsversjon"
+  },
+  "home": {
+    "hero": {
+      "follow": "Følg oss på X",
+      "title": "Hosting med ett klikk for sosiale medier <hot>ingen kan stenge</hot>",
+      "intro": "Vi bygger Forge RPC for Bitsocial, et åpent nettverk der du kan bytte hostingleverandør uten å miste fellesskapet ditt. I dag lagrer vi medier og arkiverer diskusjoner for <seedit>Seedit</seedit> og <fivechan>5chan</fivechan>.",
+      "services": "Utforsk tjenestene",
+      "how": "Slik fungerer det"
+    },
+    "why": {
+      "label": "Hvorfor Forge finnes",
+      "title": "Folk bygger fellesskap.\nPlattformer eier dem.",
+      "reddit": "I juni 2023 slukket 7000 subreddits lyset for å protestere mot én eneste prisbeslutning. Reddit ba moderatorene åpne igjen eller bli byttet ut.",
+      "bitsocial": "På Bitsocial finnes det ikke noe selskap over moderatorene. Et fellesskap tilhører den som har nøkkelen til det.",
+      "more": "Les hvorfor vi begynte",
+      "platform": {
+        "title": "På en plattform",
+        "text": "Ett selskap har hånden på strømbryteren. Det kan bytte ut moderatorene eller stenge et fellesskap."
+      },
+      "owners": {
+        "title": "På Bitsocial",
+        "text": "Hver eier har strømbryteren til sitt eget fellesskap. Det finnes ingen strømbryter over dem."
+      }
+    },
+    "hosting": {
+      "title": "Bytt leverandør.\nBehold fellesskapet.",
+      "address": "På de fleste plattformer må alle registrere seg på nytt når et forum flytter. På Bitsocial har fellesskapet ditt sin egen adresse. Du har nøkkelen som avgjør hvem som drifter det.",
+      "torrent": "Leserne hjelper til med å dele innlegg, omtrent som med en torrent. Én datamaskin må likevel alltid være på nett. Vi bygger Forge RPC slik at du kan sette opp hosting med ett klikk og styre fellesskapet fra mobilen.",
+      "keysTitle": "Slik virker nøklene",
+      "keys": "Du kommer til å få en ankernøkkel én gang, og den oppbevarer du offline. Forge kommer ikke til å lagre den. Nettverket bruker den nøkkelen til å identifisere fellesskapet ditt. Med en egen nøkkel, signeringsnøkkelen, kan Forge signere løpende oppdateringer på dine vegne.",
+      "switch": "Når du vil bytte leverandør, kommer du til å bruke ankernøkkelen til å godkjenne en ny signeringsnøkkel. Da slutter nøkkelen til Forge å virke. Du vil kunne eksportere innstillinger, innhold, signerte modereringslogger og eierhistorikk.",
+      "more": "Les mer om Forge RPC",
+      "example": {
+        "legend": "Prøv å bytte leverandør i eksempelet",
+        "self": "Din datamaskin",
+        "forgeCaption": "Forge drifter s/gaming. Du beholder nøkkelen.",
+        "selfCaption": "Du drifter s/gaming selv. Adressen er den samme."
+      }
+    },
+    "preview": {
+      "title": "Registrer deg med e-post.\nFå ditt eget fellesskap i ett steg.",
+      "steps": [
+        "Forge kommer til å passe på datamaskinen som holder fellesskapet ditt på nett.",
+        "Ingen kryptolommebok, gjenopprettingsfrase eller nettleserutvidelse.",
+        "Du kommer til å beholde nøkkelen og kan forlate oss når som helst."
+      ],
+      "alt": "Registreringsvindu som ber om e-postadresse, visningsnavn og passord",
+      "caption": "Registrering i Seedit, fra forhåndsversjonen av Forge RPC."
+    },
+    "layers": {
+      "label": "Hvor Forge passer inn",
+      "title": "Tre lag.\nVi driver ett av dem.",
+      "text": "Apper som Seedit og 5chan har åpen kildekode. Bitsocial-nettverket under dem har ingen eier. Forge er et hostingselskap på det nettverket: Vi holder fellesskap på nett, lagrer medier og arkiverer diskusjoner.",
+      "independent": "Du kan bruke appene og nettverket uten oss.",
+      "apps": {
+        "title": "Apper",
+        "text": "Seedit, 5chan og flere. Åpen kildekode."
+      },
+      "network": {
+        "title": "Bitsocial-nettverket",
+        "text": "En åpen protokoll. Ingen selskaper eier den."
+      },
+      "forge": "Hosting, medier og arkiver."
+    },
+    "services": {
+      "title": "Tjenester du kan bruke i dag",
+      "images": {
+        "alt": "Opplastingssiden på Forge Images",
+        "text": "Del et bilde, en GIF eller en video gratis. Last opp fra 5chan eller direkte på Forge Images, og få en lenke du kan legge ut hvor som helst. Du trenger ingen konto.",
+        "detailsTitle": "Personvern, moderering og filgrenser",
+        "details": [
+          "Filene utløper ikke. Vi sjekker opplastinger før de blir offentlige, og fjerner filer som bryter reglene våre eller loven. Hver app kan velge sine egne opplastingstjenester.",
+          "Fjern sensitive metadata før du laster opp. Vi fjerner dem fra bilder og videoer i støttede formater når det er mulig, men GIF- og SWF-filer og filer vi ikke kan behandle trygt, forblir uendret.",
+          "Opplastingsgrensene gjelder for alle. Det finnes ingen betalte nivåer eller gebyrer per fil. Donasjoner og betaling for andre Forge-tjenester endrer verken tilgangen din, grensene dine eller hvordan vi behandler filene dine."
+        ],
+        "faq": "Filstørrelser og FAQ om opplasting",
+        "client": "Legg til opplasting i din egen app",
+        "action": "Last opp en fil"
+      },
+      "boards": {
+        "alt": "Søkeresultater i 5archive for «session» på boardet /q/",
+        "text": "Finn en gammel 5chan-tråd ved hjelp av ett enkelt ord i et svar. Prøv å søke etter <search>«session» på /q/</search>, så ser du det opprinnelige innlegget sammen med svaret.",
+        "action": "Søk i tråder"
+      },
+      "communities": {
+        "alt": "Søkeresultater i Seedit Archive for «pancakes»",
+        "text": "Slå opp innlegg og kommentarer fra offentlige Seedit-fellesskap etter at de har forsvunnet fra den løpende strømmen. Prøv <search>«pancakes»</search> for å finne diskusjonen «Pancakes or waffles?».",
+        "action": "Søk i innlegg"
+      }
+    },
+    "company": {
+      "title": "Hvem står bak Forge?",
+      "forge": "Bitsocial Forge Inc. er et hostingselskap grunnlagt av Tom Casaburi, en av <team>kjerneutviklerne i Bitsocial</team>. Målet vårt er at det skal være like enkelt å drive et fellesskap som å starte en gruppechat.",
+      "bitsocial": "<bitsocial>Bitsocial</bitsocial> i seg selv er et nettverk med åpen kildekode. Ingen selskaper eier det. Hvem som helst kan bygge en app, drifte et fellesskap eller konkurrere med oss.",
+      "more": "Mer om selskapet"
+    },
+    "paths": {
+      "title": "Hva bringer deg hit?",
+      "run": {
+        "title": "Driv et fellesskap",
+        "text": "Hosting du kan forlate. Under utvikling."
+      },
+      "build": {
+        "title": "Bygg en app",
+        "text": "Åpne de samme fellesskapene som Seedit og 5chan."
+      },
+      "use": {
+        "title": "Bruk appene",
+        "text": "Seedit er et forum. 5chan er et imageboard."
+      },
+      "work": {
+        "title": "Jobb med oss",
+        "text": "Les koden vår, og skriv så til Tom."
+      }
+    }
+  },
+  "founder": {
+    "role": "Grunnlegger og daglig leder, Bitsocial Forge"
+  },
+  "rpc": {
+    "title": "Vi passer på datamaskinen. <hot>Du beholder fellesskapet.</hot>",
+    "intro": "Forge RPC skal holde et Bitsocial-fellesskap på nett døgnet rundt, slik at du kan styre det fra mobilen. Du har nøkkelen som avgjør hvem som drifter det, og du kan ta det med deg et annet sted.",
+    "scene": {
+      "you": {
+        "title": "Du",
+        "text": "Mobilen din og nøkkelen din"
+      },
+      "forge": {
+        "title": "Forge",
+        "text": "En datamaskin som alltid er på"
+      },
+      "readers": {
+        "title": "Leserne",
+        "text": "De sender innleggene videre til hverandre"
+      }
+    },
+    "host": {
+      "title": "Hvorfor et fellesskap trenger hosting",
+      "torrent": "På Bitsocial hjelper leserne til med å dele innlegg med hverandre, omtrent som med en torrent. Da gjenstår én oppgave: En datamaskin må være på nett for å ta imot nye innlegg, håndheve fellesskapets regler mot spam og signere hver oppdatering.",
+      "computer": "Det kan være en liten datamaskin. Noen få små fellesskap får plass på en <hardware>Raspberry Pi 4 med 2 GB minne</hardware>. Det vanskelige er å holde den på og oppdatert i årevis. Mens den er av, kan fellesskapet bare leses.",
+      "self": "Din egen datamaskin",
+      "need": {
+        "label": "Det du trenger",
+        "self": "En Raspberry Pi eller liten server som alltid er på",
+        "forge": "En e-postadresse"
+      },
+      "uptime": {
+        "label": "Oppetid og oppdateringer",
+        "self": "Du",
+        "forge": "Forge"
+      },
+      "key": {
+        "label": "Hvem som har ankernøkkelen",
+        "self": "Du",
+        "forge": "Du"
+      },
+      "close": {
+        "label": "Hvem som kan stenge fellesskapet",
+        "self": "Bare du",
+        "forge": "Bare du. Hvis vi slutter å drifte det, kan du flytte det."
+      }
+    },
+    "keys": {
+      "title": "To nøkler, den ene offline",
+      "intro": "Hosting betyr som regel at du gir fra deg kontrollen. Forge RPC deler den på to nøkler, slik at datamaskinen som er på nett hele dagen, aldri har den nøkkelen som virkelig betyr noe.",
+      "anchor": {
+        "title": "Ankernøkkel",
+        "text": "Du oppbevarer den offline. Fellesskapets faste adresse kommer fra den."
+      },
+      "minter": {
+        "title": "Signeringsnøkkel",
+        "text": "Forge har den, med din tillatelse. Den signerer løpende oppdateringer."
+      },
+      "community": {
+        "title": "Fellesskapet ditt",
+        "text": "Leserne kontrollerer at hver oppdatering er signert med signeringsnøkkelen du har valgt."
+      },
+      "replace": "For å bytte oss ut bruker du ankernøkkelen til å godkjenne en annen signeringsnøkkel. Vår slutter å virke, og adressen leserne kjenner, er den samme. Løsningen heter <spec>Delegated IPNS</spec>."
+    },
+    "leaving": {
+      "title": "Slik skal du kunne forlate oss",
+      "steps": [
+        "Eksporter innstillinger, innlegg, signerte modereringslogger og eierhistorikk.",
+        "Start en node på din egen datamaskin, eller åpne en konto hos en annen leverandør.",
+        "Importer eksporten der. Den nye leverandøren lager sin egen signeringsnøkkel.",
+        "Godkjenn den med ankernøkkelen din. Leserne følger den samme adressen."
+      ],
+      "note": "Bare det første steget involverer oss. Hvis du eksporterer jevnlig, vil du kunne forlate oss helt uten vår hjelp."
+    },
+    "limits": {
+      "title": "Hva du likevel kan miste",
+      "anchor": {
+        "title": "Ankernøkkelen",
+        "text": "Du kommer til å få den én gang, og vi kommer ikke til å lagre den. Hvis du mister den, kan du ikke flytte fellesskapet til en annen leverandør."
+      },
+      "posts": {
+        "title": "Innlegg du aldri eksporterte",
+        "text": "Nøkkelen beskytter adressen. Den inneholder ikke innleggene. Hvis en leverandør forsvinner, er det den siste eksporten din som gir deg historikken tilbake."
+      },
+      "time": {
+        "title": "Tiden mellom to leverandører",
+        "text": "Når ingen drifter fellesskapet, kan det bare leses. Du kan vekke det til live igjen så snart en ny leverandør er klar."
+      }
+    },
+    "launch": {
+      "title": "Når du kan ta det i bruk",
+      "text": "Forge RPC har ikke åpnet ennå, og prisene er ikke bestemt. En lukket forhåndsversjon håndterer allerede registrering i Seedit med e-post og passord.",
+      "follow": "Følg lanseringen på X"
+    }
+  },
+  "why": {
+    "title": "Den som betaler regningen, <hot>har hånden på strømbryteren</hot>",
+    "intro": "I de fleste sosiale nettverk er det ett selskap som betaler for å nå ut til hver eneste leser, og derfor får det siste ordet om hvert fellesskap. På Bitsocial har ingen den posisjonen. Forge finnes for å gjøre det enkelt å drive et fellesskap der.",
+    "board": {
+      "open": "Åpent",
+      "closed": "Stengt",
+      "company": "Selskapets strømbryter",
+      "companyOn": "Én strømbryter styrer alle fem fellesskapene. Prøv den.",
+      "companyOff": "Én beslutning stengte alle fem.",
+      "owner": "Eierens strømbryter for {name}",
+      "ownersOn": "Hver eier har sin egen strømbryter. Prøv en av dem.",
+      "ownersOff": "En eier kan bare stenge sitt eget fellesskap."
+    },
+    "reddit": {
+      "title": "Hva som skjedde på Reddit",
+      "price": "Reddit kunngjør at selskapet vil begynne å ta betalt for API-et sitt, som tredjepartsapper er avhengige av.",
+      "dark": "Tusenvis av subreddits gjør seg private i protest. Mer enn 7000 deltar.",
+      "warning": "Reddit sier til moderatorer som holder stengt, at <source>de kan bli byttet ut</source>.",
+      "taken": "Reddit <source>tar over r/malefashionadvice</source>, en av de største subredditene som fortsatt protesterer.",
+      "note": "Moderatorene hadde bygd opp disse fellesskapene, men strømbryteren var aldri deres. Les <history>hele historien</history> på Wikipedia."
+    },
+    "networks": {
+      "title": "Åpne nettverk har også en strømbryter",
+      "text": "I andre åpne nettverk er det fortsatt noen som ender opp med å betale for trafikken til alle, og som kan slå av et fellesskap. Spørsmålet du bør stille, er hva som får regningen til å vokse.",
+      "legend": "Oransje viser hvem som kan slå av et fellesskap.",
+      "network": "Nettverk",
+      "cost": "Kostnaden vokser med",
+      "holder": "Hvem har strømbryteren",
+      "fediverse": {
+        "cost": "Størrelsen på instansen",
+        "holder": "Instansens administrator"
+      },
+      "bluesky": {
+        "cost": "Hele nettverket",
+        "holder": "AppView"
+      },
+      "nostr": {
+        "cost": "Trafikken gjennom reléene",
+        "holder": "Populære reléer og apper"
+      },
+      "farcaster": {
+        "cost": "Hele nettverket",
+        "holder": "Validatorene og appene"
+      },
+      "bitsocial": {
+        "cost": "Én liten node per eier",
+        "holder": "Bare eieren, for sitt eget fellesskap"
+      }
+    },
+    "bitsocial": {
+      "title": "Hva Bitsocial endrer",
+      "owners": "Eierne betaler for sitt eget fellesskap, og ingen betaler for hele nettverket. Moderatorene <moderation>fjerner fortsatt spam og bestemmer reglene</moderation> i fellesskapet sitt. Det finnes ikke noe nivå over dem.",
+      "readers": "Hvert fellesskap kjører på én liten datamaskin som eieren velger. Leserne sender innlegg videre til hverandre, så et populært fellesskap får mer kapasitet når det vokser. BitTorrent har fungert slik i over tjue år.",
+      "swarm": "Datamaskinen til eieren er oransje. Nye lesere kobler seg til hverandre i tillegg til den."
+    },
+    "forge": {
+      "title": "Hva som hindrer Forge i å ta over strømbryteren",
+      "text": "Den lille datamaskinen må fortsatt være på nett, og de fleste har ikke lyst til å passe på en. Vi skal gjøre det for dem. Et hostingselskap kunne bli den neste portvokteren, så selve løsningen må utelukke det.",
+      "key": {
+        "title": "Du beholder nøkkelen",
+        "text": "En leverandør arbeider med din tillatelse. Du kan bytte oss ut uten å spørre. <keys>Slik virker nøklene</keys>"
+      },
+      "self": {
+        "title": "Du kan drifte fellesskapet selv",
+        "text": "Programvaren har åpen kildekode, og noen få fellesskap får plass på en Raspberry Pi."
+      },
+      "compete": {
+        "title": "Hvem som helst kan konkurrere med oss",
+        "text": "Bitsocial er en åpen protokoll. Et annet selskap kan tilby den samme hostingen, og fellesskapet ditt kan flytte dit."
+      },
+      "network": {
+        "title": "Nettverket trenger ikke oss",
+        "text": "Hvis Forge ble lagt ned, ville fellesskapene vi drifter, bare kunne leses til eierne flyttet dem. Alle andre fellesskap ville fortsette som før."
+      }
+    }
+  },
+  "about": {
+    "title": "Et hostingselskap <hot>for et åpent nettverk</hot>",
+    "intro": "Bitsocial Forge Inc. driver tjenester for fellesskap på <bitsocial>Bitsocial</bitsocial>. Vi eier ikke nettverket, og du kan bruke det uten oss.",
+    "scene": {
+      "hosts": "Andre leverandører",
+      "readers": "Lesere"
+    },
+    "founder": {
+      "title": "Hvem som driver selskapet",
+      "text": "Tom er også medgrunnlegger av og kjerneutvikler i Bitsocial, som har vært under utvikling siden begynnelsen av 2022. Nettverket bygges av flere enn bare Forge. <team>Møt alle som jobber med det</team>."
+    },
+    "services": {
+      "title": "Hva vi driver",
+      "rpc": "Hosting som holder et fellesskap på nett mens eieren beholder nøkkelen.",
+      "images": "Gratis opplasting av bilder, GIF-er og videoer til innlegg på 5chan og alle andre steder.",
+      "boards": "Søk etter gamle tråder og svar fra 5chan.",
+      "communities": "Søk etter innlegg og kommentarer fra offentlige Seedit-fellesskap."
+    },
+    "commitments": {
+      "title": "Hva du kan kreve av oss",
+      "key": {
+        "title": "Du beholder nøkkelen til fellesskapet ditt",
+        "text": "Vi drifter det med din tillatelse, og du kan ta det med deg et annet sted. <leaving>Slik skal du kunne forlate oss</leaving>"
+      },
+      "free": {
+        "title": "Forge Images er gratis",
+        "text": "Det finnes ingen betalte nivåer eller gebyrer per fil. Om du betaler for en annen Forge-tjeneste, endrer det verken opplastingsgrensene dine eller hvordan vi behandler filene dine."
+      },
+      "separate": {
+        "title": "Forge og Bitsocial holdes atskilt",
+        "text": "Bitsocial har åpen kildekode, og ingen selskaper eier det. Hvem som helst kan bygge på det, også konkurrentene våre."
+      }
+    },
+    "contact": {
+      "title": "Ta kontakt",
+      "email": "Still et spørsmål eller fortell oss hva du kunne tenke deg å bygge",
+      "github": "Les den åpne koden vår",
+      "x": "Følg nyhetene våre"
+    }
+  }
+}

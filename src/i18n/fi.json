@@ -1,0 +1,371 @@
+{
+  "meta": {
+    "home": {
+      "title": "Bitsocial Forge — Yhden klikkauksen hosting somelle, jota kukaan ei voi sulkea",
+      "description": "Jaa mediaa Forge Imagesissa, hae 5chanin ja Seeditin arkistoista ja katso, miten Forge RPC tulee pitämään yhteisöjä verkossa avoimessa Bitsocialissa."
+    },
+    "rpc": {
+      "title": "Forge RPC — Yhteisöjen hosting, josta voit lähteä",
+      "description": "Forge RPC tulee pitämään Bitsocial-yhteisösi verkossa, ja avain pysyy sinulla. Katso, miten kaksi avainta toimii, miten lähdet ja mitä voit silti menettää."
+    },
+    "why": {
+      "title": "Miksi Bitsocial Forge on olemassa — Joka maksaa laskun, sen käsi on katkaisimella",
+      "description": "Reddit otti haltuunsa yhteisöjä, jotka sulkeutuivat vastalauseena. Katso, kenen käsi on katkaisimella muissa avoimissa verkoissa ja mitä Bitsocial muuttaa."
+    },
+    "about": {
+      "title": "Tietoja Bitsocial Forgesta — Hostingyhtiö avoimelle verkolle",
+      "description": "Kuka Bitsocial Forge Inc. -yhtiötä johtaa, mitä palveluja se pyörittää ja mitä voit siltä vaatia."
+    }
+  },
+  "nav": {
+    "hosting": "Hosting",
+    "images": "Kuvat",
+    "why": "Miksi",
+    "docs": "Dokumentaatio",
+    "about": "Meistä",
+    "home": "Bitsocial Forgen etusivu",
+    "main": "Päävalikko",
+    "menu": "Valikko",
+    "footer": "Alatunniste"
+  },
+  "language": {
+    "label": "Kieli",
+    "title": "Valitse kieli",
+    "search": "Etsi kieliä...",
+    "noResults": "Mikään kieli ei vastaa hakuasi.",
+    "close": "Sulje"
+  },
+  "footer": {
+    "colophon": "Taottu avoimen <b>Bitsocial</b>-protokollan päälle · ei maailmanlaajuisia porttikieltoja · avaimet omissa käsissä"
+  },
+  "status": {
+    "live": "Käytössä",
+    "development": "Kehitteillä",
+    "preview": "Ennakkoversio"
+  },
+  "home": {
+    "hero": {
+      "follow": "Seuraa meitä X:ssä",
+      "title": "Yhden klikkauksen hosting somelle, <hot>jota kukaan ei voi sulkea</hot>",
+      "intro": "Rakennamme Forge RPC:tä Bitsocialille, avoimelle verkolle, jossa voit vaihtaa hostingpalvelua menettämättä yhteisöäsi. Tällä hetkellä säilytämme mediaa ja arkistoimme keskusteluja <seedit>Seeditille</seedit> ja <fivechan>5chanille</fivechan>.",
+      "services": "Tutustu palveluihin",
+      "how": "Näin se toimii"
+    },
+    "why": {
+      "label": "Miksi Forge on olemassa",
+      "title": "Ihmiset rakentavat yhteisöt.\nAlustat omistavat ne.",
+      "reddit": "Kesäkuussa 2023 pimeni 7 000 subredditiä vastalauseena yhdelle hinnoittelupäätökselle. Reddit käski moderaattoreita avaamaan ne uudelleen tai väistymään muiden tieltä.",
+      "bitsocial": "Bitsocialissa moderaattorien yläpuolella ei ole yritystä. Yhteisö kuuluu sille, jolla on sen avain.",
+      "more": "Lue, miksi aloitimme",
+      "platform": {
+        "title": "Alustalla",
+        "text": "Yhden yrityksen käsi on katkaisimella. Se voi vaihtaa moderaattorit tai sulkea yhteisön."
+      },
+      "owners": {
+        "title": "Bitsocialissa",
+        "text": "Jokaisella omistajalla on oman yhteisönsä katkaisin. Niiden yläpuolella ei ole yhteistä katkaisinta."
+      }
+    },
+    "hosting": {
+      "title": "Vaihda palvelun­tarjoajaa.\nPidä yhteisösi.",
+      "address": "Useimmilla alustoilla foorumin siirtäminen tarkoittaa, että kaikkien on rekisteröidyttävä uudelleen. Bitsocialissa yhteisölläsi on oma osoite. Sinulla on avain, joka ratkaisee, kuka pitää yhteisön verkossa.",
+      "torrent": "Lukijat auttavat jakamaan julkaisuja vähän kuin torrentissa. Yhden tietokoneen on silti pysyttävä aina verkossa. Rakennamme Forge RPC:tä, jotta voit järjestää hostingin yhdellä klikkauksella ja pyörittää yhteisöäsi puhelimella.",
+      "keysTitle": "Miten avaimet toimivat",
+      "keys": "Kun Forge RPC avautuu, saat ankkuriavaimen yhden kerran ja säilytät sen poissa verkosta. Forge ei tallenna sitä. Verkko tunnistaa yhteisösi tästä avaimesta. Erillisellä avaimella, allekirjoitusavaimella, Forge voi allekirjoittaa tavallisia päivityksiä puolestasi.",
+      "switch": "Pystyt aikanaan vaihtamaan palveluntarjoajaa valtuuttamalla ankkuriavaimellasi uuden allekirjoitusavaimen. Forgen avain lakkaa silloin toimimasta. Pystyt myös viemään talteen asetukset, sisällön, allekirjoitetut moderointilokit ja omistushistorian.",
+      "more": "Lue lisää Forge RPC:stä",
+      "example": {
+        "legend": "Kokeile palveluntarjoajan vaihtoa tässä esimerkissä",
+        "self": "Oma tietokoneesi",
+        "forgeCaption": "Forge pitää s/gaming-yhteisön verkossa. Avain pysyy sinulla.",
+        "selfCaption": "Pidät s/gaming-yhteisön verkossa itse. Osoite pysyy samana."
+      }
+    },
+    "preview": {
+      "title": "Rekisteröidy sähköpostilla.\nSaat oman yhteisön yhdellä kertaa.",
+      "steps": [
+        "Forge tulee huolehtimaan tietokoneesta, joka pitää yhteisösi verkossa.",
+        "Ei kryptolompakkoa, palautuslausetta eikä selainlaajennusta.",
+        "Avain jää sinulle, ja voit lähteä milloin tahansa."
+      ],
+      "alt": "Rekisteröitymisikkuna, joka kysyy sähköpostiosoitetta, näyttönimeä ja salasanaa",
+      "caption": "Rekisteröityminen Seeditiin Forge RPC:n ennakkoversiossa."
+    },
+    "layers": {
+      "label": "Mihin Forge sijoittuu",
+      "title": "Kolme kerrosta.\nMe pyöritämme yhtä.",
+      "text": "Seeditin ja 5chanin kaltaiset sovellukset ovat avointa lähdekoodia. Niiden alla olevalla Bitsocial-verkolla ei ole omistajaa. Forge on hostingyhtiö tässä verkossa: pidämme yhteisöjä verkossa, säilytämme mediaa ja arkistoimme keskusteluja.",
+      "independent": "Voit käyttää sovelluksia ja verkkoa ilman meitä.",
+      "apps": {
+        "title": "Sovellukset",
+        "text": "Seedit, 5chan ja muita. Avointa lähdekoodia."
+      },
+      "network": {
+        "title": "Bitsocial-verkko",
+        "text": "Avoin protokolla. Mikään yritys ei omista sitä."
+      },
+      "forge": "Hosting, media ja arkistot."
+    },
+    "services": {
+      "title": "Palvelut, joita voit käyttää jo tänään",
+      "images": {
+        "alt": "Forge Imagesin lähetyssivu",
+        "text": "Jaa kuva, GIF tai video ilmaiseksi. Lähetä tiedosto 5chanista tai suoraan Forge Imagesissa, niin saat linkin, jonka voit julkaista missä tahansa. Tiliä ei tarvita.",
+        "detailsTitle": "Yksityisyys, moderointi ja tiedostorajat",
+        "details": [
+          "Tiedostot eivät vanhene. Tarkistamme lähetetyt tiedostot ennen kuin ne tulevat julkisiksi ja poistamme ne, jotka rikkovat sääntöjämme tai lakia. Jokainen sovellus voi valita, mihin palveluihin sen kautta lähetetyt tiedostot tallennetaan.",
+          "Poista arkaluonteiset metatiedot ennen lähettämistä. Poistamme ne tuetuista kuvista ja videoista, kun se on mahdollista, mutta GIF- ja SWF-tiedostot sekä tiedostot, joita emme voi käsitellä turvallisesti, jäävät ennalleen.",
+          "Lähetysrajat koskevat kaikkia. Maksullisia tasoja tai tiedostokohtaisia maksuja ei ole. Lahjoitukset ja maksut muista Forgen palveluista eivät vaikuta käyttöoikeuteesi, rajoihisi eivätkä siihen, miten käsittelemme tiedostojasi."
+        ],
+        "faq": "Tiedostokoot ja lähettämisen FAQ",
+        "client": "Lisää tiedostojen lähetys omaan sovellukseesi",
+        "action": "Lähetä tiedosto"
+      },
+      "boards": {
+        "alt": "5archiven hakutulokset sanalle ”session” laudalla /q/",
+        "text": "Löydä vanha 5chan-lanka yhden vastauksessa olevan sanan perusteella. Kokeile hakea sanaa <search>”session” laudalta /q/</search>, niin näet aloitusviestin vastauksen rinnalla.",
+        "action": "Hae langoista"
+      },
+      "communities": {
+        "alt": "Seedit Archiven hakutulokset sanalle ”pancakes”",
+        "text": "Etsi julkisten Seedit-yhteisöjen julkaisuja ja kommentteja sen jälkeen, kun ne ovat poistuneet syötteestä. Kokeile sanaa <search>”pancakes”</search>, niin löydät keskustelun ”Pancakes or waffles?”.",
+        "action": "Hae julkaisuista"
+      }
+    },
+    "company": {
+      "title": "Kuka on Forgen takana?",
+      "forge": "Bitsocial Forge Inc. on hostingyhtiö, jonka perusti Tom Casaburi, yksi <team>Bitsocialin ydinkehittäjistä</team>. Tavoitteemme on, että yhteisön pyörittäminen on yhtä helppoa kuin ryhmächatin aloittaminen.",
+      "bitsocial": "<bitsocial>Bitsocial</bitsocial> itse on avoimen lähdekoodin verkko. Mikään yritys ei omista sitä. Kuka tahansa voi rakentaa sovelluksen, tarjota yhteisölle hostingin tai kilpailla kanssamme.",
+      "more": "Lisää yhtiöstä"
+    },
+    "paths": {
+      "title": "Mikä tuo sinut tänne?",
+      "run": {
+        "title": "Pyöritä yhteisöä",
+        "text": "Hosting, josta voit lähteä. Kehitteillä."
+      },
+      "build": {
+        "title": "Rakenna sovellus",
+        "text": "Avaa samat yhteisöt kuin Seedit ja 5chan."
+      },
+      "use": {
+        "title": "Käytä sovelluksia",
+        "text": "Seedit on foorumi. 5chan on kuvalauta."
+      },
+      "work": {
+        "title": "Työskentele kanssamme",
+        "text": "Lue koodiamme ja kirjoita sitten Tomille."
+      }
+    }
+  },
+  "founder": {
+    "role": "Perustaja ja toimitusjohtaja, Bitsocial Forge"
+  },
+  "rpc": {
+    "title": "Me huolehdimme tietokoneesta. <hot>Yhteisö pysyy sinulla.</hot>",
+    "intro": "Forge RPC tulee pitämään Bitsocial-yhteisön verkossa kellon ympäri, joten voit pyörittää sitä puhelimella. Sinulla on avain, joka ratkaisee, kuka pitää yhteisön verkossa, ja voit viedä yhteisön muualle.",
+    "scene": {
+      "you": {
+        "title": "Sinä",
+        "text": "Puhelimesi ja avaimesi"
+      },
+      "forge": {
+        "title": "Forge",
+        "text": "Tietokone, joka pysyy päällä"
+      },
+      "readers": {
+        "title": "Lukijat",
+        "text": "He välittävät julkaisuja toisilleen"
+      }
+    },
+    "host": {
+      "title": "Miksi yhteisö tarvitsee hostingia",
+      "torrent": "Bitsocialissa lukijat auttavat jakamaan julkaisuja toisilleen vähän kuin torrentissa. Jäljelle jää yksi tehtävä: jonkin tietokoneen on pysyttävä verkossa ottamassa vastaan uusia julkaisuja, soveltamassa yhteisön roskapostisääntöjä ja allekirjoittamassa jokainen päivitys.",
+      "computer": "Se voi olla pieni tietokone. Muutama pieni yhteisö mahtuu <hardware>Raspberry Pi 4:lle, jossa on 2 Gt muistia</hardware>. Vaikeinta on pitää se päällä ja ajan tasalla vuosia. Kun se on pois päältä, yhteisö on vain luettavissa.",
+      "self": "Oma tietokoneesi",
+      "need": {
+        "label": "Mitä tarvitset",
+        "self": "Raspberry Pi tai pieni palvelin, aina päällä",
+        "forge": "Sähköpostiosoite"
+      },
+      "uptime": {
+        "label": "Päälläpito ja päivitykset",
+        "self": "Sinä",
+        "forge": "Forge"
+      },
+      "key": {
+        "label": "Ankkuriavaimen haltija",
+        "self": "Sinä",
+        "forge": "Sinä"
+      },
+      "close": {
+        "label": "Kuka voi sulkea yhteisön",
+        "self": "Vain sinä",
+        "forge": "Vain sinä. Jos lopetamme sen hostingin, voit siirtää sen."
+      }
+    },
+    "keys": {
+      "title": "Kaksi avainta, toinen poissa verkosta",
+      "intro": "Hosting tarkoittaa yleensä hallinnan luovuttamista. Forge RPC jakaa hallinnan kahteen avaimeen, joten tietokoneella, joka on verkossa koko päivän, ei ole koskaan sitä avainta, jolla on todella väliä.",
+      "anchor": {
+        "title": "Ankkuriavain",
+        "text": "Säilytät sen poissa verkosta. Yhteisön pysyvä osoite tulee siitä."
+      },
+      "minter": {
+        "title": "Allekirjoitus­avain",
+        "text": "Se on Forgella sinun luvallasi. Se allekirjoittaa tavalliset päivitykset."
+      },
+      "community": {
+        "title": "Yhteisösi",
+        "text": "Lukijat tarkistavat, että jokainen päivitys on allekirjoitettu valitsemallasi allekirjoitusavaimella."
+      },
+      "replace": "Kun haluat korvata meidät, valtuutat ankkuriavaimella toisen allekirjoitusavaimen. Meidän avaimemme lakkaa toimimasta, ja lukijoidesi tuntema osoite pysyy samana. Ratkaisun nimi on <spec>Delegated IPNS</spec>."
+    },
+    "leaving": {
+      "title": "Miten pääset aikanaan lähtemään",
+      "steps": [
+        "Vie asetukset, julkaisut, allekirjoitetut moderointilokit ja omistushistoria tiedostoon.",
+        "Käynnistä solmu omalla tietokoneellasi tai avaa tili toisella palveluntarjoajalla.",
+        "Tuo tiedosto sinne. Uusi palveluntarjoaja luo oman allekirjoitusavaimensa.",
+        "Valtuuta se ankkuriavaimellasi. Lukijat seuraavat samaa osoitetta."
+      ],
+      "note": "Vain ensimmäinen vaihe koskee meitä. Jos viet tiedot talteen säännöllisesti, voisit lähteä kokonaan ilman apuamme."
+    },
+    "limits": {
+      "title": "Mitä voit silti menettää",
+      "anchor": {
+        "title": "Ankkuriavaimen",
+        "text": "Saat sen aikanaan yhden kerran, emmekä tallenna sitä. Jos kadotat sen, et voi siirtää yhteisöä toiselle palveluntarjoajalle."
+      },
+      "posts": {
+        "title": "Julkaisut, joita et vienyt talteen",
+        "text": "Avain suojaa osoitetta. Se ei sisällä julkaisuja. Jos palveluntarjoaja katoaa, historia palautuu viimeisimmästä talteen viemästäsi tiedostosta."
+      },
+      "time": {
+        "title": "Aikaa palvelun­tarjoajien välissä",
+        "text": "Kun mikään kone ei pidä yhteisöä verkossa, se on vain luettavissa. Voit herättää sen uudelleen henkiin heti, kun uusi palveluntarjoaja on valmis."
+      }
+    },
+    "launch": {
+      "title": "Milloin voit käyttää sitä",
+      "text": "Forge RPC ei ole vielä avautunut, eikä hintoja ole päätetty. Suljetussa ennakkoversiossa Seeditiin voi jo rekisteröityä sähköpostilla ja salasanalla.",
+      "follow": "Seuraa lanseerausta X:ssä"
+    }
+  },
+  "why": {
+    "title": "Joka maksaa laskun, <hot>sen käsi on katkaisimella</hot>",
+    "intro": "Useimmissa sosiaalisissa verkostoissa yksi yritys maksaa siitä, että sisältö tavoittaa jokaisen lukijan, joten sillä on viimeinen sana jokaisesta yhteisöstä. Bitsocialissa kukaan ei ole siinä asemassa. Forge on olemassa, jotta yhteisön pyörittäminen siellä olisi helppoa.",
+    "board": {
+      "open": "Avoinna",
+      "closed": "Suljettu",
+      "company": "Yrityksen katkaisin",
+      "companyOn": "Yksi katkaisin ohjaa kaikkia viittä yhteisöä. Kokeile sitä.",
+      "companyOff": "Yksi päätös sulki kaikki viisi.",
+      "owner": "Omistajan katkaisin: {name}",
+      "ownersOn": "Jokaisella omistajalla on katkaisin. Kokeile yhtä.",
+      "ownersOff": "Omistaja voi sulkea vain oman yhteisönsä."
+    },
+    "reddit": {
+      "title": "Mitä Redditissä tapahtui",
+      "price": "Reddit ilmoittaa alkavansa periä maksua API:staan, josta kolmansien osapuolten sovellukset ovat riippuvaisia.",
+      "dark": "Tuhannet subredditit muuttuvat yksityisiksi vastalauseena. Mukana on yli 7 000.",
+      "warning": "Reddit kertoo subredditinsä suljettuina pitäville moderaattoreille, että <source>heidät voidaan korvata</source>.",
+      "taken": "Reddit <source>ottaa haltuunsa r/malefashionadvicen</source>, yhden suurimmista yhä protestoivista subrediteistä.",
+      "note": "Moderaattorit olivat rakentaneet nämä yhteisöt, mutta katkaisin ei koskaan ollut heidän. Lue <history>koko tarina</history> Wikipediasta."
+    },
+    "networks": {
+      "title": "Avoimissakin verkoissa on katkaisin",
+      "text": "Muissa avoimissa verkoissa joku päätyy silti maksamaan kaikkien liikenteestä, ja tuo joku voi kytkeä yhteisön pois päältä. Olennainen kysymys on, mikä saa laskun kasvamaan.",
+      "legend": "Oranssi osoittaa, kuka voi kytkeä yhteisön pois päältä.",
+      "network": "Verkko",
+      "cost": "Mikä kasvattaa kuluja",
+      "holder": "Katkaisimen haltija",
+      "fediverse": {
+        "cost": "Instanssin koko",
+        "holder": "Instanssin ylläpitäjä"
+      },
+      "bluesky": {
+        "cost": "Koko verkko",
+        "holder": "AppView"
+      },
+      "nostr": {
+        "cost": "Välityspalvelinten liikenne",
+        "holder": "Suositut välityspalvelimet ja sovellukset"
+      },
+      "farcaster": {
+        "cost": "Koko verkko",
+        "holder": "Validaattorit ja sovellukset"
+      },
+      "bitsocial": {
+        "cost": "Yksi pieni solmu omistajaa kohden",
+        "holder": "Vain omistaja, omassa yhteisössään"
+      }
+    },
+    "bitsocial": {
+      "title": "Mitä Bitsocial muuttaa",
+      "owners": "Omistajat maksavat omasta yhteisöstään, eikä kukaan maksa koko verkosta. Moderaattorit <moderation>poistavat edelleen roskapostia ja asettavat säännöt</moderation> yhteisössään. Heidän yläpuolellaan ei ole muuta tasoa.",
+      "readers": "Jokainen yhteisö toimii yhdellä pienellä tietokoneella, jonka sen omistaja valitsee. Lukijat välittävät julkaisuja toisilleen, joten suositun yhteisön kapasiteetti kasvaa yhteisön mukana. BitTorrent on toiminut näin yli kaksikymmentä vuotta.",
+      "swarm": "Omistajan tietokone on oranssi. Uudet lukijat yhdistyvät sen lisäksi myös toisiinsa."
+    },
+    "forge": {
+      "title": "Mikä estää Forgea tarttumasta katkaisimeen",
+      "text": "Pienen tietokoneen on silti pysyttävä verkossa, ja useimmat eivät halua huolehtia sellaisesta. Me aiomme tehdä sen heidän puolestaan. Hostingyhtiöstä voisi tulla seuraava portinvartija, joten rakenteen on tehtävä se mahdottomaksi.",
+      "key": {
+        "title": "Avain pysyy sinulla",
+        "text": "Palveluntarjoaja toimii sinun luvallasi. Voit vaihtaa meidät kysymättä. <keys>Miten avaimet toimivat</keys>"
+      },
+      "self": {
+        "title": "Voit hoitaa hostingin itse",
+        "text": "Ohjelmisto on avointa lähdekoodia, ja muutama yhteisö mahtuu Raspberry Pi:lle."
+      },
+      "compete": {
+        "title": "Kuka tahansa voi kilpailla kanssamme",
+        "text": "Bitsocial on avoin protokolla. Toinen yritys voi tarjota samaa hostingia, ja yhteisösi voi siirtyä sinne."
+      },
+      "network": {
+        "title": "Verkko ei tarvitse meitä",
+        "text": "Jos Forge lopettaisi, hostingissamme olevat yhteisöt olisivat vain luettavissa, kunnes niiden omistajat siirtäisivät ne. Kaikki muut yhteisöt jatkaisivat ennallaan."
+      }
+    }
+  },
+  "about": {
+    "title": "Hostingyhtiö <hot>avoimelle verkolle</hot>",
+    "intro": "Bitsocial Forge Inc. pyörittää palveluja <bitsocial>Bitsocialin</bitsocial> yhteisöille. Emme omista verkkoa, ja voit käyttää sitä ilman meitä.",
+    "scene": {
+      "hosts": "Muut palveluntarjoajat",
+      "readers": "Lukijat"
+    },
+    "founder": {
+      "title": "Kuka yhtiötä johtaa",
+      "text": "Tom on myös yksi Bitsocialin perustajista ja ydinkehittäjistä. Bitsocialia on kehitetty vuoden 2022 alusta lähtien, ja verkkoa rakentaa moni muukin kuin Forge. <team>Tapaa kaikki sen tekijät</team>."
+    },
+    "services": {
+      "title": "Mitä pyöritämme",
+      "rpc": "Hosting, joka pitää yhteisön verkossa, kun avain pysyy omistajalla.",
+      "images": "Ilmainen kuvien, GIFien ja videoiden lähetys julkaisuihin 5chanissa ja missä tahansa muualla.",
+      "boards": "Hae vanhoja 5chan-lankoja ja vastauksia.",
+      "communities": "Hae julkaisuja ja kommentteja julkisista Seedit-yhteisöistä."
+    },
+    "commitments": {
+      "title": "Mitä voit meiltä vaatia",
+      "key": {
+        "title": "Yhteisösi avain pysyy sinulla",
+        "text": "Pidämme yhteisösi verkossa sinun luvallasi, ja voit viedä sen muualle. <leaving>Miten pääset aikanaan lähtemään</leaving>"
+      },
+      "free": {
+        "title": "Forge Images on ilmainen",
+        "text": "Maksullisia tasoja tai tiedostokohtaisia maksuja ei ole. Jos maksat jostakin toisesta Forgen palvelusta, se ei muuta lähetysrajojasi eikä sitä, miten käsittelemme tiedostojasi."
+      },
+      "separate": {
+        "title": "Forge ja Bitsocial pysyvät erillään",
+        "text": "Bitsocial on avointa lähdekoodia, eikä mikään yritys omista sitä. Kuka tahansa voi rakentaa sen päälle, myös kilpailijamme."
+      }
+    },
+    "contact": {
+      "title": "Ota yhteyttä",
+      "email": "Kysy jotain tai kerro, mitä haluaisit rakentaa",
+      "github": "Lue julkista koodiamme",
+      "x": "Seuraa kuulumisiamme"
+    }
+  }
+}
