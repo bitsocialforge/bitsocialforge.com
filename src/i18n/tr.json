@@ -1,0 +1,371 @@
+{
+  "meta": {
+    "home": {
+      "title": "Bitsocial Forge — Kimsenin kapatamayacağı sosyal medya için tek tıkla barındırma",
+      "description": "Forge Images ile medya paylaşın, 5chan ve Seedit arşivlerinde arama yapın ve Forge RPC’nin açık Bitsocial ağında toplulukları nasıl barındıracağını görün."
+    },
+    "rpc": {
+      "title": "Forge RPC — Ayrılabileceğiniz bir topluluk barındırma hizmeti",
+      "description": "Forge RPC, anahtar sizdeyken Bitsocial topluluğunuzu çevrimiçi tutacak. İki anahtarın nasıl çalıştığını, nasıl ayrılacağınızı ve neleri kaybedebileceğinizi görün."
+    },
+    "why": {
+      "title": "Bitsocial Forge neden var — Faturayı kim ödüyorsa şalter onun elinde",
+      "description": "Reddit, protesto için kapanan toplulukların yönetimini devraldı. Diğer açık ağlarda şalterin kimin elinde olduğunu ve Bitsocial’ın neyi değiştirdiğini görün."
+    },
+    "about": {
+      "title": "Bitsocial Forge hakkında — Açık bir ağ için barındırma şirketi",
+      "description": "Bitsocial Forge Inc.’i kim yönetiyor, hangi hizmetleri işletiyor ve size hangi sözleri veriyor."
+    }
+  },
+  "nav": {
+    "hosting": "Barındırma",
+    "images": "Görseller",
+    "why": "Neden",
+    "docs": "Dokümantasyon",
+    "about": "Hakkımızda",
+    "home": "Bitsocial Forge ana sayfası",
+    "main": "Ana menü",
+    "menu": "Menü",
+    "footer": "Alt bilgi"
+  },
+  "language": {
+    "label": "Dil",
+    "title": "Dil seçin",
+    "search": "Dil ara...",
+    "noResults": "Aramanızla eşleşen dil yok.",
+    "close": "Kapat"
+  },
+  "footer": {
+    "colophon": "Açık <b>Bitsocial</b> protokolüyle dövüldü · küresel yasak yok · anahtarlar emanette değil, sizde"
+  },
+  "status": {
+    "live": "Kullanımda",
+    "development": "Geliştiriliyor",
+    "preview": "Önizleme sürümü"
+  },
+  "home": {
+    "hero": {
+      "follow": "Bizi X’te takip edin",
+      "title": "<hot>Kimsenin kapatamayacağı</hot> sosyal medya için tek tıkla barındırma",
+      "intro": "Topluluğunuzu kaybetmeden sağlayıcı değiştirebileceğiniz açık bir ağ olan Bitsocial için Forge RPC’yi geliştiriyoruz. Bugün <seedit>Seedit</seedit> ve <fivechan>5chan</fivechan> için medya barındırıyor ve tartışmaları arşivliyoruz.",
+      "services": "Hizmetleri keşfedin",
+      "how": "Nasıl çalışır"
+    },
+    "why": {
+      "label": "Forge neden var",
+      "title": "Toplulukları insanlar kurar.\nPlatformlar sahiplenir.",
+      "reddit": "Haziran 2023’te 7.000 subreddit, tek bir fiyatlandırma kararını protesto etmek için kepenk indirdi. Reddit, moderatörlere yeniden açmazlarsa değiştirileceklerini söyledi.",
+      "bitsocial": "Bitsocial’da moderatörlerin üstünde bir şirket yoktur. Bir topluluk, anahtarı kimdeyse onundur.",
+      "more": "Neden başladığımızı okuyun",
+      "platform": {
+        "title": "Bir platformda",
+        "text": "Şalter tek bir şirketin elindedir. Moderatörleri değiştirebilir veya bir topluluğu kapatabilir."
+      },
+      "owners": {
+        "title": "Bitsocial’da",
+        "text": "Her topluluğun şalteri kendi sahibinin elindedir. Onların üstünde başka bir şalter yoktur."
+      }
+    },
+    "hosting": {
+      "title": "Sağlayıcınızı değiştirin.\nTopluluğunuz sizde kalsın.",
+      "address": "Çoğu platformda bir forumu taşımak, herkesten yeniden kaydolmasını istemek demektir. Bitsocial’da topluluğunuzun kendi adresi vardır. Onu kimin barındıracağına karar veren anahtar sizdedir.",
+      "torrent": "Okurlar, torrentte olduğu gibi gönderilerin paylaşılmasına yardım eder. Yine de bir bilgisayarın sürekli çevrimiçi kalması gerekir. Barındırmayı tek tıkla kurabilmeniz ve topluluğunuzu telefonunuzdan yönetebilmeniz için Forge RPC’yi geliştiriyoruz.",
+      "keysTitle": "Anahtarlar nasıl çalışır",
+      "keys": "Çevrimdışı saklamanız için size bir kez ana anahtar verilecek. Forge bu anahtarı saklamayacak. Ağ, topluluğunuzu bu anahtarla tanır. İmza anahtarı adı verilen ayrı bir anahtar ise Forge’un rutin güncellemeleri sizin adınıza imzalamasını sağlar.",
+      "switch": "Sağlayıcı değiştirmek için ana anahtarınızla yeni bir imza anahtarını yetkilendireceksiniz. Forge’un anahtarı çalışmaz hale gelecek. Ayarlarınızı, içeriğinizi, imzalı moderasyon kayıtlarını ve sahiplik geçmişini dışa aktarabileceksiniz.",
+      "more": "Forge RPC hakkında daha fazlasını okuyun",
+      "example": {
+        "legend": "Bu örnekte sağlayıcı değiştirmeyi deneyin",
+        "self": "Kendi bilgisayarınız",
+        "forgeCaption": "s/gaming topluluğunu Forge barındırıyor. Anahtar sizde.",
+        "selfCaption": "s/gaming topluluğunu siz barındırıyorsunuz. Adres aynı kalıyor."
+      }
+    },
+    "preview": {
+      "title": "E-postayla kaydolun.\nTek adımda topluluk sahibi olun.",
+      "steps": [
+        "Topluluğunuzu çevrimiçi tutan bilgisayarı Forge çalıştıracak.",
+        "Cüzdan, kurtarma ifadesi veya tarayıcı uzantısı gerekmez.",
+        "Anahtar sizde kalacak ve istediğiniz zaman ayrılabileceksiniz."
+      ],
+      "alt": "E-posta, görünen ad ve parola isteyen kayıt penceresi",
+      "caption": "Seedit’te kayıt, Forge RPC önizleme sürümünden."
+    },
+    "layers": {
+      "label": "Forge’un yeri",
+      "title": "Üç katman var.\nBiz birini işletiyoruz.",
+      "text": "Seedit ve 5chan gibi uygulamalar açık kaynaklıdır. Altlarındaki Bitsocial ağının sahibi yoktur. Forge, bu ağdaki bir barındırma şirketidir: toplulukları çevrimiçi tutar, medya barındırır ve tartışmaları arşivleriz.",
+      "independent": "Uygulamaları ve ağı biz olmadan da kullanabilirsiniz.",
+      "apps": {
+        "title": "Uygulamalar",
+        "text": "Seedit, 5chan ve diğerleri. Açık kaynaklı."
+      },
+      "network": {
+        "title": "Bitsocial ağı",
+        "text": "Açık bir protokol. Hiçbir şirkete ait değil."
+      },
+      "forge": "Barındırma, medya ve arşivler."
+    },
+    "services": {
+      "title": "Bugün kullana\u00ADbileceğiniz hizmetler",
+      "images": {
+        "alt": "Forge Images yükleme sayfası",
+        "text": "Görsel, GIF veya videoları ücretsiz paylaşın. 5chan üzerinden ya da doğrudan Forge Images sitesinde yükleyin, istediğiniz yerde paylaşabileceğiniz bir bağlantı alın. Hesap gerekmez.",
+        "detailsTitle": "Gizlilik, moderasyon ve dosya sınırları",
+        "details": [
+          "Dosyaların süresi dolmaz. Yüklenenleri herkese açmadan önce kontrol eder, kurallarımızı veya yasaları ihlal eden dosyaları kaldırırız. Her uygulama kendi yükleme sağlayıcılarını seçebilir.",
+          "Hassas meta verileri yüklemeden önce temizleyin. Desteklenen görsel ve videolardan bunları mümkün olduğunca kaldırırız; ancak GIF ve SWF dosyaları ile güvenle işleyemediğimiz dosyalar olduğu gibi kalır.",
+          "Yükleme sınırları herkes için geçerlidir. Ücretli paket veya dosya başına ücret yoktur. Bağışlar ve diğer Forge hizmetleri için yapılan ödemeler erişiminizi, sınırlarınızı veya dosyalarınızı ele alış biçimimizi değiştirmez."
+        ],
+        "faq": "Dosya boyutları ve yükleme hakkında FAQ",
+        "client": "Kendi uygulamanıza yükleme özelliği ekleyin",
+        "action": "Dosya yükleyin"
+      },
+      "boards": {
+        "alt": "5archive üzerinde /q/ panosunda “session” araması için sonuçlar",
+        "text": "Eski bir 5chan başlığını, bir yanıtta geçen tek bir kelimeyle bulun. <search>/q/ panosunda “session”</search> aramasını deneyin; ilk gönderiyi yanıtla birlikte görün.",
+        "action": "Başlıklarda arayın"
+      },
+      "communities": {
+        "alt": "Seedit Archive üzerinde “pancakes” araması için sonuçlar",
+        "text": "Herkese açık Seedit topluluklarındaki gönderi ve yorumları, akıştan düştükten sonra da bulun. “Pancakes or waffles?” tartışmasını bulmak için <search>“pancakes”</search> aramasını deneyin.",
+        "action": "Gönderilerde arayın"
+      }
+    },
+    "company": {
+      "title": "Forge’un arkasında kim var?",
+      "forge": "Bitsocial Forge Inc., <team>Bitsocial’ın çekirdek geliştiricilerinden</team> Tom Casaburi’nin kurduğu bir barındırma şirketidir. Amacımız, topluluk yönetmeyi bir grup sohbeti başlatmak kadar kolaylaştırmak.",
+      "bitsocial": "<bitsocial>Bitsocial</bitsocial> ise açık kaynaklı bir ağdır ve hiçbir şirkete ait değildir. Herkes uygulama geliştirebilir, topluluk barındırabilir veya bizimle rekabet edebilir.",
+      "more": "Şirket hakkında daha fazlası"
+    },
+    "paths": {
+      "title": "Ne yapmak istiyorsunuz?",
+      "run": {
+        "title": "Topluluk yönetmek",
+        "text": "Ayrılabileceğiniz bir barındırma hizmeti. Geliştiriliyor."
+      },
+      "build": {
+        "title": "Uygulama geliştirmek",
+        "text": "Seedit ve 5chan ile aynı toplulukları açın."
+      },
+      "use": {
+        "title": "Uygulamaları kullanmak",
+        "text": "Seedit bir forum, 5chan ise bir imageboard."
+      },
+      "work": {
+        "title": "Bizimle çalışmak",
+        "text": "Kodumuzu okuyun, sonra Tom’a yazın."
+      }
+    }
+  },
+  "founder": {
+    "role": "Bitsocial Forge kurucusu ve CEO’su"
+  },
+  "rpc": {
+    "title": "Bilgisayarı biz çalıştırırız. <hot>Topluluk sizde kalır.</hot>",
+    "intro": "Forge RPC, bir Bitsocial topluluğunu günün 24 saati çevrimiçi tutacak; siz de onu telefonunuzdan yönetebileceksiniz. Topluluğu kimin barındıracağına karar veren anahtar sizdedir ve onu başka bir yere taşıyabilirsiniz.",
+    "scene": {
+      "you": {
+        "title": "Siz",
+        "text": "Telefonunuz ve anahtarınız"
+      },
+      "forge": {
+        "title": "Forge",
+        "text": "Hep açık kalan bir bilgisayar"
+      },
+      "readers": {
+        "title": "Okurlar",
+        "text": "Gönderileri birbirlerine aktarırlar"
+      }
+    },
+    "host": {
+      "title": "Bir topluluğa neden barındırma gerekir",
+      "torrent": "Bitsocial’da okurlar, torrentte olduğu gibi gönderileri birbirleriyle paylaşır. Geriye tek bir iş kalır: yeni gönderileri almak, topluluğun spam karşıtı kurallarını uygulamak ve her güncellemeyi imzalamak için bir bilgisayarın çevrimiçi kalması gerekir.",
+      "computer": "Bu küçük bir bilgisayar olabilir. <hardware>2 GB bellekli bir Raspberry Pi 4</hardware> birkaç küçük topluluğu kaldırır. Zor olan, onu yıllarca açık ve güncel tutmaktır. Bilgisayar kapalıyken topluluk salt okunur olur.",
+      "self": "Kendi bilgisayarınız",
+      "need": {
+        "label": "Neye ihtiyacınız var",
+        "self": "Hep açık bir Raspberry Pi veya küçük sunucu",
+        "forge": "Bir e-posta adresi"
+      },
+      "uptime": {
+        "label": "Çalışır ve güncel tutan",
+        "self": "Siz",
+        "forge": "Forge"
+      },
+      "key": {
+        "label": "Ana anahtar kimde",
+        "self": "Sizde",
+        "forge": "Sizde"
+      },
+      "close": {
+        "label": "Topluluğu kim kapatabilir",
+        "self": "Yalnızca siz",
+        "forge": "Yalnızca siz. Barındırmayı bırakırsak taşıyabilirsiniz."
+      }
+    },
+    "keys": {
+      "title": "İki anahtar, biri çevrimdışı",
+      "intro": "Barındırma hizmeti almak genellikle denetimi devretmek demektir. Forge RPC bu denetimi iki anahtara böler; böylece gün boyu çevrimiçi olan bilgisayarda asıl önemli anahtar hiç bulunmaz.",
+      "anchor": {
+        "title": "Ana anahtar",
+        "text": "Çevrimdışı olarak siz saklarsınız. Topluluğun kalıcı adresi bu anahtardan gelir."
+      },
+      "minter": {
+        "title": "İmza anahtarı",
+        "text": "Sizin izninizle Forge’da durur. Rutin güncellemeleri imzalar."
+      },
+      "community": {
+        "title": "Topluluğunuz",
+        "text": "Okurlar, her güncellemenin sizin seçtiğiniz imza anahtarıyla imzalandığını doğrular."
+      },
+      "replace": "Bizi değiştirmek için ana anahtarla farklı bir imza anahtarını yetkilendirirsiniz. Bizimki çalışmaz hale gelir, okurlarınızın bildiği adres ise aynı kalır. Bu tasarımın adı <spec>Delegated IPNS</spec>."
+    },
+    "leaving": {
+      "title": "Nasıl ayrılacaksınız",
+      "steps": [
+        "Ayarlarınızı, gönderilerinizi, imzalı moderasyon kayıtlarını ve sahiplik geçmişini dışa aktarın.",
+        "Kendi bilgisayarınızda bir düğüm başlatın veya başka bir sağlayıcıda hesap açın.",
+        "Dışa aktardığınız verileri orada içe aktarın. Yeni sağlayıcı kendi imza anahtarını oluşturur.",
+        "Ana anahtarınızla bu anahtarı yetkilendirin. Okurlar aynı adresi takip etmeye devam eder."
+      ],
+      "note": "Yalnızca ilk adımda bize iş düşer. Düzenli olarak dışa aktarırsanız bizden hiç yardım almadan da ayrılabilirsiniz."
+    },
+    "limits": {
+      "title": "Yine de neleri kaybede\u00ADbilirsiniz",
+      "anchor": {
+        "title": "Ana anahtar",
+        "text": "Size bir kez verilecek ve biz saklamayacağız. Kaybederseniz topluluğu başka bir sağlayıcıya taşıyamazsınız."
+      },
+      "posts": {
+        "title": "Hiç dışa aktarmadığınız gönderiler",
+        "text": "Anahtar adresi korur, gönderileri içermez. Bir sağlayıcı ortadan kaybolursa geçmişi geri getirecek olan, en son dışa aktardığınız verilerdir."
+      },
+      "time": {
+        "title": "İki sağlayıcı arasındaki süre",
+        "text": "Çevrimiçi bir sağlayıcı yokken topluluk salt okunurdur. Yeni sağlayıcı hazır olduğunda topluluğu yeniden canlandırabilirsiniz."
+      }
+    },
+    "launch": {
+      "title": "Ne zaman kullana\u00ADbileceksiniz",
+      "text": "Forge RPC henüz açılmadı ve fiyatlar belli değil. Kapalı bir önizleme sürümünde, e-posta ve parolayla Seedit’e kaydolmak şimdiden çalışıyor.",
+      "follow": "Lansmanı X’te takip edin"
+    }
+  },
+  "why": {
+    "title": "Faturayı kim ödüyorsa <hot>şalter onun elinde</hot>",
+    "intro": "Çoğu sosyal ağda her okura hizmet vermenin bedelini tek bir şirket öder, bu yüzden her topluluk hakkında son sözü de o söyler. Bitsocial’da bu konumda kimse yok. Forge, orada topluluk yönetmeyi kolaylaştırmak için var.",
+    "board": {
+      "open": "Açık",
+      "closed": "Kapalı",
+      "company": "Şirketin şalteri",
+      "companyOn": "Tek bir şalter beş topluluğun hepsini yönetiyor. Deneyin.",
+      "companyOff": "Tek bir karar beşini de kapattı.",
+      "owner": "{name} sahibinin şalteri",
+      "ownersOn": "Her sahibin bir şalteri var. Birini deneyin.",
+      "ownersOff": "Bir sahip yalnızca kendi topluluğunu kapatabilir."
+    },
+    "reddit": {
+      "title": "Reddit’te ne oldu",
+      "price": "Reddit, üçüncü taraf uygulamaların bağlı olduğu API’sini ücretli yapacağını duyurur.",
+      "dark": "Binlerce subreddit protesto için gizliye geçer. 7.000’den fazlası katılır.",
+      "warning": "Reddit, topluluklarını kapalı tutan moderatörlere <source>değiştirilebileceklerini</source> söyler.",
+      "taken": "Reddit, hâlâ protesto eden en büyük subreddit’lerden biri olan <source>r/malefashionadvice topluluğunun yönetimini devralır</source>.",
+      "note": "O toplulukları moderatörler kurmuştu, ama şalter hiçbir zaman onların olmadı. <history>Olayların tamamını</history> Wikipedia’da okuyun."
+    },
+    "networks": {
+      "title": "Açık ağların da bir şalteri var",
+      "text": "Diğer açık ağlarda da sonunda herkesin trafiğinin bedelini ödeyen biri vardır ve o, bir topluluğu kapatabilir. Sorulması gereken soru, faturayı neyin büyüttüğüdür.",
+      "legend": "Turuncu, bir topluluğu kapatabilecek olanları gösterir.",
+      "network": "Ağ",
+      "cost": "Maliyeti büyüten",
+      "holder": "Şalter kimde",
+      "fediverse": {
+        "cost": "Sunucunun büyüklüğü",
+        "holder": "Sunucu yöneticisinde"
+      },
+      "bluesky": {
+        "cost": "Ağın tamamı",
+        "holder": "AppView hizmetinde"
+      },
+      "nostr": {
+        "cost": "Relay trafiği",
+        "holder": "Popüler relay’lerde ve uygulamalarda"
+      },
+      "farcaster": {
+        "cost": "Ağın tamamı",
+        "holder": "Doğrulayıcılarda ve uygulamalarda"
+      },
+      "bitsocial": {
+        "cost": "Sahip başına küçük bir düğüm",
+        "holder": "Yalnızca sahibinde, kendi topluluğu için"
+      }
+    },
+    "bitsocial": {
+      "title": "Bitsocial neyi değiştiriyor",
+      "owners": "Sahipler kendi topluluklarının masrafını öder, ağın tamamının masrafını ise kimse ödemez. Moderatörler kendi topluluklarında yine <moderation>spam’i kaldırır ve kuralları belirler</moderation>. Onların üstünde başka bir kademe yoktur.",
+      "readers": "Her topluluk, sahibinin seçtiği küçük bir bilgisayarda çalışır. Okurlar gönderileri birbirlerine aktarır; böylece popüler bir topluluk büyüdükçe kapasitesi de artar. BitTorrent yirmi yılı aşkın süredir böyle çalışıyor.",
+      "swarm": "Sahibin bilgisayarı turuncudur. Yeni okurlar yalnızca ona değil, birbirlerine de bağlanır."
+    },
+    "forge": {
+      "title": "Forge’un şalteri ele geçirmesini ne engelliyor",
+      "text": "O küçük bilgisayarın yine de çevrimiçi kalması gerekir ve çoğu insan onunla uğraşmak istemez. Bunu onlar için biz yapacağız. Bir barındırma şirketi bir sonraki kapı bekçisine dönüşebilir; bu yüzden tasarımın bunu imkânsız kılması gerekir.",
+      "key": {
+        "title": "Anahtar sizde kalır",
+        "text": "Bir sağlayıcı sizin izninizle çalışır. Bize sormadan bizi değiştirebilirsiniz. <keys>Anahtarlar nasıl çalışır</keys>"
+      },
+      "self": {
+        "title": "Kendiniz barındıra\u00ADbilirsiniz",
+        "text": "Yazılım açık kaynaklıdır ve tek bir Raspberry Pi birkaç topluluğu kaldırır."
+      },
+      "compete": {
+        "title": "Herkes bizimle rekabet edebilir",
+        "text": "Bitsocial açık bir protokoldür. Başka bir şirket aynı barındırma hizmetini sunabilir ve topluluğunuz oraya taşınabilir."
+      },
+      "network": {
+        "title": "Ağın bize ihtiyacı yok",
+        "text": "Forge kapanırsa barındırdığımız topluluklar, sahipleri taşıyana kadar salt okunur olur. Diğer bütün topluluklar yoluna devam eder."
+      }
+    }
+  },
+  "about": {
+    "title": "<hot>Açık bir ağ için</hot> barındırma şirketi",
+    "intro": "Bitsocial Forge Inc., <bitsocial>Bitsocial</bitsocial> üzerindeki topluluklar için hizmetler işletir. Ağın sahibi biz değiliz ve ağı biz olmadan da kullanabilirsiniz.",
+    "scene": {
+      "hosts": "Diğer sağlayıcılar",
+      "readers": "Okurlar"
+    },
+    "founder": {
+      "title": "Kim yönetiyor",
+      "text": "Tom aynı zamanda 2022 başından beri geliştirilen Bitsocial’ın kurucu ortağı ve çekirdek geliştiricisidir. Ağı geliştirenler Forge’dan ibaret değil. <team>Üzerinde çalışan herkesle tanışın</team>."
+    },
+    "services": {
+      "title": "Neleri işletiyoruz",
+      "rpc": "Anahtar sahibinde kalırken topluluğu çevrimiçi tutan barındırma.",
+      "images": "5chan’deki ve başka her yerdeki gönderiler için ücretsiz görsel, GIF ve video yükleme.",
+      "boards": "Eski 5chan başlıklarında ve yanıtlarında arama.",
+      "communities": "Herkese açık Seedit topluluklarının gönderi ve yorumlarında arama."
+    },
+    "commitments": {
+      "title": "Size verdiğimiz sözler",
+      "key": {
+        "title": "Topluluğunuzun anahtarı sizde kalır",
+        "text": "Topluluğunuzu sizin izninizle barındırırız ve onu başka bir yere taşıyabilirsiniz. <leaving>Nasıl ayrılacaksınız</leaving>"
+      },
+      "free": {
+        "title": "Forge Images ücretsizdir",
+        "text": "Ücretli paket veya dosya başına ücret yoktur. Başka bir Forge hizmeti için ödeme yapmak, yükleme sınırlarınızı veya dosyalarınızı ele alış biçimimizi değiştirmez."
+      },
+      "separate": {
+        "title": "Forge ve Bitsocial ayrı kalır",
+        "text": "Bitsocial açık kaynaklıdır ve hiçbir şirkete ait değildir. Rakiplerimiz dahil herkes onun üzerine bir şeyler geliştirebilir."
+      }
+    },
+    "contact": {
+      "title": "Bize ulaşın",
+      "email": "Soru sorun veya ne geliştirmek istediğinizi anlatın",
+      "github": "Herkese açık kodumuzu okuyun",
+      "x": "Haberlerimizi takip edin"
+    }
+  }
+}

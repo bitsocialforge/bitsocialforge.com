@@ -1,0 +1,371 @@
+{
+  "meta": {
+    "home": {
+      "title": "Bitsocial Forge — Hosting một cú nhấp cho mạng xã hội không ai đóng cửa được",
+      "description": "Chia sẻ ảnh và video với Forge Images, tìm trong kho lưu trữ 5chan và Seedit, và xem Forge RPC sẽ host cộng đồng trên mạng mở Bitsocial như thế nào."
+    },
+    "rpc": {
+      "title": "Forge RPC — Hosting cộng đồng mà bạn có thể rời đi",
+      "description": "Forge RPC sẽ giữ cho cộng đồng Bitsocial của bạn luôn trực tuyến trong khi bạn nắm khóa. Xem hai khóa hoạt động ra sao, bạn sẽ rời đi thế nào và vẫn có thể mất gì."
+    },
+    "why": {
+      "title": "Vì sao có Bitsocial Forge — Ai trả tiền, người đó nắm công tắc",
+      "description": "Reddit đã tiếp quản những cộng đồng đóng cửa để phản đối. Xem ai nắm công tắc trên các mạng mở khác và Bitsocial thay đổi điều gì."
+    },
+    "about": {
+      "title": "Giới thiệu Bitsocial Forge — Công ty hosting cho một mạng mở",
+      "description": "Ai điều hành Bitsocial Forge Inc., công ty vận hành những dịch vụ nào và cam kết điều gì với bạn."
+    }
+  },
+  "nav": {
+    "hosting": "Hosting",
+    "images": "Ảnh",
+    "why": "Lý do",
+    "docs": "Tài liệu",
+    "about": "Giới thiệu",
+    "home": "Trang chủ Bitsocial Forge",
+    "main": "Điều hướng chính",
+    "menu": "Menu",
+    "footer": "Chân trang"
+  },
+  "language": {
+    "label": "Ngôn ngữ",
+    "title": "Chọn ngôn ngữ",
+    "search": "Tìm kiếm ngôn ngữ...",
+    "noResults": "Không có ngôn ngữ phù hợp với tìm kiếm của bạn.",
+    "close": "Đóng"
+  },
+  "footer": {
+    "colophon": "Rèn trên giao thức mở <b>Bitsocial</b> · không có lệnh cấm toàn mạng · tự giữ khóa, không gửi gắm ai"
+  },
+  "status": {
+    "live": "Đang hoạt động",
+    "development": "Đang phát triển",
+    "preview": "Bản xem trước"
+  },
+  "home": {
+    "hero": {
+      "follow": "Theo dõi chúng tôi trên X",
+      "title": "Hosting một cú nhấp cho mạng xã hội <hot>không ai đóng cửa được</hot>",
+      "intro": "Chúng tôi đang xây dựng Forge RPC cho Bitsocial, một mạng mở nơi bạn có thể đổi nhà cung cấp hosting mà không mất cộng đồng. Hiện nay, chúng tôi host ảnh, video và lưu trữ các cuộc thảo luận cho <seedit>Seedit</seedit> và <fivechan>5chan</fivechan>.",
+      "services": "Xem các dịch vụ",
+      "how": "Cách hoạt động"
+    },
+    "why": {
+      "label": "Vì sao có Forge",
+      "title": "Con người gây dựng cộng đồng.\nNền tảng lại làm chủ.",
+      "reddit": "Tháng 6 năm 2023, 7.000 subreddit đồng loạt đóng cửa để phản đối một quyết định về giá. Reddit yêu cầu người kiểm duyệt mở lại, nếu không sẽ bị thay thế.",
+      "bitsocial": "Trên Bitsocial, không có công ty nào đứng trên người kiểm duyệt. Cộng đồng thuộc về người nắm khóa của nó.",
+      "more": "Đọc vì sao chúng tôi bắt đầu",
+      "platform": {
+        "title": "Trên một nền tảng",
+        "text": "Một công ty nắm công tắc. Họ có thể thay người kiểm duyệt hoặc đóng cửa một cộng đồng."
+      },
+      "owners": {
+        "title": "Trên Bitsocial",
+        "text": "Mỗi chủ sở hữu nắm công tắc của cộng đồng mình. Phía trên họ không còn công tắc nào khác."
+      }
+    },
+    "hosting": {
+      "title": "Đổi nhà cung cấp hosting.\nGiữ nguyên cộng đồng.",
+      "address": "Trên hầu hết các nền tảng, chuyển một diễn đàn đồng nghĩa với việc yêu cầu mọi người đăng ký lại. Trên Bitsocial, cộng đồng của bạn có địa chỉ riêng. Bạn nắm khóa quyết định ai sẽ host nó.",
+      "torrent": "Người đọc giúp chia sẻ bài đăng, gần giống như torrent. Nhưng vẫn cần một máy tính luôn trực tuyến. Chúng tôi đang xây dựng Forge RPC để bạn có thể thiết lập hosting chỉ với một cú nhấp và điều hành cộng đồng ngay từ điện thoại.",
+      "keysTitle": "Cách hoạt động của các khóa",
+      "keys": "Bạn sẽ nhận khóa neo một lần duy nhất để cất giữ ngoại tuyến. Forge sẽ không lưu khóa này. Mạng dùng nó để nhận diện cộng đồng của bạn. Một khóa riêng khác, gọi là khóa phát hành, cho phép Forge thay bạn ký các bản cập nhật thường ngày.",
+      "switch": "Để đổi nhà cung cấp hosting, bạn sẽ dùng khóa neo để ủy quyền cho một khóa phát hành mới. Khóa của Forge sẽ ngừng hoạt động. Bạn sẽ có thể xuất phần cài đặt, nội dung, nhật ký kiểm duyệt có chữ ký và lịch sử sở hữu.",
+      "more": "Đọc thêm về Forge RPC",
+      "example": {
+        "legend": "Thử đổi nơi đặt hosting trong ví dụ này",
+        "self": "Máy tính của bạn",
+        "forgeCaption": "Forge host s/gaming. Bạn giữ khóa.",
+        "selfCaption": "Bạn tự host s/gaming. Địa chỉ vẫn như cũ."
+      }
+    },
+    "preview": {
+      "title": "Đăng ký bằng email.\nSở hữu cộng đồng chỉ trong một bước.",
+      "steps": [
+        "Forge sẽ vận hành máy tính giữ cho cộng đồng của bạn luôn trực tuyến.",
+        "Không cần ví, cụm từ khôi phục hay tiện ích trình duyệt.",
+        "Bạn sẽ giữ khóa và có thể rời đi bất cứ lúc nào."
+      ],
+      "alt": "Hộp thoại đăng ký yêu cầu nhập email, tên hiển thị và mật khẩu",
+      "caption": "Đăng ký trong Seedit, từ bản xem trước của Forge RPC."
+    },
+    "layers": {
+      "label": "Vị trí của Forge",
+      "title": "Có ba tầng.\nChúng tôi vận hành một tầng.",
+      "text": "Các ứng dụng như Seedit và 5chan có mã nguồn mở. Mạng Bitsocial bên dưới chúng không có chủ sở hữu. Forge là một công ty hosting trên mạng đó: chúng tôi giữ cho các cộng đồng luôn trực tuyến, host ảnh, video và lưu trữ các cuộc thảo luận.",
+      "independent": "Bạn có thể dùng các ứng dụng và mạng này mà không cần chúng tôi.",
+      "apps": {
+        "title": "Ứng dụng",
+        "text": "Seedit, 5chan và nhiều ứng dụng khác. Mã nguồn mở."
+      },
+      "network": {
+        "title": "Mạng Bitsocial",
+        "text": "Một giao thức mở. Không công ty nào sở hữu."
+      },
+      "forge": "Hosting, ảnh, video và kho lưu trữ."
+    },
+    "services": {
+      "title": "Dịch vụ bạn có thể dùng ngay hôm nay",
+      "images": {
+        "alt": "Trang tải lên của Forge Images",
+        "text": "Chia sẻ ảnh, GIF hoặc video miễn phí. Tải lên từ 5chan hoặc trực tiếp trên Forge Images và nhận liên kết để đăng ở bất cứ đâu. Không cần tài khoản.",
+        "detailsTitle": "Quyền riêng tư, kiểm duyệt và giới hạn tệp",
+        "details": [
+          "Tệp không hết hạn. Chúng tôi kiểm tra tệp tải lên trước khi công khai và gỡ những tệp vi phạm quy tắc của chúng tôi hoặc pháp luật. Mỗi ứng dụng có thể tự chọn nhà cung cấp dịch vụ tải lên.",
+          "Hãy xóa siêu dữ liệu nhạy cảm trước khi tải lên. Chúng tôi loại bỏ chúng khỏi các ảnh và video được hỗ trợ khi có thể, nhưng GIF, SWF và những tệp chúng tôi không thể xử lý an toàn sẽ được giữ nguyên.",
+          "Giới hạn tải lên áp dụng như nhau cho mọi người. Không có gói trả phí hay phí theo từng tệp. Việc quyên góp hoặc trả tiền cho các dịch vụ khác của Forge không làm thay đổi quyền sử dụng, giới hạn hay cách chúng tôi xử lý tệp của bạn."
+        ],
+        "faq": "Kích thước tệp và FAQ về tải lên",
+        "client": "Thêm tính năng tải lên vào ứng dụng của bạn",
+        "action": "Tải tệp lên"
+      },
+      "boards": {
+        "alt": "Kết quả tìm kiếm “session” trong board /q/ trên 5archive",
+        "text": "Tìm một chủ đề cũ trên 5chan chỉ bằng một từ trong phần phản hồi. Hãy thử tìm <search>“session” trong /q/</search> để xem bài đăng gốc cùng với phản hồi đó.",
+        "action": "Tìm chủ đề"
+      },
+      "communities": {
+        "alt": "Kết quả tìm kiếm “pancakes” trên Seedit Archive",
+        "text": "Tra cứu bài đăng và bình luận từ các cộng đồng Seedit công khai sau khi chúng trôi khỏi bảng tin. Hãy thử <search>“pancakes”</search> để tìm cuộc thảo luận “Pancakes or waffles?”.",
+        "action": "Tìm bài đăng"
+      }
+    },
+    "company": {
+      "title": "Ai đứng sau Forge?",
+      "forge": "Bitsocial Forge Inc. là công ty hosting do Tom Casaburi, một trong những <team>nhà phát triển cốt lõi của Bitsocial</team>, sáng lập. Mục tiêu của chúng tôi là làm cho việc điều hành một cộng đồng dễ như lập một nhóm chat.",
+      "bitsocial": "Bản thân <bitsocial>Bitsocial</bitsocial> là một mạng mã nguồn mở. Không công ty nào sở hữu nó. Ai cũng có thể xây dựng ứng dụng, host một cộng đồng hoặc cạnh tranh với chúng tôi.",
+      "more": "Tìm hiểu thêm về công ty"
+    },
+    "paths": {
+      "title": "Bạn đến đây để làm gì?",
+      "run": {
+        "title": "Điều hành cộng đồng",
+        "text": "Hosting mà bạn có thể rời đi. Đang phát triển."
+      },
+      "build": {
+        "title": "Xây dựng ứng dụng",
+        "text": "Ứng dụng mở được chính những cộng đồng có trên Seedit và 5chan."
+      },
+      "use": {
+        "title": "Dùng ứng dụng",
+        "text": "Seedit là một diễn đàn. 5chan là một imageboard."
+      },
+      "work": {
+        "title": "Làm việc với chúng tôi",
+        "text": "Đọc mã nguồn của chúng tôi, rồi viết cho Tom."
+      }
+    }
+  },
+  "founder": {
+    "role": "Nhà sáng lập kiêm CEO, Bitsocial Forge"
+  },
+  "rpc": {
+    "title": "Chúng tôi vận hành máy tính. <hot>Cộng đồng vẫn là của bạn.</hot>",
+    "intro": "Forge RPC sẽ giữ cho cộng đồng Bitsocial trực tuyến suốt ngày đêm để bạn có thể điều hành từ điện thoại. Bạn nắm khóa quyết định ai host cộng đồng, và có thể chuyển nó đi nơi khác.",
+    "scene": {
+      "you": {
+        "title": "Bạn",
+        "text": "Điện thoại và khóa của bạn"
+      },
+      "forge": {
+        "title": "Forge",
+        "text": "Một máy tính luôn bật"
+      },
+      "readers": {
+        "title": "Người đọc",
+        "text": "Họ chuyển bài đăng cho nhau"
+      }
+    },
+    "host": {
+      "title": "Vì sao cộng đồng cần hosting",
+      "torrent": "Trên Bitsocial, người đọc giúp nhau chia sẻ bài đăng, gần giống như torrent. Chỉ còn lại một việc: phải có một máy tính luôn trực tuyến để nhận bài đăng mới, áp dụng quy tắc chống spam của cộng đồng và ký từng bản cập nhật.",
+      "computer": "Một máy tính nhỏ là đủ. <hardware>Một chiếc Raspberry Pi 4 có 2 GB bộ nhớ</hardware> chạy được vài cộng đồng nhỏ. Cái khó là giữ cho nó luôn bật và được cập nhật suốt nhiều năm. Khi máy tắt, cộng đồng ở chế độ chỉ đọc.",
+      "self": "Máy tính của bạn",
+      "need": {
+        "label": "Bạn cần gì",
+        "self": "Raspberry Pi hoặc máy chủ nhỏ, luôn bật",
+        "forge": "Một địa chỉ email"
+      },
+      "uptime": {
+        "label": "Duy trì và cập nhật",
+        "self": "Bạn",
+        "forge": "Forge"
+      },
+      "key": {
+        "label": "Ai nắm khóa neo",
+        "self": "Bạn",
+        "forge": "Bạn"
+      },
+      "close": {
+        "label": "Ai có thể đóng cộng đồng",
+        "self": "Chỉ bạn",
+        "forge": "Chỉ bạn. Nếu chúng tôi ngừng host, bạn có thể chuyển đi."
+      }
+    },
+    "keys": {
+      "title": "Hai khóa, một khóa để ngoại tuyến",
+      "intro": "Thuê hosting thường đồng nghĩa với việc trao đi quyền kiểm soát. Forge RPC chia quyền đó thành hai khóa, nên chiếc máy tính trực tuyến cả ngày không bao giờ giữ khóa quan trọng.",
+      "anchor": {
+        "title": "Khóa neo",
+        "text": "Bạn cất giữ ngoại tuyến. Địa chỉ cố định của cộng đồng được tạo ra từ khóa này."
+      },
+      "minter": {
+        "title": "Khóa phát hành",
+        "text": "Forge giữ khóa này với sự cho phép của bạn. Nó ký các bản cập nhật thường ngày."
+      },
+      "community": {
+        "title": "Cộng đồng của bạn",
+        "text": "Phía người đọc kiểm tra rằng mọi bản cập nhật đều được ký bằng khóa phát hành bạn đã chọn."
+      },
+      "replace": "Để thay chúng tôi, bạn dùng khóa neo ủy quyền cho một khóa phát hành khác. Khóa của chúng tôi ngừng hoạt động, còn địa chỉ mà người đọc đã biết vẫn giữ nguyên. Thiết kế này có tên là <spec>Delegated IPNS</spec>."
+    },
+    "leaving": {
+      "title": "Bạn sẽ rời đi như thế nào",
+      "steps": [
+        "Xuất phần cài đặt, bài đăng, nhật ký kiểm duyệt có chữ ký và lịch sử sở hữu.",
+        "Khởi động một nút trên máy tính của bạn, hoặc mở tài khoản ở một nhà cung cấp hosting khác.",
+        "Nhập dữ liệu đã xuất vào đó. Hosting mới sẽ tạo khóa phát hành của riêng mình.",
+        "Dùng khóa neo để ủy quyền cho khóa đó. Người đọc vẫn theo dõi cùng một địa chỉ."
+      ],
+      "note": "Chỉ bước đầu tiên cần đến chúng tôi. Nếu xuất dữ liệu thường xuyên, bạn có thể rời đi mà hoàn toàn không cần chúng tôi giúp."
+    },
+    "limits": {
+      "title": "Những gì bạn vẫn có thể mất",
+      "anchor": {
+        "title": "Khóa neo",
+        "text": "Bạn sẽ nhận khóa một lần và chúng tôi không lưu lại. Nếu làm mất, bạn không thể chuyển cộng đồng sang nhà cung cấp hosting khác."
+      },
+      "posts": {
+        "title": "Những bài đăng chưa từng xuất",
+        "text": "Khóa bảo vệ địa chỉ chứ không chứa các bài đăng. Nếu nhà cung cấp hosting biến mất, bản xuất gần nhất là thứ giúp bạn khôi phục lịch sử."
+      },
+      "time": {
+        "title": "Khoảng trống khi đổi hosting",
+        "text": "Khi không có hosting nào trực tuyến, cộng đồng ở chế độ chỉ đọc. Bạn có thể cho cộng đồng hoạt động trở lại bất cứ khi nào hosting mới sẵn sàng."
+      }
+    },
+    "launch": {
+      "title": "Khi nào bạn dùng được",
+      "text": "Forge RPC chưa mở cửa và chưa có giá. Một bản xem trước nội bộ đã cho phép đăng ký trong Seedit bằng email và mật khẩu.",
+      "follow": "Theo dõi ngày ra mắt trên X"
+    }
+  },
+  "why": {
+    "title": "Ai trả tiền, <hot>người đó nắm công tắc</hot>",
+    "intro": "Trên hầu hết các mạng xã hội, một công ty trả chi phí phục vụ mọi người đọc, nên họ có tiếng nói cuối cùng với mọi cộng đồng. Trên Bitsocial, không ai ở vị trí đó. Forge ra đời để việc điều hành một cộng đồng ở đó trở nên dễ dàng.",
+    "board": {
+      "open": "Mở",
+      "closed": "Đã đóng",
+      "company": "Công tắc của công ty",
+      "companyOn": "Một công tắc điều khiển cả năm cộng đồng. Hãy thử xem.",
+      "companyOff": "Một quyết định đã đóng cửa cả năm cộng đồng.",
+      "owner": "Công tắc của chủ sở hữu {name}",
+      "ownersOn": "Chủ sở hữu nào cũng có một công tắc. Hãy thử một cái.",
+      "ownersOff": "Chủ sở hữu chỉ có thể đóng cộng đồng của chính mình."
+    },
+    "reddit": {
+      "title": "Chuyện gì đã xảy ra trên Reddit",
+      "price": "Reddit thông báo sẽ bắt đầu thu phí API, thứ mà các ứng dụng bên thứ ba phụ thuộc vào.",
+      "dark": "Hàng nghìn subreddit chuyển sang riêng tư để phản đối. Hơn 7.000 subreddit tham gia.",
+      "warning": "Reddit nói với những người kiểm duyệt vẫn đóng cửa cộng đồng rằng <source>họ có thể bị thay thế</source>.",
+      "taken": "Reddit <source>tiếp quản r/malefashionadvice</source>, một trong những subreddit lớn nhất vẫn còn phản đối.",
+      "note": "Người kiểm duyệt đã gây dựng nên những cộng đồng đó, nhưng công tắc chưa bao giờ là của họ. Đọc <history>toàn bộ diễn biến</history> trên Wikipedia."
+    },
+    "networks": {
+      "title": "Mạng mở cũng có công tắc",
+      "text": "Trên các mạng mở khác, rốt cuộc vẫn có người phải trả tiền cho lưu lượng của tất cả mọi người, và người đó có thể tắt một cộng đồng. Câu hỏi cần đặt ra là điều gì khiến hóa đơn tăng lên.",
+      "legend": "Màu cam đánh dấu bên có thể tắt một cộng đồng.",
+      "network": "Mạng",
+      "cost": "Chi phí tăng theo",
+      "holder": "Ai nắm công tắc",
+      "fediverse": {
+        "cost": "Quy mô máy chủ",
+        "holder": "Quản trị viên máy chủ"
+      },
+      "bluesky": {
+        "cost": "Toàn bộ mạng",
+        "holder": "AppView"
+      },
+      "nostr": {
+        "cost": "Lưu lượng qua relay",
+        "holder": "Các relay và ứng dụng phổ biến"
+      },
+      "farcaster": {
+        "cost": "Toàn bộ mạng",
+        "holder": "Nhóm trình xác thực và các ứng dụng"
+      },
+      "bitsocial": {
+        "cost": "Một nút nhỏ cho mỗi chủ sở hữu",
+        "holder": "Chỉ chủ sở hữu, với cộng đồng của mình"
+      }
+    },
+    "bitsocial": {
+      "title": "Bitsocial thay đổi điều gì",
+      "owners": "Chủ sở hữu trả tiền cho cộng đồng của mình và không ai phải trả cho toàn bộ mạng. Người kiểm duyệt vẫn <moderation>xóa spam và đặt ra quy tắc</moderation> trong cộng đồng của họ. Không có cấp nào ở trên họ.",
+      "readers": "Mỗi cộng đồng chạy trên một máy tính nhỏ do chủ sở hữu chọn. Người đọc chuyển bài đăng cho nhau, nên một cộng đồng được yêu thích càng lớn thì càng có thêm năng lực phục vụ. BitTorrent đã hoạt động theo cách này hơn hai mươi năm.",
+      "swarm": "Máy tính của chủ sở hữu có màu cam. Người đọc mới kết nối với nhau chứ không chỉ với máy đó."
+    },
+    "forge": {
+      "title": "Điều gì ngăn Forge nắm công tắc",
+      "text": "Chiếc máy tính nhỏ đó vẫn phải luôn trực tuyến, mà đa số mọi người không muốn phải chăm sóc nó. Chúng tôi sẽ làm việc đó thay họ. Một công ty hosting có thể trở thành người gác cổng tiếp theo, nên thiết kế phải loại trừ khả năng đó.",
+      "key": {
+        "title": "Bạn giữ khóa",
+        "text": "Nhà cung cấp hosting làm việc với sự cho phép của bạn. Bạn có thể thay chúng tôi mà không cần hỏi. <keys>Cách hoạt động của các khóa</keys>"
+      },
+      "self": {
+        "title": "Bạn có thể tự host",
+        "text": "Phần mềm có mã nguồn mở và một chiếc Raspberry Pi chạy được vài cộng đồng."
+      },
+      "compete": {
+        "title": "Ai cũng có thể cạnh tranh với chúng tôi",
+        "text": "Bitsocial là một giao thức mở. Một công ty khác có thể cung cấp dịch vụ hosting tương tự và cộng đồng của bạn có thể chuyển sang đó."
+      },
+      "network": {
+        "title": "Mạng không cần chúng tôi",
+        "text": "Nếu Forge đóng cửa, các cộng đồng chúng tôi host sẽ ở chế độ chỉ đọc cho đến khi chủ sở hữu chuyển chúng đi. Mọi cộng đồng khác vẫn tiếp tục hoạt động."
+      }
+    }
+  },
+  "about": {
+    "title": "Công ty hosting <hot>cho một mạng mở</hot>",
+    "intro": "Bitsocial Forge Inc. vận hành các dịch vụ cho cộng đồng trên <bitsocial>Bitsocial</bitsocial>. Chúng tôi không sở hữu mạng này, và bạn có thể dùng nó mà không cần chúng tôi.",
+    "scene": {
+      "hosts": "Nhà cung cấp hosting khác",
+      "readers": "Người đọc"
+    },
+    "founder": {
+      "title": "Ai điều hành",
+      "text": "Tom cũng là đồng sáng lập và nhà phát triển cốt lõi của Bitsocial, dự án được phát triển từ đầu năm 2022. Không chỉ có Forge xây dựng mạng này. <team>Gặp gỡ tất cả những người đang góp sức</team>."
+    },
+    "services": {
+      "title": "Chúng tôi vận hành những gì",
+      "rpc": "Hosting giữ cho cộng đồng luôn trực tuyến trong khi chủ sở hữu vẫn giữ khóa.",
+      "images": "Tải ảnh, GIF và video lên miễn phí cho bài đăng trên 5chan và bất cứ nơi nào khác.",
+      "boards": "Tìm kiếm các chủ đề và phản hồi cũ trên 5chan.",
+      "communities": "Tìm kiếm bài đăng và bình luận từ các cộng đồng Seedit công khai."
+    },
+    "commitments": {
+      "title": "Những gì chúng tôi cam kết với bạn",
+      "key": {
+        "title": "Bạn giữ khóa của cộng đồng mình",
+        "text": "Chúng tôi host cộng đồng với sự cho phép của bạn, và bạn có thể chuyển nó đi nơi khác. <leaving>Bạn sẽ rời đi như thế nào</leaving>"
+      },
+      "free": {
+        "title": "Forge Images miễn phí",
+        "text": "Không có gói trả phí hay phí theo từng tệp. Trả tiền cho một dịch vụ khác của Forge sẽ không làm thay đổi giới hạn tải lên hay cách chúng tôi xử lý tệp của bạn."
+      },
+      "separate": {
+        "title": "Forge và Bitsocial luôn tách biệt",
+        "text": "Bitsocial có mã nguồn mở và không công ty nào sở hữu. Ai cũng có thể xây dựng trên đó, kể cả các đối thủ của chúng tôi."
+      }
+    },
+    "contact": {
+      "title": "Liên hệ",
+      "email": "Đặt câu hỏi hoặc cho chúng tôi biết bạn muốn xây dựng gì",
+      "github": "Đọc mã nguồn công khai của chúng tôi",
+      "x": "Theo dõi tin tức của chúng tôi"
+    }
+  }
+}

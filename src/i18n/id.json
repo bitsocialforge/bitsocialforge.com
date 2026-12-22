@@ -1,0 +1,371 @@
+{
+  "meta": {
+    "home": {
+      "title": "Bitsocial Forge — Hosting sekali klik untuk media sosial yang tak bisa ditutup siapa pun",
+      "description": "Bagikan media dengan Forge Images, telusuri arsip 5chan dan Seedit, dan lihat bagaimana Forge RPC akan menghosting komunitas di jaringan terbuka Bitsocial."
+    },
+    "rpc": {
+      "title": "Forge RPC — Hosting komunitas yang bisa Anda tinggalkan",
+      "description": "Forge RPC akan menjaga komunitas Bitsocial Anda tetap online, dengan kunci di tangan Anda. Lihat cara kerja kedua kunci, cara Anda pindah, dan apa yang masih bisa hilang."
+    },
+    "why": {
+      "title": "Mengapa Bitsocial Forge ada — Siapa yang membayar, dia yang memegang saklar",
+      "description": "Reddit mengambil alih komunitas yang tutup sebagai protes. Lihat siapa yang memegang saklar di jaringan terbuka lain dan apa yang diubah Bitsocial."
+    },
+    "about": {
+      "title": "Tentang Bitsocial Forge — Perusahaan hosting untuk jaringan terbuka",
+      "description": "Siapa yang menjalankan Bitsocial Forge Inc., layanan apa yang dikelolanya, dan janji apa yang bisa Anda tagih."
+    }
+  },
+  "nav": {
+    "hosting": "Hosting",
+    "images": "Gambar",
+    "why": "Alasan",
+    "docs": "Dokumentasi",
+    "about": "Tentang",
+    "home": "Beranda Bitsocial Forge",
+    "main": "Navigasi utama",
+    "menu": "Menu",
+    "footer": "Kaki halaman"
+  },
+  "language": {
+    "label": "Bahasa",
+    "title": "Pilih bahasa",
+    "search": "Cari bahasa...",
+    "noResults": "Tidak ada bahasa yang cocok dengan penelusuran Anda.",
+    "close": "Tutup"
+  },
+  "footer": {
+    "colophon": "Ditempa di atas protokol terbuka <b>Bitsocial</b> · tanpa larangan global · kunci di tangan sendiri, bukan titipan"
+  },
+  "status": {
+    "live": "Sudah tersedia",
+    "development": "Dalam pengembangan",
+    "preview": "Versi pratinjau"
+  },
+  "home": {
+    "hero": {
+      "follow": "Ikuti kami di X",
+      "title": "Hosting sekali klik untuk media sosial yang <hot>tak bisa ditutup siapa pun</hot>",
+      "intro": "Kami sedang membangun Forge RPC untuk Bitsocial, jaringan terbuka tempat Anda bisa berganti penyedia hosting tanpa kehilangan komunitas. Saat ini kami menghosting media dan mengarsipkan diskusi untuk <seedit>Seedit</seedit> dan <fivechan>5chan</fivechan>.",
+      "services": "Lihat layanan",
+      "how": "Cara kerjanya"
+    },
+    "why": {
+      "label": "Mengapa Forge ada",
+      "title": "Orang-orang membangun komunitas.\nPlatform yang memilikinya.",
+      "reddit": "Pada Juni 2023, 7.000 subreddit serentak menutup diri untuk memprotes satu keputusan harga. Reddit memberi tahu para moderator: buka kembali atau diganti.",
+      "bitsocial": "Di Bitsocial, tidak ada perusahaan di atas para moderator. Sebuah komunitas adalah milik siapa pun yang memegang kuncinya.",
+      "more": "Baca mengapa kami memulai",
+      "platform": {
+        "title": "Di sebuah platform",
+        "text": "Satu perusahaan memegang saklar. Ia bisa mengganti moderator atau menutup komunitas."
+      },
+      "owners": {
+        "title": "Di Bitsocial",
+        "text": "Setiap pemilik memegang saklar untuk komunitasnya sendiri. Tidak ada saklar lain di atas mereka."
+      }
+    },
+    "hosting": {
+      "title": "Ganti penyedia hosting.\nKomunitas tetap milik Anda.",
+      "address": "Di kebanyakan platform, memindahkan forum berarti meminta semua orang mendaftar ulang. Di Bitsocial, komunitas Anda punya alamat sendiri. Anda memegang kunci yang menentukan siapa yang menghostingnya.",
+      "torrent": "Pembaca ikut membagikan postingan, mirip torrent. Namun, tetap harus ada satu komputer yang selalu online. Kami sedang membangun Forge RPC agar Anda bisa menyiapkan hosting dengan sekali klik dan mengelola komunitas dari ponsel.",
+      "keysTitle": "Cara kerja kunci",
+      "keys": "Anda akan menerima kunci jangkar satu kali untuk disimpan secara offline. Forge tidak akan menyimpannya. Jaringan memakai kunci itu untuk mengenali komunitas Anda. Kunci lain yang terpisah, disebut kunci penerbit, memungkinkan Forge menandatangani pembaruan rutin atas nama Anda.",
+      "switch": "Untuk berganti penyedia hosting, Anda akan memakai kunci jangkar untuk mengesahkan kunci penerbit yang baru. Kunci milik Forge akan berhenti berfungsi. Anda akan bisa mengekspor pengaturan, konten, log moderasi yang ditandatangani, dan riwayat kepemilikan.",
+      "more": "Baca selengkapnya tentang Forge RPC",
+      "example": {
+        "legend": "Coba pindahkan hosting dalam contoh ini",
+        "self": "Komputer Anda",
+        "forgeCaption": "Forge menghosting s/gaming. Kuncinya Anda simpan.",
+        "selfCaption": "Anda menghosting s/gaming. Alamatnya tetap sama."
+      }
+    },
+    "preview": {
+      "title": "Daftar dengan email.\nMiliki komunitas dalam satu langkah.",
+      "steps": [
+        "Forge akan menjalankan komputer yang menjaga komunitas Anda tetap online.",
+        "Tanpa dompet kripto, frasa pemulihan, atau ekstensi browser.",
+        "Anda akan memegang kuncinya dan bisa pergi kapan saja."
+      ],
+      "alt": "Dialog pendaftaran yang meminta email, nama tampilan, dan kata sandi",
+      "caption": "Mendaftar di Seedit, dari versi pratinjau Forge RPC."
+    },
+    "layers": {
+      "label": "Posisi Forge",
+      "title": "Ada tiga lapisan.\nKami menjalankan satu di antaranya.",
+      "text": "Aplikasi seperti Seedit dan 5chan bersifat sumber terbuka. Jaringan Bitsocial di bawahnya tidak punya pemilik. Forge adalah perusahaan hosting di jaringan itu: kami menjaga komunitas tetap online, menghosting media, dan mengarsipkan diskusi.",
+      "independent": "Anda bisa memakai aplikasi dan jaringannya tanpa kami.",
+      "apps": {
+        "title": "Aplikasi",
+        "text": "Seedit, 5chan, dan lainnya. Sumber terbuka."
+      },
+      "network": {
+        "title": "Jaringan Bitsocial",
+        "text": "Protokol terbuka. Tidak dimiliki perusahaan mana pun."
+      },
+      "forge": "Hosting, media, dan arsip."
+    },
+    "services": {
+      "title": "Layanan yang bisa Anda pakai hari ini",
+      "images": {
+        "alt": "Halaman unggah Forge Images",
+        "text": "Bagikan gambar, GIF, atau video secara gratis. Unggah dari 5chan atau langsung di Forge Images, lalu dapatkan tautan yang bisa Anda pasang di mana saja. Tidak perlu akun.",
+        "detailsTitle": "Privasi, moderasi, dan batas file",
+        "details": [
+          "File tidak kedaluwarsa. Kami memeriksa unggahan sebelum menampilkannya ke publik dan menghapus file yang melanggar aturan kami atau hukum. Setiap aplikasi bebas memilih penyedia unggahannya sendiri.",
+          "Hapus metadata sensitif sebelum mengunggah. Kami membersihkannya dari gambar dan video yang didukung jika memungkinkan, tetapi GIF, SWF, dan file yang tidak bisa kami proses dengan aman dibiarkan apa adanya.",
+          "Batas unggahan berlaku sama untuk semua orang. Tidak ada paket berbayar atau biaya per file. Donasi dan pembayaran untuk layanan Forge lainnya tidak mengubah akses, batas, atau cara kami menangani file Anda."
+        ],
+        "faq": "Ukuran file dan FAQ unggahan",
+        "client": "Tambahkan fitur unggah ke aplikasi Anda sendiri",
+        "action": "Unggah file"
+      },
+      "boards": {
+        "alt": "Hasil pencarian “session” di board /q/ pada 5archive",
+        "text": "Temukan utas lama 5chan lewat satu kata saja dalam sebuah balasan. Coba cari <search>“session” di /q/</search> untuk melihat postingan aslinya berdampingan dengan balasannya.",
+        "action": "Cari utas"
+      },
+      "communities": {
+        "alt": "Hasil pencarian “pancakes” di Seedit Archive",
+        "text": "Cari postingan dan komentar dari komunitas publik Seedit setelah semuanya hilang dari feed. Coba <search>“pancakes”</search> untuk menemukan diskusi “Pancakes or waffles?”.",
+        "action": "Cari postingan"
+      }
+    },
+    "company": {
+      "title": "Siapa di balik Forge?",
+      "forge": "Bitsocial Forge Inc. adalah perusahaan hosting yang didirikan oleh Tom Casaburi, salah satu <team>pengembang inti Bitsocial</team>. Tujuan kami adalah membuat pengelolaan komunitas semudah memulai grup chat.",
+      "bitsocial": "<bitsocial>Bitsocial</bitsocial> sendiri adalah jaringan sumber terbuka. Tidak ada perusahaan yang memilikinya. Siapa pun bisa membuat aplikasi, menghosting komunitas, atau bersaing dengan kami.",
+      "more": "Selengkapnya tentang perusahaan"
+    },
+    "paths": {
+      "title": "Apa yang ingin Anda lakukan?",
+      "run": {
+        "title": "Mengelola komunitas",
+        "text": "Hosting yang bisa Anda tinggalkan. Dalam pengembangan."
+      },
+      "build": {
+        "title": "Membuat aplikasi",
+        "text": "Buka komunitas yang sama dengan Seedit dan 5chan."
+      },
+      "use": {
+        "title": "Memakai aplikasinya",
+        "text": "Seedit adalah forum. 5chan adalah imageboard."
+      },
+      "work": {
+        "title": "Bekerja dengan kami",
+        "text": "Baca kode kami, lalu tulis kepada Tom."
+      }
+    }
+  },
+  "founder": {
+    "role": "Pendiri & CEO Bitsocial Forge"
+  },
+  "rpc": {
+    "title": "Kami menjalankan komputernya. <hot>Komunitasnya tetap milik Anda.</hot>",
+    "intro": "Forge RPC akan menjaga komunitas Bitsocial tetap online sepanjang waktu, sehingga Anda bisa mengelolanya dari ponsel. Anda memegang kunci yang menentukan siapa yang menghostingnya, dan Anda bisa membawanya ke tempat lain.",
+    "scene": {
+      "you": {
+        "title": "Anda",
+        "text": "Ponsel dan kunci Anda"
+      },
+      "forge": {
+        "title": "Forge",
+        "text": "Komputer yang selalu menyala"
+      },
+      "readers": {
+        "title": "Pembaca",
+        "text": "Saling meneruskan postingan"
+      }
+    },
+    "host": {
+      "title": "Mengapa komunitas butuh hosting",
+      "torrent": "Di Bitsocial, para pembaca saling membagikan postingan, mirip torrent. Tinggal satu tugas: harus ada komputer yang selalu online untuk menerima postingan baru, menerapkan aturan antispam komunitas, dan menandatangani setiap pembaruan.",
+      "computer": "Komputer kecil pun cukup. Beberapa komunitas kecil muat di satu <hardware>Raspberry Pi 4 dengan memori 2 GB</hardware>. Yang sulit adalah menjaganya tetap menyala dan mutakhir selama bertahun-tahun. Selama komputer itu mati, komunitas hanya bisa dibaca.",
+      "self": "Komputer Anda sendiri",
+      "need": {
+        "label": "Yang Anda butuhkan",
+        "self": "Raspberry Pi atau server kecil yang selalu menyala",
+        "forge": "Alamat email"
+      },
+      "uptime": {
+        "label": "Uptime dan pembaruan",
+        "self": "Anda",
+        "forge": "Forge"
+      },
+      "key": {
+        "label": "Pemegang kunci jangkar",
+        "self": "Anda",
+        "forge": "Anda"
+      },
+      "close": {
+        "label": "Yang bisa menutup komunitas",
+        "self": "Hanya Anda",
+        "forge": "Hanya Anda. Jika kami berhenti menghostingnya, Anda bisa memindahkannya."
+      }
+    },
+    "keys": {
+      "title": "Dua kunci, satu disimpan offline",
+      "intro": "Memakai hosting biasanya berarti menyerahkan kendali. Forge RPC membagi kendali itu menjadi dua kunci, sehingga komputer yang online sepanjang hari tidak pernah memegang kunci yang paling penting.",
+      "anchor": {
+        "title": "Kunci jangkar",
+        "text": "Anda menyimpannya secara offline. Alamat permanen komunitas berasal dari kunci ini."
+      },
+      "minter": {
+        "title": "Kunci penerbit",
+        "text": "Dipegang Forge dengan izin Anda. Kunci ini menandatangani pembaruan rutin."
+      },
+      "community": {
+        "title": "Komunitas Anda",
+        "text": "Pembaca memeriksa bahwa setiap pembaruan ditandatangani dengan kunci penerbit yang Anda pilih."
+      },
+      "replace": "Untuk mengganti kami, Anda memakai kunci jangkar untuk mengesahkan kunci penerbit lain. Kunci kami berhenti berfungsi, sedangkan alamat yang dikenal pembaca tetap sama. Rancangan ini disebut <spec>Delegated IPNS</spec>."
+    },
+    "leaving": {
+      "title": "Cara Anda pindah nanti",
+      "steps": [
+        "Ekspor pengaturan, postingan, log moderasi yang ditandatangani, dan riwayat kepemilikan Anda.",
+        "Jalankan node di komputer Anda sendiri, atau buka akun di penyedia hosting lain.",
+        "Impor hasil ekspor itu di sana. Penyedia baru membuat kunci penerbitnya sendiri.",
+        "Gunakan kunci jangkar untuk mengesahkannya. Pembaca tetap mengikuti alamat yang sama."
+      ],
+      "note": "Hanya langkah pertama yang melibatkan kami. Jika rutin mengekspor, Anda bisa pindah tanpa bantuan kami sama sekali."
+    },
+    "limits": {
+      "title": "Yang masih bisa hilang",
+      "anchor": {
+        "title": "Kunci jangkar",
+        "text": "Anda akan menerimanya satu kali dan kami tidak akan menyimpannya. Jika hilang, Anda tidak bisa memindahkan komunitas ke penyedia hosting lain."
+      },
+      "posts": {
+        "title": "Postingan yang tak pernah Anda ekspor",
+        "text": "Kunci itu melindungi alamat, bukan menyimpan postingan. Jika penyedia hosting menghilang, hasil ekspor terakhir Anda yang akan mengembalikan riwayatnya."
+      },
+      "time": {
+        "title": "Jeda saat berganti hosting",
+        "text": "Tanpa hosting yang online, komunitas hanya bisa dibaca. Anda bisa menghidupkannya kembali kapan pun hosting baru siap."
+      }
+    },
+    "launch": {
+      "title": "Kapan Anda bisa memakainya",
+      "text": "Forge RPC belum dibuka dan harganya belum ditetapkan. Versi pratinjau tertutup sudah bisa menangani pendaftaran di Seedit dengan email dan kata sandi.",
+      "follow": "Ikuti peluncurannya di X"
+    }
+  },
+  "why": {
+    "title": "Siapa yang membayar, <hot>dia yang memegang saklar</hot>",
+    "intro": "Di kebanyakan jejaring sosial, satu perusahaan membayar biaya untuk melayani semua pembaca, sehingga keputusan akhir atas setiap komunitas ada di tangannya. Di Bitsocial, tidak ada yang berada di posisi itu. Forge ada agar mengelola komunitas di sana menjadi mudah.",
+    "board": {
+      "open": "Buka",
+      "closed": "Ditutup",
+      "company": "Saklar perusahaan",
+      "companyOn": "Satu saklar mengendalikan kelima komunitas. Cobalah.",
+      "companyOff": "Satu keputusan menutup kelimanya.",
+      "owner": "Saklar pemilik {name}",
+      "ownersOn": "Setiap pemilik punya saklar. Coba salah satunya.",
+      "ownersOff": "Pemilik hanya bisa menutup komunitasnya sendiri."
+    },
+    "reddit": {
+      "title": "Apa yang terjadi di Reddit",
+      "price": "Reddit mengumumkan akan mulai memungut biaya untuk API-nya, yang diandalkan aplikasi pihak ketiga.",
+      "dark": "Ribuan subreddit beralih menjadi privat sebagai protes. Lebih dari 7.000 ikut serta.",
+      "warning": "Reddit memberi tahu para moderator yang tetap menutup komunitasnya bahwa <source>mereka bisa diganti</source>.",
+      "taken": "Reddit <source>mengambil alih r/malefashionadvice</source>, salah satu subreddit terbesar yang masih memprotes.",
+      "note": "Para moderatorlah yang membangun komunitas-komunitas itu, tetapi saklarnya tidak pernah menjadi milik mereka. Baca <history>kisah lengkapnya</history> di Wikipedia."
+    },
+    "networks": {
+      "title": "Jaringan terbuka juga punya saklar",
+      "text": "Di jaringan terbuka lain, pada akhirnya tetap ada yang membayar lalu lintas semua orang, dan pihak itu bisa mematikan sebuah komunitas. Pertanyaannya: apa yang membuat tagihannya membesar?",
+      "legend": "Warna oranye menandai siapa yang bisa mematikan sebuah komunitas.",
+      "network": "Jaringan",
+      "cost": "Biaya naik seiring",
+      "holder": "Pemegang saklar",
+      "fediverse": {
+        "cost": "Ukuran instans",
+        "holder": "Admin instans"
+      },
+      "bluesky": {
+        "cost": "Seluruh jaringan",
+        "holder": "AppView"
+      },
+      "nostr": {
+        "cost": "Lalu lintas relay",
+        "holder": "Relay dan aplikasi populer"
+      },
+      "farcaster": {
+        "cost": "Seluruh jaringan",
+        "holder": "Kelompok validator dan aplikasi"
+      },
+      "bitsocial": {
+        "cost": "Satu node kecil per pemilik",
+        "holder": "Hanya pemilik, untuk komunitasnya sendiri"
+      }
+    },
+    "bitsocial": {
+      "title": "Apa yang diubah Bitsocial",
+      "owners": "Pemilik membayar untuk komunitasnya sendiri dan tidak ada yang membayar untuk seluruh jaringan. Moderator tetap <moderation>menghapus spam dan menetapkan aturan</moderation> di komunitas mereka. Tidak ada tingkat lain di atas mereka.",
+      "readers": "Setiap komunitas berjalan di satu komputer kecil yang dipilih pemiliknya. Pembaca saling meneruskan postingan, sehingga kapasitas komunitas yang populer ikut bertambah seiring pertumbuhannya. BitTorrent sudah bekerja seperti ini selama lebih dari dua puluh tahun.",
+      "swarm": "Komputer pemilik berwarna oranye. Pembaca baru terhubung satu sama lain, bukan hanya ke komputer itu."
+    },
+    "forge": {
+      "title": "Apa yang mencegah Forge memegang saklar",
+      "text": "Komputer kecil itu tetap harus online, dan kebanyakan orang tidak mau repot mengurusnya. Kami akan melakukannya untuk mereka. Perusahaan hosting bisa saja menjadi penjaga gerbang berikutnya, jadi rancangannya harus menutup kemungkinan itu.",
+      "key": {
+        "title": "Kuncinya Anda yang pegang",
+        "text": "Penyedia hosting bekerja dengan izin Anda. Anda bisa mengganti kami tanpa meminta izin. <keys>Cara kerja kunci</keys>"
+      },
+      "self": {
+        "title": "Anda bisa menghostingnya sendiri",
+        "text": "Perangkat lunaknya bersifat sumber terbuka dan beberapa komunitas muat di satu Raspberry Pi."
+      },
+      "compete": {
+        "title": "Siapa pun bisa bersaing dengan kami",
+        "text": "Bitsocial adalah protokol terbuka. Perusahaan lain bisa menawarkan hosting yang sama dan komunitas Anda bisa pindah ke sana."
+      },
+      "network": {
+        "title": "Jaringan ini tidak membutuhkan kami",
+        "text": "Jika Forge tutup, komunitas yang kami hosting hanya bisa dibaca sampai pemiliknya memindahkannya. Semua komunitas lain akan terus berjalan."
+      }
+    }
+  },
+  "about": {
+    "title": "Perusahaan hosting <hot>untuk jaringan terbuka</hot>",
+    "intro": "Bitsocial Forge Inc. menjalankan layanan untuk komunitas di <bitsocial>Bitsocial</bitsocial>. Jaringan itu bukan milik kami, dan Anda bisa memakainya tanpa kami.",
+    "scene": {
+      "hosts": "Penyedia hosting lain",
+      "readers": "Pembaca"
+    },
+    "founder": {
+      "title": "Siapa yang menjalankannya",
+      "text": "Tom juga salah satu pendiri dan pengembang inti Bitsocial, yang dikembangkan sejak awal 2022. Jaringan ini tidak dibangun oleh Forge saja. <team>Kenali semua orang yang mengerjakannya</team>."
+    },
+    "services": {
+      "title": "Yang kami jalankan",
+      "rpc": "Hosting yang menjaga komunitas tetap online, sementara kuncinya tetap dipegang pemiliknya.",
+      "images": "Unggah gambar, GIF, dan video gratis untuk postingan di 5chan dan di mana saja.",
+      "boards": "Pencarian utas dan balasan lama 5chan.",
+      "communities": "Pencarian postingan dan komentar dari komunitas publik Seedit."
+    },
+    "commitments": {
+      "title": "Janji kami yang bisa Anda tagih",
+      "key": {
+        "title": "Kunci komunitas tetap di tangan Anda",
+        "text": "Kami menghostingnya dengan izin Anda, dan Anda bisa membawanya ke tempat lain. <leaving>Cara Anda pindah nanti</leaving>"
+      },
+      "free": {
+        "title": "Forge Images gratis",
+        "text": "Tidak ada paket berbayar atau biaya per file. Membayar layanan Forge lainnya tidak akan mengubah batas unggahan atau cara kami menangani file Anda."
+      },
+      "separate": {
+        "title": "Forge dan Bitsocial tetap terpisah",
+        "text": "Bitsocial bersifat sumber terbuka dan tidak dimiliki perusahaan mana pun. Siapa pun bisa membangun di atasnya, termasuk para pesaing kami."
+      }
+    },
+    "contact": {
+      "title": "Hubungi kami",
+      "email": "Ajukan pertanyaan atau ceritakan apa yang ingin Anda bangun",
+      "github": "Baca kode publik kami",
+      "x": "Ikuti kabar terbaru kami"
+    }
+  }
+}
