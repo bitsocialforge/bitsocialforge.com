@@ -115,7 +115,7 @@
         "details": [
           "Bestanden verlopen niet. We controleren uploads voordat we ze openbaar maken en verwijderen bestanden die onze regels of de wet overtreden. Elke app kan zijn eigen uploadproviders kiezen.",
           "Verwijder gevoelige metadata voordat je iets uploadt. Waar mogelijk halen we die uit ondersteunde afbeeldingen en video’s, maar gifs, SWF’s en bestanden die we niet veilig kunnen verwerken blijven ongewijzigd.",
-          "De uploadlimieten gelten voor iedereen. Er zijn geen betaalde abonnementen of kosten per bestand. Donaties en betalingen voor andere diensten van Forge veranderen niets aan je toegang, je limieten of hoe we met je bestanden omgaan."
+          "De uploadlimieten gelden voor iedereen. Er zijn geen betaalde abonnementen of kosten per bestand. Donaties en betalingen voor andere diensten van Forge veranderen niets aan je toegang, je limieten of hoe we met je bestanden omgaan."
         ],
         "faq": "Bestandsgroottes en FAQ over uploaden",
         "client": "Voeg uploads toe aan je eigen app",
