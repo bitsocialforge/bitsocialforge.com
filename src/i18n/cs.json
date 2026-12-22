@@ -1,0 +1,371 @@
+{
+  "meta": {
+    "home": {
+      "title": "Bitsocial Forge — Hosting na jedno kliknutí pro sociální sítě, které nikdo nemůže vypnout",
+      "description": "Sdílejte média přes Forge Images, prohledávejte archivy 5chanu a Seeditu a podívejte se, jak bude Forge RPC hostovat komunity na otevřené síti Bitsocial."
+    },
+    "rpc": {
+      "title": "Forge RPC — Hosting komunit, ze kterého můžete odejít",
+      "description": "Forge RPC bude držet vaši komunitu na Bitsocialu online a klíč zůstane vám. Podívejte se, jak fungují dva klíče, jak odejdete a o co můžete i tak přijít."
+    },
+    "why": {
+      "title": "Proč existuje Bitsocial Forge — Kdo platí účet, má ruku na vypínači",
+      "description": "Reddit převzal komunity, které se na protest zavřely. Podívejte se, kdo má ruku na vypínači v jiných otevřených sítích a co mění Bitsocial."
+    },
+    "about": {
+      "title": "O Bitsocial Forge — Hostingová firma pro otevřenou síť",
+      "description": "Kdo vede Bitsocial Forge Inc., jaké služby firma provozuje a co po ní můžete chtít."
+    }
+  },
+  "nav": {
+    "hosting": "Hosting",
+    "images": "Obrázky",
+    "why": "Proč",
+    "docs": "Dokumentace",
+    "about": "O nás",
+    "home": "Úvodní stránka Bitsocial Forge",
+    "main": "Hlavní nabídka",
+    "menu": "Nabídka",
+    "footer": "Zápatí"
+  },
+  "language": {
+    "label": "Jazyk",
+    "title": "Vyberte jazyk",
+    "search": "Hledat jazyky...",
+    "noResults": "Vašemu vyhledávání neodpovídají žádné jazyky.",
+    "close": "Zavřít"
+  },
+  "footer": {
+    "colophon": "Ukováno na otevřeném protokolu <b>Bitsocial</b> · žádné globální zákazy · klíče ve vlastních rukou"
+  },
+  "status": {
+    "live": "V provozu",
+    "development": "Ve vývoji",
+    "preview": "Předběžná verze"
+  },
+  "home": {
+    "hero": {
+      "follow": "Sledujte nás na X",
+      "title": "Hosting na jedno kliknutí pro sociální sítě, <hot>které nikdo nemůže vypnout</hot>",
+      "intro": "Stavíme Forge RPC pro Bitsocial, otevřenou síť, kde můžete změnit hosting, aniž byste přišli o svou komunitu. Dnes hostujeme média a archivujeme diskuse pro <seedit>Seedit</seedit> a <fivechan>5chan</fivechan>.",
+      "services": "Prohlédnout služby",
+      "how": "Jak to funguje"
+    },
+    "why": {
+      "label": "Proč Forge existuje",
+      "title": "Komunity budují lidé.\nPlatformy je vlastní.",
+      "reddit": "V červnu 2023 zhaslo 7 000 subredditů na protest proti jedinému rozhodnutí o cenách. Reddit moderátorům vzkázal, ať znovu otevřou, nebo budou nahrazeni.",
+      "bitsocial": "Na Bitsocialu nad moderátory žádná firma není. Komunita patří tomu, kdo má její klíč.",
+      "more": "Přečtěte si, proč jsme začali",
+      "platform": {
+        "title": "Na platformě",
+        "text": "Ruku na vypínači má jediná firma. Může vyměnit moderátory nebo komunitu zavřít."
+      },
+      "owners": {
+        "title": "Na Bitsocialu",
+        "text": "Každý vlastník má vypínač od své vlastní komunity. Nad nimi už žádný další není."
+      }
+    },
+    "hosting": {
+      "title": "Změňte hosting.\nKomunita vám zůstane.",
+      "address": "Na většině platforem se při stěhování fóra musí všichni znovu zaregistrovat. Na Bitsocialu má vaše komunita vlastní adresu. Vy máte klíč, který rozhoduje o tom, kdo ji hostuje.",
+      "torrent": "Čtenáři pomáhají sdílet příspěvky podobně jako u torrentu. Jeden počítač ale musí zůstat pořád online. Stavíme Forge RPC, abyste si mohli hosting zařídit na jedno kliknutí a vést komunitu z telefonu.",
+      "keysTitle": "Jak fungují klíče",
+      "keys": "Jednou dostanete kotevní klíč, který si uložíte offline. Forge si ho ukládat nebude. Síť podle něj pozná vaši komunitu. Druhý klíč, takzvaný podpisový, umožní Forge podepisovat za vás běžné aktualizace.",
+      "switch": "Až budete chtít změnit hosting, kotevním klíčem schválíte nový podpisový klíč. Klíč, který má Forge, tím přestane fungovat. Budete si moci exportovat nastavení, obsah, podepsané záznamy moderace a historii vlastnictví.",
+      "more": "Více o Forge RPC",
+      "example": {
+        "legend": "Vyzkoušejte si změnu hostingu na tomto příkladu",
+        "self": "Váš počítač",
+        "forgeCaption": "Forge hostuje s/gaming. Klíč zůstává vám.",
+        "selfCaption": "s/gaming hostujete vy. Adresa zůstává stejná."
+      }
+    },
+    "preview": {
+      "title": "Zaregistrujte se e-mailem.\nVlastní komunita v jednom kroku.",
+      "steps": [
+        "Forge se bude starat o počítač, který drží vaši komunitu online.",
+        "Žádná kryptopeněženka, záložní fráze ani rozšíření prohlížeče.",
+        "Klíč zůstane vám a odejít budete moci kdykoli."
+      ],
+      "alt": "Registrační okno, které chce e-mail, zobrazované jméno a heslo",
+      "caption": "Registrace v Seeditu, z předběžné verze Forge RPC."
+    },
+    "layers": {
+      "label": "Kam patří Forge",
+      "title": "Tři vrstvy.\nMy provozujeme jednu.",
+      "text": "Aplikace jako Seedit a 5chan jsou open source. Síť Bitsocial pod nimi žádného vlastníka nemá. Forge je hostingová firma na této síti: držíme komunity online, hostujeme média a archivujeme diskuse.",
+      "independent": "Aplikace i síť můžete používat bez nás.",
+      "apps": {
+        "title": "Aplikace",
+        "text": "Seedit, 5chan a další. Open source."
+      },
+      "network": {
+        "title": "Síť Bitsocial",
+        "text": "Otevřený protokol. Žádná firma ho nevlastní."
+      },
+      "forge": "Hosting, média a archivy."
+    },
+    "services": {
+      "title": "Služby, které můžete používat už dnes",
+      "images": {
+        "alt": "Stránka pro nahrávání na Forge Images",
+        "text": "Sdílejte zdarma obrázek, GIF nebo video. Nahrajte ho z 5chanu nebo přímo na Forge Images a získáte odkaz, který můžete vložit kamkoli. Účet nepotřebujete.",
+        "detailsTitle": "Soukromí, moderování a limity souborů",
+        "details": [
+          "Soubory nemají datum vypršení. Nahrané soubory kontrolujeme, než je zveřejníme, a odstraňujeme ty, které porušují naše pravidla nebo zákon. Každá aplikace si může zvolit vlastní služby pro nahrávání.",
+          "Před nahráním odstraňte citlivá metadata. Z podporovaných obrázků a videí je mažeme, kde to jde, ale soubory GIF a SWF a soubory, které neumíme bezpečně zpracovat, zůstávají beze změny.",
+          "Limity pro nahrávání platí pro všechny. Neexistují žádné placené tarify ani poplatky za soubor. Dary a platby za jiné služby Forge nemění váš přístup, limity ani to, jak s vašimi soubory zacházíme."
+        ],
+        "faq": "Velikosti souborů a FAQ k nahrávání",
+        "client": "Přidejte nahrávání do vlastní aplikace",
+        "action": "Nahrát soubor"
+      },
+      "boards": {
+        "alt": "Výsledky hledání slova „session“ na boardu /q/ v 5archive",
+        "text": "Najděte staré vlákno z 5chanu podle jediného slova v odpovědi. Zkuste vyhledat <search>„session“ na /q/</search> a vedle odpovědi uvidíte i původní příspěvek.",
+        "action": "Hledat ve vláknech"
+      },
+      "communities": {
+        "alt": "Výsledky hledání slova „pancakes“ v Seedit Archive",
+        "text": "Dohledejte příspěvky a komentáře z veřejných komunit na Seeditu i poté, co zmizí z aktuálního výpisu. Zkuste <search>„pancakes“</search> a najdete diskusi „Pancakes or waffles?“.",
+        "action": "Hledat v příspěvcích"
+      }
+    },
+    "company": {
+      "title": "Kdo stojí za Forge?",
+      "forge": "Bitsocial Forge Inc. je hostingová firma, kterou založil Tom Casaburi, jeden z <team>hlavních vývojářů Bitsocialu</team>. Naším cílem je, aby vést komunitu bylo stejně snadné jako založit skupinový chat.",
+      "bitsocial": "Samotný <bitsocial>Bitsocial</bitsocial> je open-source síť. Žádná firma ji nevlastní. Kdokoli může vytvořit aplikaci, hostovat komunitu nebo nám konkurovat.",
+      "more": "Více o firmě"
+    },
+    "paths": {
+      "title": "Co vás sem přivádí?",
+      "run": {
+        "title": "Veďte komunitu",
+        "text": "Hosting, ze kterého můžete odejít. Ve vývoji."
+      },
+      "build": {
+        "title": "Vytvořte aplikaci",
+        "text": "Otevře stejné komunity jako Seedit a 5chan."
+      },
+      "use": {
+        "title": "Používejte aplikace",
+        "text": "Seedit je fórum. 5chan je imageboard."
+      },
+      "work": {
+        "title": "Pracujte s námi",
+        "text": "Přečtěte si náš kód a pak napište Tomovi."
+      }
+    }
+  },
+  "founder": {
+    "role": "Zakladatel a CEO, Bitsocial Forge"
+  },
+  "rpc": {
+    "title": "O počítač se staráme my. <hot>Komunita zůstává vám.</hot>",
+    "intro": "Forge RPC bude držet komunitu na Bitsocialu online nepřetržitě, takže ji můžete vést z telefonu. Máte klíč, který rozhoduje o tom, kdo ji hostuje, a můžete ji přenést jinam.",
+    "scene": {
+      "you": {
+        "title": "Vy",
+        "text": "Váš telefon a váš klíč"
+      },
+      "forge": {
+        "title": "Forge",
+        "text": "Počítač, který je pořád zapnutý"
+      },
+      "readers": {
+        "title": "Čtenáři",
+        "text": "Předávají si příspěvky mezi sebou"
+      }
+    },
+    "host": {
+      "title": "Proč komunita potřebuje hosting",
+      "torrent": "Na Bitsocialu si čtenáři pomáhají sdílet příspěvky mezi sebou, podobně jako u torrentu. Zbývá jeden úkol: nějaký počítač musí zůstat online, aby přijímal nové příspěvky, uplatňoval pravidla komunity proti spamu a podepisoval každou aktualizaci.",
+      "computer": "Může to být malý počítač. Na <hardware>Raspberry Pi 4 s 2 GB paměti</hardware> se vejde několik malých komunit. Těžké je udržet ho zapnutý a aktuální celé roky. Když je vypnutý, je komunita jen pro čtení.",
+      "self": "Váš vlastní počítač",
+      "need": {
+        "label": "Co potřebujete",
+        "self": "Raspberry Pi nebo malý server, stále zapnutý",
+        "forge": "E-mailovou adresu"
+      },
+      "uptime": {
+        "label": "Provoz a aktualizace",
+        "self": "Vy",
+        "forge": "Forge"
+      },
+      "key": {
+        "label": "Kdo má kotevní klíč",
+        "self": "Vy",
+        "forge": "Vy"
+      },
+      "close": {
+        "label": "Kdo může komunitu zavřít",
+        "self": "Jen vy",
+        "forge": "Jen vy. Když ji přestaneme hostovat, můžete ji přesunout."
+      }
+    },
+    "keys": {
+      "title": "Dva klíče, jeden z nich offline",
+      "intro": "Hosting obvykle znamená předat kontrolu někomu jinému. Forge RPC ji rozděluje mezi dva klíče, takže počítač, který je celý den online, nikdy nemá ten, na kterém opravdu záleží.",
+      "anchor": {
+        "title": "Kotevní klíč",
+        "text": "Máte ho uložený offline. Vychází z něj trvalá adresa komunity."
+      },
+      "minter": {
+        "title": "Podpisový klíč",
+        "text": "Má ho Forge, s vaším svolením. Podepisuje běžné aktualizace."
+      },
+      "community": {
+        "title": "Vaše komunita",
+        "text": "Čtenáři ověřují, že každou aktualizaci podepsal podpisový klíč, který jste zvolili."
+      },
+      "replace": "Když nás budete chtít nahradit, kotevním klíčem schválíte jiný podpisový klíč. Ten náš přestane fungovat a adresa, kterou vaši čtenáři znají, zůstane stejná. Toto řešení se jmenuje <spec>Delegated IPNS</spec>."
+    },
+    "leaving": {
+      "title": "Jak od nás odejdete",
+      "steps": [
+        "Exportujte nastavení, příspěvky, podepsané záznamy moderace a historii vlastnictví.",
+        "Spusťte uzel na vlastním počítači nebo si založte účet u jiného poskytovatele.",
+        "Tam export naimportujte. Nový poskytovatel si vytvoří vlastní podpisový klíč.",
+        "Schvalte ho svým kotevním klíčem. Čtenáři sledují stejnou adresu."
+      ],
+      "note": "Nás se týká jen první krok. Pokud budete exportovat pravidelně, mohli byste odejít úplně bez naší pomoci."
+    },
+    "limits": {
+      "title": "O co můžete i tak přijít",
+      "anchor": {
+        "title": "Kotevní klíč",
+        "text": "Dostanete ho jednou a my si ho ukládat nebudeme. Pokud ho ztratíte, nemůžete komunitu přesunout k jinému poskytovateli."
+      },
+      "posts": {
+        "title": "Příspěvky, které jste neexportovali",
+        "text": "Klíč chrání adresu. Příspěvky neobsahuje. Pokud poskytovatel zmizí, historii vám vrátí váš poslední export."
+      },
+      "time": {
+        "title": "Čas mezi dvěma poskytovateli",
+        "text": "Když komunitu nikdo nedrží online, je jen pro čtení. Oživit ji můžete, jakmile bude nový poskytovatel připravený."
+      }
+    },
+    "launch": {
+      "title": "Kdy to budete moci používat",
+      "text": "Forge RPC ještě není otevřené a ceny nejsou stanovené. Neveřejná předběžná verze už zvládá registraci v Seeditu pomocí e-mailu a hesla.",
+      "follow": "Sledujte spuštění na X"
+    }
+  },
+  "why": {
+    "title": "Kdo platí účet, <hot>má ruku na vypínači</hot>",
+    "intro": "Na většině sociálních sítí platí jedna firma za to, že se obsah dostane ke každému čtenáři, a proto má poslední slovo o každé komunitě. Na Bitsocialu v takové pozici není nikdo. Forge existuje proto, aby tam bylo snadné komunitu vést.",
+    "board": {
+      "open": "Otevřená",
+      "closed": "Zavřená",
+      "company": "Vypínač firmy",
+      "companyOn": "Jeden vypínač ovládá všech pět komunit. Vyzkoušejte ho.",
+      "companyOff": "Jediné rozhodnutí zavřelo všech pět.",
+      "owner": "Vypínač vlastníka komunity {name}",
+      "ownersOn": "Každý vlastník má svůj vypínač. Vyzkoušejte některý.",
+      "ownersOff": "Vlastník může zavřít jen svou vlastní komunitu."
+    },
+    "reddit": {
+      "title": "Co se stalo na Redditu",
+      "price": "Reddit oznamuje, že začne účtovat poplatky za své API, na kterém závisejí aplikace třetích stran.",
+      "dark": "Tisíce subredditů se na protest přepínají do soukromého režimu. Zapojuje se jich přes 7 000.",
+      "warning": "Reddit sděluje moderátorům, kteří nechávají zavřeno, že <source>mohou být nahrazeni</source>.",
+      "taken": "Reddit <source>přebírá r/malefashionadvice</source>, jeden z největších subredditů, které stále protestují.",
+      "note": "Ty komunity vybudovali moderátoři, ale vypínač nikdy nepatřil jim. Přečtěte si <history>celý příběh</history> na Wikipedii."
+    },
+    "networks": {
+      "title": "Otevřené sítě mají vypínač také",
+      "text": "I v jiných otevřených sítích nakonec někdo platí za provoz všech ostatních a ten někdo může komunitu vypnout. Otázka zní, co ten účet zvyšuje.",
+      "legend": "Oranžová označuje toho, kdo může komunitu vypnout.",
+      "network": "Síť",
+      "cost": "Co zvyšuje náklady",
+      "holder": "Kdo má vypínač",
+      "fediverse": {
+        "cost": "Velikost instance",
+        "holder": "Správce instance"
+      },
+      "bluesky": {
+        "cost": "Celá síť",
+        "holder": "AppView"
+      },
+      "nostr": {
+        "cost": "Provoz přes relaye",
+        "holder": "Oblíbené relaye a aplikace"
+      },
+      "farcaster": {
+        "cost": "Celá síť",
+        "holder": "Validátoři a aplikace"
+      },
+      "bitsocial": {
+        "cost": "Jeden malý uzel na vlastníka",
+        "holder": "Jen vlastník, a to u své komunity"
+      }
+    },
+    "bitsocial": {
+      "title": "Co mění Bitsocial",
+      "owners": "Vlastníci platí za svou vlastní komunitu a za celou síť neplatí nikdo. Moderátoři ve své komunitě dál <moderation>odstraňují spam a určují pravidla</moderation>. Žádná úroveň nad nimi není.",
+      "readers": "Každá komunita běží na jednom malém počítači, který si její vlastník zvolí. Čtenáři si příspěvky předávají mezi sebou, takže oblíbená komunita s růstem získává i kapacitu. BitTorrent takhle funguje už více než dvacet let.",
+      "swarm": "Počítač vlastníka je oranžový. Noví čtenáři se připojují k němu i k sobě navzájem."
+    },
+    "forge": {
+      "title": "Co brání Forge v tom, aby mělo ruku na vypínači",
+      "text": "Ten malý počítač musí pořád zůstat online a většina lidí se o žádný starat nechce. Uděláme to za ně. Z hostingové firmy by se mohl stát další strážce přístupu, takže to musí vyloučit už samotný návrh.",
+      "key": {
+        "title": "Klíč zůstává vám",
+        "text": "Poskytovatel pracuje s vaším svolením. Můžete nás nahradit bez ptaní. <keys>Jak fungují klíče</keys>"
+      },
+      "self": {
+        "title": "Můžete hostovat sami",
+        "text": "Software je open source a na Raspberry Pi se vejde několik komunit."
+      },
+      "compete": {
+        "title": "Konkurovat nám může kdokoli",
+        "text": "Bitsocial je otevřený protokol. Stejný hosting může nabídnout i jiná firma a vaše komunita k ní může přejít."
+      },
+      "network": {
+        "title": "Síť nás nepotřebuje",
+        "text": "Kdyby Forge skončilo, komunity, které hostujeme, by byly jen pro čtení, dokud by je jejich vlastníci nepřesunuli. Všechny ostatní by fungovaly dál."
+      }
+    }
+  },
+  "about": {
+    "title": "Hostingová firma <hot>pro otevřenou síť</hot>",
+    "intro": "Bitsocial Forge Inc. provozuje služby pro komunity na <bitsocial>Bitsocialu</bitsocial>. Síť nevlastníme a můžete ji používat bez nás.",
+    "scene": {
+      "hosts": "Jiní poskytovatelé",
+      "readers": "Čtenáři"
+    },
+    "founder": {
+      "title": "Kdo firmu vede",
+      "text": "Tom je také spoluzakladatelem a hlavním vývojářem Bitsocialu, který se vyvíjí od začátku roku 2022. Síť nebuduje jen Forge, ale i řada dalších lidí. <team>Seznamte se se všemi, kdo na ní pracují</team>."
+    },
+    "services": {
+      "title": "Co provozujeme",
+      "rpc": "Hosting, který drží komunitu online, zatímco klíč zůstává vlastníkovi.",
+      "images": "Bezplatné nahrávání obrázků, GIFů a videí do příspěvků na 5chanu i kdekoli jinde.",
+      "boards": "Hledejte stará vlákna a odpovědi z 5chanu.",
+      "communities": "Hledejte příspěvky a komentáře z veřejných komunit na Seeditu."
+    },
+    "commitments": {
+      "title": "Co po nás můžete chtít",
+      "key": {
+        "title": "Klíč ke komunitě zůstává vám",
+        "text": "Hostujeme ji s vaším svolením a můžete ji přenést jinam. <leaving>Jak od nás odejdete</leaving>"
+      },
+      "free": {
+        "title": "Forge Images je zdarma",
+        "text": "Neexistují žádné placené tarify ani poplatky za soubor. Placení za jinou službu Forge nezmění vaše limity pro nahrávání ani to, jak s vašimi soubory zacházíme."
+      },
+      "separate": {
+        "title": "Forge a Bitsocial zůstávají oddělené",
+        "text": "Bitsocial je open source a žádná firma ho nevlastní. Stavět na něm může kdokoli, včetně naší konkurence."
+      }
+    },
+    "contact": {
+      "title": "Ozvěte se nám",
+      "email": "Zeptejte se nebo nám napište, co byste vytvořili",
+      "github": "Přečtěte si náš veřejný kód",
+      "x": "Sledujte naše novinky"
+    }
+  }
+}

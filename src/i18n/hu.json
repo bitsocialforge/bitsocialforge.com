@@ -1,0 +1,371 @@
+{
+  "meta": {
+    "home": {
+      "title": "Bitsocial Forge — Egykattintásos hosting közösségi médiához, amelyet senki sem állíthat le",
+      "description": "Ossz meg médiát a Forge Images oldalán, keress az 5chan és a Seedit archívumában, és nézd meg, hogyan tart majd online közösségeket a Forge RPC a nyílt Bitsocialon."
+    },
+    "rpc": {
+      "title": "Forge RPC — Közösségi hosting, amelyet otthagyhatsz",
+      "description": "A Forge RPC online tartja majd a Bitsocial-közösségedet, a kulcs nálad marad. Nézd meg, hogyan működik a két kulcs, hogyan távozhatsz majd, és mit veszíthetsz el."
+    },
+    "why": {
+      "title": "Miért létezik a Bitsocial Forge — Aki fizeti a számlát, annál van a kapcsoló",
+      "description": "A Reddit átvette a tiltakozásul bezárt közösségeket. Nézd meg, kinél van a kapcsoló más nyílt hálózatokon, és min változtat a Bitsocial."
+    },
+    "about": {
+      "title": "A Bitsocial Forge-ról — Hostingcég egy nyílt hálózathoz",
+      "description": "Ki vezeti a Bitsocial Forge Inc.-et, milyen szolgáltatásokat üzemeltet, és mit kérhetsz számon rajta."
+    }
+  },
+  "nav": {
+    "hosting": "Hosting",
+    "images": "Képek",
+    "why": "Miért",
+    "docs": "Dokumentáció",
+    "about": "Rólunk",
+    "home": "A Bitsocial Forge kezdőlapja",
+    "main": "Főmenü",
+    "menu": "Menü",
+    "footer": "Lábléc"
+  },
+  "language": {
+    "label": "Nyelv",
+    "title": "Nyelv kiválasztása",
+    "search": "Nyelvek keresése...",
+    "noResults": "Egyetlen nyelv sem felel meg a keresésnek.",
+    "close": "Bezárás"
+  },
+  "footer": {
+    "colophon": "A nyílt <b>Bitsocial</b> protokollra kovácsolva · nincsenek globális kitiltások · kulcsok saját kézben"
+  },
+  "status": {
+    "live": "Működik",
+    "development": "Fejlesztés alatt",
+    "preview": "Előzetes verzió"
+  },
+  "home": {
+    "hero": {
+      "follow": "Kövess minket az X-en",
+      "title": "Egykattintásos hosting közösségi médiához, <hot>amelyet senki sem állíthat le</hot>",
+      "intro": "A Forge RPC-t a Bitsocialhoz építjük, egy nyílt hálózathoz, ahol úgy válthatsz szolgáltatót, hogy közben nem veszíted el a közösségedet. Ma médiafájlokat tárolunk és beszélgetéseket archiválunk a <seedit>Seedit</seedit> és az <fivechan>5chan</fivechan> számára.",
+      "services": "Szolgáltatásaink",
+      "how": "Hogyan működik"
+    },
+    "why": {
+      "label": "Miért létezik a Forge",
+      "title": "A közösségeket emberek építik.\nA platformok birtokolják őket.",
+      "reddit": "2023 júniusában 7000 subreddit sötétült el, tiltakozásul egyetlen árazási döntés ellen. A Reddit közölte a moderátorokkal: vagy újranyitnak, vagy leváltják őket.",
+      "bitsocial": "A Bitsocialon nincs cég a moderátorok fölött. A közösség azé, akinél a kulcsa van.",
+      "more": "Olvasd el, miért kezdtünk bele",
+      "platform": {
+        "title": "Egy platformon",
+        "text": "Egyetlen cégnél van a kapcsoló. Leválthatja a moderátorokat, vagy bezárhat egy közösséget."
+      },
+      "owners": {
+        "title": "A Bitsocialon",
+        "text": "Minden tulajdonosnál ott van a saját közösségének kapcsolója. Fölöttük nincs másik."
+      }
+    },
+    "hosting": {
+      "title": "Válts szolgáltatót.\nTartsd meg a közösségedet.",
+      "address": "A legtöbb platformon egy fórum költöztetésekor mindenkinek újra kell regisztrálnia. A Bitsocialon a közösségednek saját címe van. Nálad van a kulcs, amely eldönti, melyik szolgáltatónál fut.",
+      "torrent": "Az olvasók segítenek megosztani a bejegyzéseket, nagyjából úgy, mint egy torrentnél. Egy számítógépnek azonban mindig online kell maradnia. Azért építjük a Forge RPC-t, hogy egy kattintással megoldhasd a hostingot, és a telefonodról vezethesd a közösségedet.",
+      "keysTitle": "Hogyan működnek a kulcsok",
+      "keys": "Egyszer kapsz majd egy horgonykulcsot, amelyet offline kell őrizned. A Forge nem fogja eltárolni. A hálózat e kulcs alapján azonosítja a közösségedet. Egy másik kulccsal, az aláírókulccsal a Forge a nevedben írhatja alá a rendszeres frissítéseket.",
+      "switch": "Ha szolgáltatót váltasz, a horgonykulcsoddal engedélyezel majd egy új aláírókulcsot. A Forge kulcsa ekkor érvényét veszti. Exportálhatod majd a beállításaidat, a tartalmaidat, az aláírt moderálási naplókat és a tulajdonlás előzményeit.",
+      "more": "Bővebben a Forge RPC-ről",
+      "example": {
+        "legend": "Próbáld ki a szolgáltatóváltást ezen a példán",
+        "self": "A saját géped",
+        "forgeCaption": "Az s/gaming a Forge gépén fut. A kulcs nálad marad.",
+        "selfCaption": "Az s/gaming a saját gépeden fut. A címe ugyanaz marad."
+      }
+    },
+    "preview": {
+      "title": "Regisztrálj e-maillel.\nEgy lépésben saját közösséged lesz.",
+      "steps": [
+        "A Forge üzemelteti majd a gépet, amely online tartja a közösségedet.",
+        "Nem kell kriptotárca, helyreállító kifejezés vagy böngészőbővítmény.",
+        "A kulcs nálad marad majd, és bármikor továbbállhatsz."
+      ],
+      "alt": "Regisztrációs ablak, amely e-mail-címet, megjelenített nevet és jelszót kér",
+      "caption": "Regisztráció a Seeditben, a Forge RPC előzetes verziójából."
+    },
+    "layers": {
+      "label": "Hol a helye a Forge-nak",
+      "title": "Három réteg.\nAz egyiket mi üzemeltetjük.",
+      "text": "Az olyan alkalmazások, mint a Seedit és az 5chan, nyílt forráskódúak. Az alattuk lévő Bitsocial-hálózatnak nincs tulajdonosa. A Forge egy hostingcég ezen a hálózaton: közösségeket tartunk online, médiát tárolunk és beszélgetéseket archiválunk.",
+      "independent": "Az alkalmazásokat és a hálózatot nélkülünk is használhatod.",
+      "apps": {
+        "title": "Alkalmazások",
+        "text": "Seedit, 5chan és mások. Nyílt forráskóddal."
+      },
+      "network": {
+        "title": "Bitsocial-hálózat",
+        "text": "Nyílt protokoll. Egyetlen cég sem birtokolja."
+      },
+      "forge": "Hosting, média és archívumok."
+    },
+    "services": {
+      "title": "Szolgáltatások, amelyeket már ma használhatsz",
+      "images": {
+        "alt": "A Forge Images feltöltési oldala",
+        "text": "Ossz meg ingyen egy képet, GIF-et vagy videót. Tölts fel az 5chanről vagy közvetlenül a Forge Images oldalán, és kapsz egy linket, amelyet bárhol közzétehetsz. Fiók nem szükséges.",
+        "detailsTitle": "Adatvédelem, moderálás és fájlkorlátok",
+        "details": [
+          "A fájlok nem járnak le. A feltöltéseket ellenőrizzük, mielőtt nyilvánossá tennénk őket, és eltávolítjuk a szabályainkat vagy a törvényt sértő fájlokat. Minden alkalmazás maga választhatja meg a feltöltési szolgáltatóit.",
+          "Feltöltés előtt távolítsd el az érzékeny metaadatokat. A támogatott képekből és videókból mi is töröljük őket, ha lehetséges, de a GIF- és SWF-fájlok, valamint a biztonságosan fel nem dolgozható fájlok változatlanok maradnak.",
+          "A feltöltési korlátok mindenkire érvényesek. Nincsenek fizetős csomagok és fájlonkénti díjak. Az adományok és a Forge más szolgáltatásaiért fizetett díjak nem változtatnak a hozzáféréseden, a korlátaidon vagy azon, ahogyan a fájljaidat kezeljük."
+        ],
+        "faq": "Fájlméretek és feltöltési FAQ",
+        "client": "Építsd be a feltöltést a saját alkalmazásodba",
+        "action": "Fájl feltöltése"
+      },
+      "boards": {
+        "alt": "Az 5archive keresési találatai a „session” szóra a /q/ boardon",
+        "text": "Találj meg egy régi 5chan-szálat egy válasz egyetlen szava alapján. Keress rá erre: <search>„session” a /q/ boardon</search>, és a válasz mellett az eredeti bejegyzést is látni fogod.",
+        "action": "Keresés a szálakban"
+      },
+      "communities": {
+        "alt": "A Seedit Archive keresési találatai a „pancakes” szóra",
+        "text": "Keresd vissza a nyilvános Seedit-közösségek bejegyzéseit és hozzászólásait, miután lekerültek az élő hírfolyamról. Próbáld ki a <search>„pancakes”</search> szót, és megtalálod a „Pancakes or waffles?” című beszélgetést.",
+        "action": "Keresés a bejegyzésekben"
+      }
+    },
+    "company": {
+      "title": "Ki áll a Forge mögött?",
+      "forge": "A Bitsocial Forge Inc. hostingcég, amelyet Tom Casaburi, a <team>Bitsocial egyik fő fejlesztője</team> alapított. Célunk, hogy egy közösséget vezetni olyan könnyű legyen, mint csoportos csevegést indítani.",
+      "bitsocial": "Maga a <bitsocial>Bitsocial</bitsocial> egy nyílt forráskódú hálózat. Egyetlen cég sem birtokolja. Bárki építhet alkalmazást, nyújthat hostingot egy közösségnek, vagy versenyezhet velünk.",
+      "more": "Bővebben a cégről"
+    },
+    "paths": {
+      "title": "Mi hozott ide?",
+      "run": {
+        "title": "Vezess közösséget",
+        "text": "Hosting, amelyet otthagyhatsz. Fejlesztés alatt."
+      },
+      "build": {
+        "title": "Építs alkalmazást",
+        "text": "Nyisd meg ugyanazokat a közösségeket, mint a Seedit és az 5chan."
+      },
+      "use": {
+        "title": "Használd az alkalmazásokat",
+        "text": "A Seedit egy fórum. Az 5chan egy imageboard."
+      },
+      "work": {
+        "title": "Dolgozz velünk",
+        "text": "Olvasd el a kódunkat, aztán írj Tomnak."
+      }
+    }
+  },
+  "founder": {
+    "role": "Alapító-vezérigazgató, Bitsocial Forge"
+  },
+  "rpc": {
+    "title": "A gép a mi dolgunk. <hot>A közösség a tiéd marad.</hot>",
+    "intro": "A Forge RPC éjjel-nappal online tart majd egy Bitsocial-közösséget, így a telefonodról vezetheted. Nálad van a kulcs, amely eldönti, melyik szolgáltatónál fut, és máshová is átviheted.",
+    "scene": {
+      "you": {
+        "title": "Te",
+        "text": "A telefonod és a kulcsod"
+      },
+      "forge": {
+        "title": "Forge",
+        "text": "Egy gép, amely mindig be van kapcsolva"
+      },
+      "readers": {
+        "title": "Olvasók",
+        "text": "Továbbadják egymásnak a bejegyzéseket"
+      }
+    },
+    "host": {
+      "title": "Miért kell hosting egy közösségnek",
+      "torrent": "A Bitsocialon az olvasók segítenek megosztani egymással a bejegyzéseket, nagyjából úgy, mint egy torrentnél. Így egyetlen feladat marad: egy gépnek online kell lennie, hogy fogadja az új bejegyzéseket, alkalmazza a közösség spam elleni szabályait, és aláírjon minden frissítést.",
+      "computer": "Kis gép is elég. Néhány kisebb közösség elfér egy <hardware>2 GB memóriás Raspberry Pi 4-en</hardware>. Az a nehéz, hogy évekig bekapcsolva és naprakészen tartsd. Amíg ki van kapcsolva, a közösség csak olvasható.",
+      "self": "A saját géped",
+      "need": {
+        "label": "Amire szükséged van",
+        "self": "Egy mindig bekapcsolt Raspberry Pi vagy kis szerver",
+        "forge": "Egy e-mail-cím"
+      },
+      "uptime": {
+        "label": "Üzemidő és frissítések",
+        "self": "Te",
+        "forge": "Forge"
+      },
+      "key": {
+        "label": "Kinél van a horgonykulcs",
+        "self": "Nálad",
+        "forge": "Nálad"
+      },
+      "close": {
+        "label": "Ki zárhatja be a közösséget",
+        "self": "Csak te",
+        "forge": "Csak te. Ha mi nem üzemeltetjük tovább, átköltöztetheted."
+      }
+    },
+    "keys": {
+      "title": "Két kulcs, az egyik offline",
+      "intro": "A hosting általában azt jelenti, hogy kiadod a kezedből az irányítást. A Forge RPC két kulcsra osztja, így az egész nap online lévő gépen soha nincs ott az a kulcs, amelyik igazán számít.",
+      "anchor": {
+        "title": "Horgonykulcs",
+        "text": "Offline őrzöd. Ebből származik a közösség állandó címe."
+      },
+      "minter": {
+        "title": "Aláírókulcs",
+        "text": "A Forge-nál van, a te engedélyeddel. Ez írja alá a rendszeres frissítéseket."
+      },
+      "community": {
+        "title": "A közösséged",
+        "text": "Az olvasók ellenőrzik, hogy minden frissítést az általad választott aláírókulccsal írtak-e alá."
+      },
+      "replace": "Ha le akarsz cserélni minket, a horgonykulccsal engedélyezel egy másik aláírókulcsot. A miénk érvényét veszti, az olvasóid által ismert cím pedig ugyanaz marad. A megoldás neve <spec>Delegated IPNS</spec>."
+    },
+    "leaving": {
+      "title": "Hogyan távozhatsz majd",
+      "steps": [
+        "Exportáld a beállításaidat, a bejegyzéseket, az aláírt moderálási naplókat és a tulajdonlás előzményeit.",
+        "Indíts egy csomópontot a saját gépeden, vagy nyiss fiókot egy másik szolgáltatónál.",
+        "Importáld oda az exportot. Az új szolgáltató saját aláírókulcsot hoz létre.",
+        "Engedélyezd a horgonykulcsoddal. Az olvasók ugyanazt a címet követik."
+      ],
+      "note": "Csak az első lépéshez van közünk. Ha rendszeresen exportálsz, a segítségünk nélkül is távozhatnál."
+    },
+    "limits": {
+      "title": "Amit így is elveszíthetsz",
+      "anchor": {
+        "title": "A horgonykulcs",
+        "text": "Egyszer kapod majd meg, és nem fogjuk eltárolni. Ha elveszíted, nem tudod másik szolgáltatóhoz költöztetni a közösséget."
+      },
+      "posts": {
+        "title": "A soha nem exportált bejegyzések",
+        "text": "A kulcs a címet védi. A bejegyzéseket nem tartalmazza. Ha egy szolgáltató eltűnik, a legutóbbi exportod hozza vissza az előzményeket."
+      },
+      "time": {
+        "title": "Két szolgáltató közötti idő",
+        "text": "Ha egyetlen gép sem tartja online, a közösség csak olvasható. Újraélesztheted, amint az új szolgáltató készen áll."
+      }
+    },
+    "launch": {
+      "title": "Mikortól használhatod",
+      "text": "A Forge RPC még nem nyílt meg, és az árak sincsenek meghatározva. Egy zárt előzetes verzióban már működik a Seedit-regisztráció e-mail-címmel és jelszóval.",
+      "follow": "Kövesd az indulást az X-en"
+    }
+  },
+  "why": {
+    "title": "Aki fizeti a számlát, <hot>annál van a kapcsoló</hot>",
+    "intro": "A legtöbb közösségi hálózaton egyetlen cég fizet azért, hogy minden olvasót kiszolgáljon, ezért minden közösségről övé az utolsó szó. A Bitsocialon senki sincs ilyen helyzetben. A Forge azért létezik, hogy ott könnyű legyen közösséget vezetni.",
+    "board": {
+      "open": "Nyitva",
+      "closed": "Zárva",
+      "company": "A cég kapcsolója",
+      "companyOn": "Egyetlen kapcsoló vezérli mind az öt közösséget. Próbáld ki!",
+      "companyOff": "Egyetlen döntés mind az ötöt bezárta.",
+      "owner": "A tulajdonos kapcsolója ehhez: {name}",
+      "ownersOn": "Minden tulajdonosnak van kapcsolója. Próbálj ki egyet!",
+      "ownersOff": "Egy tulajdonos csak a saját közösségét zárhatja be."
+    },
+    "reddit": {
+      "title": "Mi történt a Redditen",
+      "price": "A Reddit bejelenti, hogy díjat fog kérni az API-jáért, amelyre a külső fejlesztők alkalmazásai épülnek.",
+      "dark": "Több ezer subreddit válik priváttá tiltakozásul. Több mint 7000 vesz részt.",
+      "warning": "A Reddit közli a zárást fenntartó moderátorokkal, hogy <source>leválthatják őket</source>.",
+      "taken": "A Reddit <source>átveszi az r/malefashionadvice-t</source>, az egyik legnagyobb még tiltakozó subredditet.",
+      "note": "Ezeket a közösségeket a moderátorok építették fel, de a kapcsoló sosem volt az övék. Olvasd el a <history>teljes történetet</history> a Wikipedián."
+    },
+    "networks": {
+      "title": "A nyílt hálózatoknak is van kapcsolójuk",
+      "text": "Más nyílt hálózatokon is van valaki, aki végül mindenki forgalmáért fizet, és ez a valaki le tud kapcsolni egy közösséget. Azt kell megkérdezni, mitől nő a számla.",
+      "legend": "A narancssárga azt jelöli, aki lekapcsolhat egy közösséget.",
+      "network": "Hálózat",
+      "cost": "Mi növeli a költséget",
+      "holder": "Kinél van a kapcsoló",
+      "fediverse": {
+        "cost": "A példány mérete",
+        "holder": "A példány adminjánál"
+      },
+      "bluesky": {
+        "cost": "A teljes hálózat",
+        "holder": "Az AppView-nál"
+      },
+      "nostr": {
+        "cost": "A relayek forgalma",
+        "holder": "A népszerű relayeknél és alkalmazásoknál"
+      },
+      "farcaster": {
+        "cost": "A teljes hálózat",
+        "holder": "A validátoroknál és az alkalmazásoknál"
+      },
+      "bitsocial": {
+        "cost": "Tulajdonosonként egy kis csomópont",
+        "holder": "Csak a tulajdonosnál, a saját közösségéhez"
+      }
+    },
+    "bitsocial": {
+      "title": "Min változtat a Bitsocial",
+      "owners": "A tulajdonosok a saját közösségükért fizetnek, az egész hálózatért pedig senki. A moderátorok továbbra is <moderation>eltávolítják a spamet és szabályokat hoznak</moderation> a saját közösségükben. Fölöttük nincs további szint.",
+      "readers": "Minden közösség egyetlen kis gépen fut, amelyet a tulajdonosa választ. Az olvasók továbbadják egymásnak a bejegyzéseket, így egy népszerű közösség a növekedésével együtt kapacitást is nyer. A BitTorrent több mint húsz éve így működik.",
+      "swarm": "A tulajdonos gépe narancssárga. Az új olvasók nemcsak ahhoz, hanem egymáshoz is csatlakoznak."
+    },
+    "forge": {
+      "title": "Mi akadályozza meg, hogy a Forge-nál legyen a kapcsoló",
+      "text": "Annak a kis gépnek továbbra is online kell maradnia, és a legtöbben nem akarnak ezzel foglalkozni. Mi majd megtesszük helyettük. Egy hostingcégből lehetne a következő kapuőr, ezért ezt magának a felépítésnek kell kizárnia.",
+      "key": {
+        "title": "A kulcs nálad marad",
+        "text": "A szolgáltató a te engedélyeddel dolgozik. Kérdezés nélkül lecserélhetsz minket. <keys>Hogyan működnek a kulcsok</keys>"
+      },
+      "self": {
+        "title": "Magad is üzemeltetheted",
+        "text": "A szoftver nyílt forráskódú, és néhány közösség elfér egy Raspberry Pi-n."
+      },
+      "compete": {
+        "title": "Bárki versenyezhet velünk",
+        "text": "A Bitsocial nyílt protokoll. Egy másik cég is kínálhatja ugyanezt a hostingot, és a közösséged átköltözhet hozzá."
+      },
+      "network": {
+        "title": "A hálózatnak nincs szüksége ránk",
+        "text": "Ha a Forge bezárna, az általunk üzemeltetett közösségek csak olvashatók lennének, amíg a tulajdonosaik át nem költöztetik őket. Az összes többi közösség menne tovább."
+      }
+    }
+  },
+  "about": {
+    "title": "Hostingcég <hot>egy nyílt hálózathoz</hot>",
+    "intro": "A Bitsocial Forge Inc. szolgáltatásokat üzemeltet a <bitsocial>Bitsocial</bitsocial> közösségeinek. A hálózat nem a miénk, és nélkülünk is használhatod.",
+    "scene": {
+      "hosts": "Más szolgáltatók",
+      "readers": "Olvasók"
+    },
+    "founder": {
+      "title": "Ki vezeti",
+      "text": "Tom a Bitsocial társalapítója és egyik fő fejlesztője is; a hálózat 2022 eleje óta áll fejlesztés alatt. Nem csak a Forge építi, hanem sokan mások is. <team>Ismerd meg mindenkit, aki dolgozik rajta</team>."
+    },
+    "services": {
+      "title": "Amit üzemeltetünk",
+      "rpc": "Hosting, amely online tartja a közösséget, miközben a kulcs a tulajdonosnál marad.",
+      "images": "Ingyenes kép-, GIF- és videófeltöltés 5chan-bejegyzésekhez és bárhová máshová.",
+      "boards": "Keress régi 5chan-szálakat és válaszokat.",
+      "communities": "Keress nyilvános Seedit-közösségek bejegyzéseiben és hozzászólásaiban."
+    },
+    "commitments": {
+      "title": "Amit számonkérhetsz rajtunk",
+      "key": {
+        "title": "A közösséged kulcsa nálad marad",
+        "text": "A te engedélyeddel üzemeltetjük, és máshová is átviheted. <leaving>Hogyan távozhatsz majd</leaving>"
+      },
+      "free": {
+        "title": "A Forge Images ingyenes",
+        "text": "Nincsenek fizetős csomagok és fájlonkénti díjak. Ha a Forge egy másik szolgáltatásáért fizetsz, az nem változtat a feltöltési korlátaidon vagy azon, ahogyan a fájljaidat kezeljük."
+      },
+      "separate": {
+        "title": "A Forge és a Bitsocial külön marad",
+        "text": "A Bitsocial nyílt forráskódú, és egyetlen cég sem birtokolja. Bárki építhet rá, a versenytársainkat is beleértve."
+      }
+    },
+    "contact": {
+      "title": "Írj nekünk",
+      "email": "Kérdezz, vagy meséld el, mit építenél",
+      "github": "Olvasd a nyilvános kódunkat",
+      "x": "Kövesd a híreinket"
+    }
+  }
+}
