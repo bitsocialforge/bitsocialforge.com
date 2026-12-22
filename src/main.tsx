@@ -77,7 +77,12 @@ if (panel && search) {
   }
   panel.addEventListener("click", (event) => {
     if (!(event.target instanceof Element)) return;
-    if (event.target === panel || event.target.closest("[command=close]")) panel.close();
+    // The panel's own padding and gaps are not the backdrop.
+    const { left, right } = panel.getBoundingClientRect();
+    const outside = event.clientX < left || event.clientX > right;
+    if ((event.target === panel && outside) || event.target.closest("[command=close]")) {
+      panel.close();
+    }
     const choice = event.target.closest<HTMLAnchorElement>("a[data-language]");
     if (!choice) return;
     choice.hash = location.hash;
@@ -88,6 +93,9 @@ if (panel && search) {
     }
   });
   panel.addEventListener("keydown", (event) => {
+    // While typing Japanese or Chinese, these keys belong to the input method. Safari only says so
+    // with the old key code 229.
+    if (event.isComposing || event.keyCode === 229) return;
     const links = visibleLinks();
     if (event.key === "Enter" && event.target === search) links[0]?.click();
     const step = { ArrowDown: 1, ArrowUp: -1 }[event.key];

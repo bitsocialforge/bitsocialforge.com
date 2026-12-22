@@ -54,7 +54,7 @@ for (const code of codes) {
         directionOf(code) === "rtl",
       );
       assert.equal(html.match(/<h1\b/g)?.length, 1);
-      assert.match(html, /<h1\b[^>]*>[^\s]/);
+      assert.match(match(html, /<h1\b[^>]*>(.*?)<\/h1>/s).replaceAll(/<[^>]+>/g, ""), /\S/);
       assert.match(html, /<nav\b/);
       assert.match(html, /<footer\b/);
       assert.equal(html.match(/data-language="/g)?.length, codes.length);
@@ -135,18 +135,21 @@ const visits: [what: string, saved: string | null, browser: string[], lands: str
   ["a saved choice wins over the browser", "de", ["it"], "/de/why?a=1#forge"],
   ["a saved choice of English stays", "en", ["it"], null],
 ];
-function visit(getItem: () => string | null, browser: string[]): string | null {
+function visit(getItem: () => string | null, browser: string[], referrer = ""): string | null {
   let landed: string | null = null;
   const run = new Function(
+    "document",
     "localStorage",
     "navigator",
     "location",
     `(${sendToPreferredLanguage.toString()})(${JSON.stringify(codes)})`,
   );
   run(
+    { referrer },
     { getItem },
     { languages: browser, language: browser[0] },
     {
+      origin: "https://bitsocialforge.com",
       pathname: "/why",
       search: "?a=1",
       hash: "#forge",
@@ -163,6 +166,17 @@ for (const [what, saved, browser, lands] of visits) {
       lands,
     ));
 }
+
+test("a link from this site to an English page is followed", () => {
+  assert.equal(
+    visit(() => null, ["it"], "https://bitsocialforge.com/it/why"),
+    null,
+  );
+  assert.equal(
+    visit(() => null, ["it"], "https://bitsocial.net/"),
+    "/it/why?a=1#forge",
+  );
+});
 
 test("first visit: a browser that blocks storage stays, so English can be read", () => {
   const blocked = () => {

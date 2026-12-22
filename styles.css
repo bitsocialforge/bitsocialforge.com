@@ -7,6 +7,7 @@
 :root {
   --bg: #050302;
   --bg-raised: #0d0704;
+  --backdrop: rgba(5, 3, 2, 0.6);
   --line: rgba(255, 106, 0, 0.22);
   --line-dim: rgba(255, 106, 0, 0.12);
   --ember: #ff6a00;
@@ -512,7 +513,7 @@ a:hover { color: var(--ember-hot); }
 }
 [dir="rtl"] .language-panel { inset: 0 auto 0 0; }
 .language-panel[open] { display: flex; flex-direction: column; gap: 1.25rem; }
-.language-panel::backdrop { background: rgba(5, 3, 2, 0.6); }
+.language-panel::backdrop { background: var(--backdrop); }
 .language-head { display: flex; align-items: center; justify-content: space-between; }
 .language-head h2 { font-size: 1.125rem; }
 .language-head button {
