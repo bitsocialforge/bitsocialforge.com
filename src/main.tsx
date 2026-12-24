@@ -24,6 +24,14 @@ if (
   document.documentElement.classList.add("effects");
 }
 
+// The embers stop after about 30 seconds, and that time also passes while the page is out of sight.
+// Fresh elements start the animation again for whoever comes back to the page.
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState !== "visible") return;
+  const embers = document.querySelector(".embers");
+  embers?.replaceWith(embers.cloneNode(true));
+});
+
 // HTML and CSS handle the page, including the menu. Enhance its fit and dismissal.
 const header = document.querySelector("header");
 const menu = header?.querySelector("details");
